@@ -3,7 +3,7 @@ unlisted: false
 title: Site Rules
 tags: []
 publish: true
-modified: 2026-11-18
+modified: 2026-11-25
 id: kk3hvayboqh3zi7m5o0w2e7lg850wo
 description: vault rules, sorting system, naming rules, creating rules
 created: 2026-03-17
@@ -23,6 +23,10 @@ aliases:
 > - Linting rules
 > - how to format
 > - style
+> - how i write
+> - lexigon
+> - vibe check
+> - Deanste Dean dialect
 
 > this vault is written as a legacy of mine(?),
 > therefore it should be future-proof.
@@ -36,7 +40,7 @@ aliases:
 (adapted [from the Princes work ethic](https://youtu.be/ECGcTM_gk4s))
 - become a finisher
 - make art everyday
-- it doesnt have to be perfect
+- it doesnt have to be perfect, rough drafts are fine, fix it later (or never)
 - sleep quality is absolute
 - vault mentality (record everything, store it)
 - design workflows that remain useful and understandable decades from now
@@ -144,6 +148,27 @@ aliases:
 - [ ] Local + external USB backup via BORG BACKUP
 - [ ] Local USB backup via BORG BACKUP
 - [ ] Include versioning and 256-hash to confirm vault integrity to future-proof against edits, deletions, or censoring.
+
+---
+
+## 10. Writing Style
+
+> this is just how i write, not how anyone should write.
+> mostly so i know what my own thing is, and so i can notice when i drift from it or when smth doesnt sound like me.
+
+**Spelling**
+- mostly lowercase, "i" too, caps show up whenever they feel like it
+- no apostrophes (im, dont, cant, its), never bothered
+- use symbols instead of words
+
+**Vibe**
+- blunt, honest, no polite filler
+- polite society is not important in my notes, maybe a bit politer in public ones?
+
+**Habits (idealistic)**
+- sources and inspiration go at the end
+- link in sentences
+- content matters more than how it looks (see [Colophon](<./colophon.md>))
 
 ---
 

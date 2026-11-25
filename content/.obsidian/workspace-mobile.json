@@ -11,10 +11,24 @@
             "id": "37fa0882d9ebc3bf",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "00-raw/notes/How_to_Take_Smart_Notes._Notes.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "How_to_Take_Smart_Notes._Notes"
             }
           },
           {
@@ -114,6 +128,7 @@
         "state": {
           "type": "backlink",
           "state": {
+            "file": "00-raw/notes/How_to_Take_Smart_Notes._Notes.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -175,10 +190,10 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "k-plex:Open K-Plex canvas": false,
       "bases:Create new base": false,
       "note_uid_generator:Create id if missing": false,
       "note_uid_generator:Scan for duplicate ids": false,
-      "k-plex:Open K-Plex": false,
       "notebook-navigator:Notebook Navigator": false,
       "canvas:Create new canvas": false,
       "templates:Insert template": false,

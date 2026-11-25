@@ -14,6 +14,11 @@ on:
 
 concurrency: ${{ github.workflow }}-${{ github.ref }}
 
+# Run every `run:` step with POSIX sh (sh -e {0}) instead of the bash default.
+defaults:
+  run:
+    shell: sh
+
 jobs:
   release:
     if: ${{ github.repository == 'jackyzha0/quartz' }}
@@ -50,14 +55,14 @@ jobs:
           VERSION=$(node -p "require('./package.json').version")
           TAG="v$VERSION"
           if git rev-parse -q --verify "refs/tags/$TAG" >/dev/null; then
-            echo "$TAG already exists — nothing to release."
+            printf '%s already exists — nothing to release.\n' "$TAG"
             exit 0
           fi
           # Only versions produced by `changeset version` are released (guards against tagging
           # an arbitrary commit with a version that was never released through this workflow).
           awk -v v="## $VERSION" '$0 == v {found=1; next} found && /^## / {exit} found' CHANGELOG.md > release-notes.md || true
           if [ ! -s release-notes.md ]; then
-            echo "CHANGELOG.md has no section for $VERSION — not tagging."
+            printf 'CHANGELOG.md has no section for %s — not tagging.\n' "$VERSION"
             exit 0
           fi
           # GitHub creates the tag, on the commit this push brought (the merged release PR). A tag

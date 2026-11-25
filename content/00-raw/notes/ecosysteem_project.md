@@ -4,7 +4,7 @@ title: Ecosysteem Project
 tags:
   - toegepaste_biologie
 publish: true
-modified: 2026-10-28
+modified: 2026-11-25
 id: 5jsyrhgb2k54di3mepd2jm5wjtjk2g
 description: "ecosysteem project, notities en planning"
 created: 2026-09-07
@@ -39,6 +39,12 @@ afmetingen CM
 > *logboek*
 > heb op marktplaats een tweedehands kast gekocht, moet hem nu waterdicht maken
 > kan de kast niet 100% waterdicht maken, dus geen aquarium aan de rand van de glazen
+
+i denk dat ik er iets te weinig water in heb gedaan
+en ik ben vergeten om het dicht te kitten, dus er gaat nu meer vocht uit dan verwacht aan de bovenkant, moet aan daan vragen voor toesteming
+
+er begint wat licht schimmel op te komen
+en ik bepaalde stukken uitgedroogd te worden
 
 ## Stap 1 onderzoek
 

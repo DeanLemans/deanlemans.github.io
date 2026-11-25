@@ -12,6 +12,11 @@ concurrency:
   group: "neocities"
   cancel-in-progress: true
 
+# Run every `run:` step with POSIX sh (sh -e {0}) instead of the bash default.
+defaults:
+  run:
+    shell: sh
+
 jobs:
   build:
     runs-on: ubuntu-latest

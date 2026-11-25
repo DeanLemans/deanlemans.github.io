@@ -11,6 +11,12 @@ permissions:
 concurrency:
   group: "github-pages"
   cancel-in-progress: true
+
+# Run every `run:` step with POSIX sh (sh -e {0}) instead of the bash default.
+defaults:
+  run:
+    shell: sh
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -24,7 +30,7 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v6
       - name: Set CACHE_CLEAR variable
-        run: echo "CACHE_CLEAR=$(date +%s)" >> $GITHUB_ENV
+        run: printf 'CACHE_CLEAR=%s\n' "$(date +%s)" >> "$GITHUB_ENV"
 
       - name: Cache dependencies
         uses: actions/cache@v6

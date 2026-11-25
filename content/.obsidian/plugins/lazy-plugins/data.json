@@ -267,6 +267,15 @@
       },
       "k-plex": {
         "startupType": "instant"
+      },
+      "advanced-metadata-cache": {
+        "startupType": "instant"
+      },
+      "obsidian-custom-attachment-location": {
+        "startupType": "instant"
+      },
+      "note_uid_generator": {
+        "startupType": "instant"
       }
     }
   }

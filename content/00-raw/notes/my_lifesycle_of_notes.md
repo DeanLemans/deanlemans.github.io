@@ -5,7 +5,7 @@ title: My lifesycle of notes
 tags:
   - note-taking
 publish: true
-modified: 2026-11-18
+modified: 2026-11-25
 id: iei1okfsst3zpm31rd8g5lax30l9g3
 description: "how a note grows in my vault"
 created: 2026-07-13
@@ -24,48 +24,53 @@ for book note taking it (in the most optimal condition) like this:
 1. capture stage
 2. reference (if aplicable) where it came from
 3. process stage
-4. permanent note/atomic
-5. evergreen/zettel
-6. written piece/project
+4. permanent note/atomic/evergreen/zettel
+5. written piece/project
 
 thats kinda the idea, but its more like a flow graph then a linear line
 
-## Two different questions, not two competing systems
+## zettelkasten vs para
 
-[Zettelkasten](<../00_00-archive/Zettelkasten.md>) and PARA arent rivals, they answer different questions. Zettelkasten tracks what stage a thought is at (four verbs). PARA tracks where it lives (based on actionability). Trying to pick one to answer both is why this never clicked.
+[zettelkasten](<../00_00-archive/Zettelkasten.md>) and PARA arent rivals, they answer different questions.
+- zettelkasten -> what stage a thought is at (4 verbs)
+- PARA -> where it lives (based on actionability)
 
-## Process
+trying to pick 1 to answer both is why this never clicked.
+
+## process
 
 CAPTURE -> PROCESS -> CONNECT -> CREATE
 (fleeting) (reference) (permanent) (draft, raport, book, ETC)
 
-- Capture: a pointer, half-formed, no polish. Inbox, phone notes, journal entries as written.
-- Process: engaged with a source and wrote down what it says plus your reaction. Where [How to Take Smart Notes. Notes](<./How_to_Take_Smart_Notes._Notes.md>) and dream-analysis work sit.
-- Connect: extracted a standalone claim, passed the three-part test (decontextualized / [not-Wikipedia](<./dont_be_wikipedia.md>) / [atomic](<./atomic_permanent_zettel.md>)), linked it to related notes. `00_01-zettel`.
-- Create: permanent notes assembled into something for an audience: `03-blog`, a project writeup, a portfolio page.
+- capture: a pointer, half-formed, no polish. inbox, phone notes, journal entries as written.
+- process: read a source, wrote down what it says + what i think of it. like my [smart notes notes](<./How_to_Take_Smart_Notes._Notes.md>) and dream stuff.
+- connect: pulled out 1 standalone claim that passes the test (decontextualized / [not wikipedia](<./dont_be_wikipedia.md>) / [atomic](<./atomic_permanent_zettel.md>)) and linked it to other notes. these get `type: [Atomic permanent zettel]`, all of them are in [all_atomic_notes](<../MOC/all_atomic_notes.base>).
+- create: permanent notes put together into smth for other people, a [blog](<./guide_for_future_blog_i_havnt_even_written_yet.md>), a project writeup, a portfolio page.
 
-Same funnel for every domain: gardening research, philosophy, career notes, dream analysis.
+same funnel for everything: gardening, philosophy, school, dreams.
 
-## The folders
+## where stuff lives
 
-| PARA concept       | Your folder             | What goes here                                                                                                                                                   |
-| ------------------ | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Inbox (PARA)       | `00-raw/inbox`          | Capture only. One inbox, not two, kill the separate dump concept. Sits >2 weeks unprocessed means its dead or needs to move.                                    |
-| Reference material | `00-raw/00_00-archive`  | Process stage. External clippings (`/external`) plus your own journal/dreams (`/internal`), literature notes about past-you, raw and unedited, a source to mine. |
-| Permanent notes    | `00-raw/00_01-zettel`   | Connect stage. Only notes that pass the three-part test.                                                                                                         |
-| Projects/Areas     | `01-garden_of_learning` | Active, actionable work. Your emoji system (🌱🌿🪴✅) is already a maturity layer inside Projects, leave it alone, it works.                                      |
-| Resources          | `02-digital_garden`     | Curated output for others: book/game/manga lists, blogroll. Public-facing, low-maintenance, no zettel-rigor needed.                                              |
+- `00-raw` root = inbox. capture only, 1 inbox not 2, no separate dump. if smth sits >2 weeks unprocessed its dead or needs to move.
+- `00-raw/00_00-archive` = reference/shoebox. clippings from the internet + `/internal` (old notes i probably will not be touching again). raw, unedited, smth to mine.
+- `00-raw/notes` = the actual notes, stage is the `type`, not the folder
+	- no `type` -> process, book and school notes
+	- `type: fleeting` -> half thoughts
+	- `type: [Atomic permanent zettel]` -> only stuff that passed the test
+- `00-raw/MOC` = map of content(MOC), are my index folders!
+- `01-garden_of_learning` = projects/areas. active stuff, the emojis (🌱🌿🪴✅) already show how grown it is.
+- `02-digital_garden` = resources. lists for other people (books, games, manga, sites), low maintenance, no zettel rigor needed.
 
-PARAs four categories map onto your five top-level folders almost exactly. You already built this, you just hadnt named the mapping.
+so PARA kinda maps onto my folders almost exactly.
 
-## Movement rules
+## moving notes
 
-1. A note moves folders only when its stage changes:
-   - Inbox to Archive: engaged with it (read fully, or its a finished journal entry).
-   - Archive to Zettel: passed the three-part test.
-   - Zettel to Blog: assembling multiple zettels into something for a reader.
+a note only moves (folder or `type`) when its stage changes:
+- inbox -> notes/archive: actually engaged with it (read fully, or its a finished journal entry)
+- notes -> zettel: passed the test, `type` becomes [Atomic permanent zettel](<./atomic_permanent_zettel.md>)
+- zettel -> blog: multiple zettels put together for a reader
 
-Short version: capture fast in one inbox. Process sources, including your own past self, into archive. Extract only what passes the test into zettel. Build projects and blog posts by pulling zettels together, never from scratch.
+tldr; capture fast in 1 inbox, process sources (past me too) into notes, only what passes the test becomes a zettel, projects and blog posts get built from zettels, never from scratch.
 
 ## Related
 

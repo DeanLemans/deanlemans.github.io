@@ -1,10 +1,10 @@
 ---
 unlisted: false
-title: "De Deanste Deans geweldige notities over Toegepaste Biologie les"
+title: De Deanste Deans geweldige notities over Toegepaste Biologie les
 tags:
   - toegepaste_biologie
 publish: true
-modified: 2026-11-16
+modified: 2026-11-20
 id: t937fxwo4owk4pghp5vhilvn60n8ym
 description: "mijn notities van de toegepaste biologie lessen"
 created: 2026-09-16
@@ -18,11 +18,56 @@ aliases:
 # De Deanste Deans geweldige notities over Toegepaste Biologie les
 
 > [!NOTE] voorwoord/basisinformatie
-> de bronnen die ik link zijn meestal in het engels omdat die wikipedia begrippen meestal uigebrijden en hogere qualiteit zijn
+> de bronnen die ik link zijn meestal in het engels omdat die wikipedia begrippen meestal uitgebreider en hogere qualiteit zijn
 
 > [!NOTE] extracted notes from this source note
 > - [History doesnt decide shape environment does](<./history_doesnt_decide_shape_environment_does.md>)
 > - [Ecosystems compensate for removed components but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)
+
+# Geologie raw notes
+
+> docenten: Daan
+
+> [!NOTE] vraag les
+> - welke tijdperiode zitten we?
+> - waarom is carboon "360 - 280 miljoen" ? en niet gewoon 300 of iets?
+> - waarom/hoezo hebben wij ijsperken
+
+vorming fosiele brandstoffen (process van miljoenen jaaren)
+1. plantmateriaal sterft
+2. veen vorming (irisch gold related?)
+3. bruinkool
+4. steenkool
+5. diamanten
+
+- = studie van de aarde
+
+geologie tijdschaal;
+![228](<../../static_files/file-20261120103618565.png>)
+
+#### Era, period en poche
+
+we zitten nog steeds in ijsperk/tijd
+meeste fosielen van mamoeten komen uit de noordzee
+
+**carboon**;
+- tussen 360 - 280 miljoen jaar geleden
+- moerassen
+- hoge zuurstof
+
+**krijt**;
+- 145 - 66 miljoen jaar geleden
+- nederland(en bijna heel europa) lag onder water of waren eilanden algepigio?
+- dode weekdiertjes > kalkskeletjes > vorming van de mergel in limburg
+
+**kwartair (pleistoceen)**
+- 2.5 miljoen - 11,7 duizend jaar geleden
+- laage zeespiegel door het ijs
+- vorming van huidige nederlandse landschap(door bijvoorbeeld: water, ijs, wind, ETC)
+
+#### Erosie
+
+#### Sedimentatie
 
 ## Biodiversiteit
 
@@ -432,7 +477,7 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 
 ### Grasland
 
-> [!info] Referenties:
+> [!info]- Referenties:
 > -  [Grasland - Wikipedia](https://nl.wikipedia.org/wiki/Grasland)
 > - [Blauwgrasland - Wikipedia](https://nl.wikipedia.org/wiki/Blauwgrasland)
 > - [Uiterwaard - Wikipedia](https://nl.wikipedia.org/wiki/Uiterwaard)
@@ -519,7 +564,7 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 
 ### Opdracht beemden
 
-> [!info] Referenties
+> [!info]- Referenties
 > - [Veldbeemdgras - Ecopedia](https://www.ecopedia.be/planten/veldbeemdgras)
 > - [Rood zwenkgras - Ecopedia](https://www.ecopedia.be/planten/rood-zwenkgras)
 > - [Bandheidelibel - Vlinderstichting](https://vlinderstichting.nl/libel/bandheidelibel/)
@@ -671,10 +716,9 @@ grassen
 
 ## TODO/VRAGEN
 
-- [ ] KOOP HERBARIUM BOEK, STAAT IN TABS
+- [x] KOOP HERBARIUM BOEK, STAAT IN TABS ✅ 2026-11-20
 	- (dit ik nog extra onderzoeken)
 - [ ] successie
 - [ ] pioniersoorten
 - [ ] climaxvegetatie
 - [ ] [mega note on scientific method](<./mega_note_on_scientific_method.md>)
-- [ ] wat is de eerste heide die genoemd werd?
