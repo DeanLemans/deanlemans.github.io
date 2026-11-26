@@ -16,7 +16,7 @@ description: "Intelligence is just how much you are able to know."
 # Intelligence is the capacity to take things in
 
 Intelligence is just how much you are able to know.
-It is what lets you pick things up quickly: patterns, facts, skills. [Knowledge](<./knowledge_covers_facts_skills_and_familiarity.md>) is what is left after. Two people can have the same intelligence and very different knowledge, because intelligence is the capacity and knowledge is what you filled it with.
+It is what lets you pick things up quickly: patterns, facts, skills. Knowledge is what is left after, and [knowledge covers facts, skills, and familiarity](<./knowledge_covers_facts_skills_and_familiarity.md>), so whats left isnt just facts. Two people can have the same intelligence and very different knowledge, because intelligence is the capacity and knowledge is what you filled it with.
 
 ## Related
 

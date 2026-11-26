@@ -76,7 +76,7 @@ vorming fosiele brandstoffen (process van miljoenen jaaren)
 
 > [!info] Referenties: [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
 
-Biodiversiteit is de variatie van populatie hoeveel flora en fauna. Hoe meer biodiversiteit, hoe meer het ecosysteem tegen schade en druk kan. Nederland heeft een gematigd zeeklimaat.
+Biodiversiteit is de variatie van populatie hoeveel flora en fauna. (moved to standalone note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)) Nederland heeft een gematigd zeeklimaat.
 
 ### Factoren die biodiversiteit beïnvloeden
 
@@ -170,8 +170,7 @@ Klimaat is het weer over een period van 30 jaar. Flora en fauna moeten zich aanp
 > - [Convergent evolution - Wikipedia](https://en.wikipedia.org/wiki/Convergent_evolution)
 
 [Adaptieve radiatie - Wikipedia](https://en.wikipedia.org/wiki/Adaptive_radiation)
-- Een soort splitst zich in meerdere soorten
-- Die specialiseren zich in hun eigen niche
+- (moved to standalone note [history doesnt decide shape, environment does](<./history_doesnt_decide_shape_environment_does.md>))
 
 [Co-evolutie - Wikipedia](https://en.wikipedia.org/wiki/Coevolution)
 - 2 of meer soorten oefenen selectiedruk op elkaar uit
@@ -179,8 +178,7 @@ Klimaat is het weer over een period van 30 jaar. Flora en fauna moeten zich aanp
 - Moet concurrentie zijn, want door concurentie(bedoel ik: predatie, parasitisme en mutualisme) gaan sommige flora en fauna samenwerken
 
 [Divergente evolutie - Wikipedia](https://en.wikipedia.org/wiki/Divergent_evolution)
-- Soorten ontwikkelen verschillende kenmerken
-- Dit gebeurt doordat ze zich aanpassen aan verschillende leefomstandigheden
+- (moved to standalone note [history doesnt decide shape, environment does](<./history_doesnt_decide_shape_environment_does.md>))
 
 [Convergente evolutie - Wikipedia](https://en.wikipedia.org/wiki/Convergent_evolution)
 - (moved to standalone note [history doesnt decide shape, environment does](<./history_doesnt_decide_shape_environment_does.md>))
@@ -201,10 +199,9 @@ Klimaat is het weer over een period van 30 jaar. Flora en fauna moeten zich aanp
 	- Dus niet de biotische dingen
 
 **Ecosysteem**
-- Een gezond ecosysteem is in balans
+- (moved to standalone note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>))
 - Organismen en hun omgeving wisselen stoffen en energie uit
 - Een ecosysteem is de functionele eenheid binnen een gebied van natuur
-- Actie is reactie (loop)
 
  [Eukaryoten](https://en.wikipedia.org/wiki/Eukaryote)
 - organismen met een celkern en organellen

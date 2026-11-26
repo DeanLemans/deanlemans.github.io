@@ -3,7 +3,7 @@ title: Discipline is the long term version of motivation
 aliases:
   - Discipline
 created: 2026-03-17
-modified: 2026-11-26
+modified: 2026-11-27
 unlisted: false
 type: growing note
 tags:
@@ -16,7 +16,7 @@ description: my take on discipline
 # Discipline is the long term version of motivation
 
 It refers to a set of rules and regulations which are to be followed while undergoing any task or activity. It is a way of being honest, hard-working, motivated, and encouraged while doing any task.
-Discipline is the long term version of motivation
+Discipline is the long term version of motivation, and thats bc [you fall to the level of your systems](<./you_fall_to_the_level_of_your_systems.md>); discipline is just the system that stays when the motivation is gone.
 
 click for origin ["Motivation is what gets you started. Habit is what keeps you going."](<../quotes.md>)
 

@@ -3,7 +3,7 @@ title: Ecosystems compensate for removed components, but not indefinitely
 aliases:
   - Ecosystems compensate for removed components but not indefinitely
 created: 2026-10-18
-modified: 2026-11-26
+modified: 2026-11-27
 unlisted: false
 type: growing note
 tags: []
@@ -16,7 +16,7 @@ description: ecosystems can handle losing parts, but not forever
 
 new plants will grow, but supply is unfortunately on infinite
 
-- Hoe meer biodiversiteit, hoe meer het ecosysteem tegen schade en druk kan.
+- Hoe meer biodiversiteit, hoe meer het ecosysteem tegen schade en druk kan, dat komt ook doordat [geen enkele soort kan domineren, waardoor er ruimte blijft voor veel soorten](<./geen_enkele_soort_kan_domineren_waardoor_er_ruimte_blijft_voor_veel_soorten.md>).
 - Een gezond ecosysteem is in balans
 - Actie is reactie (loop)
 

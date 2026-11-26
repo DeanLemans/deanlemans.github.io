@@ -16,7 +16,7 @@ description: "Wisdom is what you do with it."
 # Wisdom is the judgment about when and how to apply knowledge
 
 Wisdom is what you do with it.
-[Knowledge](<./knowledge_covers_facts_skills_and_familiarity.md>) tells you what is true and how to do things. Wisdom decides which of those to use, when, and for what. A skilled person without wisdom is dangerous, because the skill works whether its the right thing to do it in that situation or not. (it may also not be the best long term)
+Knowledge tells you what is true and how to do things (bc [knowledge covers facts, skills, and familiarity](<./knowledge_covers_facts_skills_and_familiarity.md>)). Wisdom decides which of those to use, when, and for what. A skilled person without wisdom is dangerous, because the skill works whether its the right thing to do it in that situation or not. (it may also not be the best long term)
 
 ## Related
 

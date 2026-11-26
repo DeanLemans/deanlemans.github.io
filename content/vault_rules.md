@@ -102,7 +102,6 @@ PARA kinda maps onto my folders almost exactly.
 		- atomic permanent zettel = only stuff that passed the test
 	- [00-raw/MOC](<./00-raw/MOC/index.md>)
 		- MOC = map of content, my index folders
-		- a moc is a map of content, is a navigation folder that links to notes of that type.
 - [01-garden_of_learning](<./01-garden_of_learning/index.md>)
 	- 01-garden_of_learning = projects/areas
 	- active stuff, the emojis (🌱🌿🪴✅) already show how grown it is

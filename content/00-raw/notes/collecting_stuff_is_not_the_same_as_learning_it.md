@@ -19,7 +19,7 @@ description: collecting stuff is not the same as learning it
 
 I refer here to the tendency of people to hoard and keep stuff and to not throw stuff away or delete or filter it.
 
-be not afraid of filtering stuff you dont need.
+be not afraid of filtering stuff you dont need. same goes for info, [intelligence is the capacity to take things in](<./intelligence_is_the_capacity_to_take_things_in.md>), but if you only hoard it you never actually take it in.
 you dont need
 - 20 copies of almost the exact same picture
 - just in case stuff, if you have smth for a long time and it sees no use in daily life, even though you bought it for that purposes. throw it away

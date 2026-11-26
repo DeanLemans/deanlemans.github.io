@@ -24,7 +24,7 @@ Now that doesnt mean I must forging capturing information or the creation of per
 
 > The [permanent] notes are no longer reminders of thoughts or ideas, but contain the actual thought or idea in written form. This is a crucial difference.
 
-filter idea
+filter idea, bc [collecting stuff is not the same as learning it](<./collecting_stuff_is_not_the_same_as_learning_it.md>).
 
 ## Related
 
