@@ -22,7 +22,7 @@
   "attachmentFolderPath": "static_files",
   "readableLineLength": false,
   "newFileLocation": "folder",
-  "newFileFolderPath": "00-raw/inbox",
+  "newFileFolderPath": "00-raw/notes",
   "strictLineBreaks": true,
   "userIgnoreFilters": [
     "Plugin data/",

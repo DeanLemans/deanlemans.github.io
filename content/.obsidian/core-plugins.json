@@ -1,7 +1,7 @@
 {
   "file-explorer": true,
   "global-search": true,
-  "switcher": false,
+  "switcher": true,
   "graph": true,
   "backlink": true,
   "canvas": true,
@@ -22,7 +22,7 @@
   "random-note": false,
   "outline": false,
   "word-count": false,
-  "slides": true,
+  "slides": false,
   "audio-recorder": false,
   "workspaces": false,
   "file-recovery": true,

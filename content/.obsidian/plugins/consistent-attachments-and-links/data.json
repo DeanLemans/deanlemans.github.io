@@ -14,7 +14,7 @@
   "shouldAddOriginalNameAsAlias": true,
   "shouldCommitBulkOperations": false,
   "shouldCreateNoteToPreserveOriginalName": false,
-  "shouldEnsurePathCompatibilityOnAndroid": false,
+  "shouldEnsurePathCompatibilityOnAndroid": true,
   "shouldEnsurePathCompatibilityOnEveryPlatform": false,
   "shouldEnsurePathCompatibilityOnIos": false,
   "shouldEnsurePathCompatibilityOnLinux": true,

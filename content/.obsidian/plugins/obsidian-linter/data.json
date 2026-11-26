@@ -32,8 +32,8 @@
     "insert-yaml-attributes": {
       "enabled": true,
       "text-to-insert": [
-        "publish:",
-        "unlisted:"
+        "publish: false",
+        "unlisted: false"
       ]
     },
     "move-tags-to-yaml": {
@@ -56,7 +56,10 @@
     "yaml-key-sort": {
       "enabled": true,
       "yaml-key-priority-sort-order": [
-        "title, aliases, created, modified"
+        "title",
+        "aliases",
+        "created",
+        "modified"
       ],
       "priority-keys-at-start-of-yaml": true,
       "yaml-sort-order-for-other-keys": "Descending Alphabetical"
@@ -848,7 +851,9 @@
   "textAreaSettingsConvertedToListItemSettings": true,
   "defaultArrayStyleMovedToCommonStyles": true,
   "additionalFileExtensions": [],
-  "foldersToIgnore": [],
+  "foldersToIgnore": [
+    "static_files/templates"
+  ],
   "filesToIgnore": [],
   "linterLocale": "ar-dz",
   "logLevel": "ERROR",

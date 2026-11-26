@@ -16,6 +16,9 @@ configuration:
     - templates
     - .obsidian
     - .trash
+    - Plugin data
+    - "@Plugin sync data (DO NOT REMOVE)"
+    - static_files/templates
   theme:
     fontOrigin: googleFonts
     cdnCaching: true

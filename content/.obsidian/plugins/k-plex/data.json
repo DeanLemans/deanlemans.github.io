@@ -235,8 +235,19 @@
   "indexingMode": "on-demand",
   "urlIndexingMode": "background",
   "indexingThrottle": "responsive",
+  "backgroundIndexingEffort": 10,
   "hierarchy": {
     "exclusions": [
+      "alias",
+      "alias_sugestion",
+      "aliases",
+      "author",
+      "category",
+      "created",
+      "cssclasses",
+      "description",
+      "draft",
+      "enableToc",
       "excalidraw-border-color",
       "excalidraw-css",
       "excalidraw-default-mode",
@@ -252,7 +263,16 @@
       "excalidraw-onload-script",
       "excalidraw-plugin",
       "excalidraw-url-prefix",
-      "kanban-plugin"
+      "id",
+      "kanban-plugin",
+      "modified",
+      "publish",
+      "published",
+      "slideNumber",
+      "theme",
+      "title",
+      "transition",
+      "unlisted"
     ],
     "parents": [
       "inception",
@@ -321,7 +341,11 @@
   "renderAlias": true,
   "nameFields": "aliases",
   "nodeTitleScript": "",
-  "excludeFilepaths": [],
+  "excludeFilepaths": [
+    ".trash/",
+    "Plugin data/",
+    "static_files/"
+  ],
   "autoOpenCentralDocument": true,
   "toggleEmbedTogglesAutoOpen": true,
   "showInferredNodes": true,
@@ -331,8 +355,8 @@
   "showMediaAttachments": false,
   "showOtherAttachments": false,
   "showURLNodes": false,
-  "showVirtualNodes": true,
-  "showFolderNodes": true,
+  "showVirtualNodes": false,
+  "showFolderNodes": false,
   "showTagNodes": true,
   "showPageNodes": true,
   "showNeighborCount": true,
@@ -429,7 +453,8 @@
     "00-raw/notes/PKM_brainstorm.md",
     "./00_00-clippings/Wittgenstein",
     "00-raw/notes/backup_rule.md",
-    "00-raw/notes/atomic_permanent_zettel.md"
+    "00-raw/notes/atomic_permanent_zettel.md",
+    "folder:00-raw"
   ],
   "allowOntologySuggester": true,
   "ontologySuggesterParentTrigger": "::p",
@@ -443,6 +468,8 @@
   "boldFields": false,
   "allowAutozoom": true,
   "trackpadNavigation": false,
+  "trackpadPinchSensitivity": 5,
+  "singleClickExternalNavigation": false,
   "connectionSourceModifier": "none",
   "allowAutofocuOnSearch": true,
   "defaultAlwaysOnTop": false,
@@ -465,11 +492,18 @@
   "siblingMaxHeight": 250,
   "parentMaxHeight": 300,
   "childMaxHeight": 400,
-  "noteTypeField": "Note type",
+  "noteTypeField": "type",
   "noteTypeProperties": {},
+  "commonNodeProperties": [
+    {
+      "field": "aliases",
+      "visible": false,
+      "creationVisible": true
+    }
+  ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "00-raw/notes/biologie_les_notities.md",
+  "lastActivePath": "00-raw/notes/atomic_permanent_zettel.md",
   "pinnedNodes": [],
   "periodicPinSettings": {
     "day": {
@@ -491,7 +525,7 @@
       "weekStart": "iso"
     }
   },
-  "showDailyCalendar": true,
+  "showDailyCalendar": false,
   "dailyNoteLinkFields": {
     "previous": "",
     "next": ""
@@ -557,6 +591,7 @@
   "hoverHighlightRequiresAlt": true,
   "areaOutlineRequiresAlt": true,
   "gateTooltipRequiresAlt": true,
+  "showCanvasHints": true,
   "toolbarExpanded": false,
   "sidecarOpen": true,
   "sidecarPosition": "right",
@@ -572,6 +607,7 @@
     "previous": "Previous",
     "next": "Next"
   },
+  "genericRelationshipSelection": null,
   "lateralCreationRoles": {
     "left": "left",
     "right": "right"
@@ -583,6 +619,7 @@
   "nodeImageProperty": "node-image",
   "attachmentImageDisplay": "thumbnail-label",
   "allowRemoteNodeImages": false,
+  "generateLocalVideoThumbnails": true,
   "editNewNodeAfterCreate": false,
   "newNodeAfterSaving": "return",
   "periodicNoteAfterSaving": "sidecar",
@@ -591,12 +628,15 @@
   "newNodeDefaultType": "markdown",
   "newNodeCreationTab": null,
   "lastDrawingTemplatePath": null,
-  "markdownTemplateFolder": "",
+  "markdownTemplateFolder": "static_files/templates",
   "alsoWriteInverseOntology": false,
   "startupIndexInfoBubbleSeen": true,
   "deletePromptInitialized": false,
   "confirmFileDelete": true,
+  "confirmFolderDelete": true,
+  "confirmCanvasFolderMove": true,
   "removeOntologyLinksOnDelete": true,
+  "showRemainingReferencesOnDelete": true,
   "appearanceThemes": {
     "version": 2,
     "migrationComplete": true,

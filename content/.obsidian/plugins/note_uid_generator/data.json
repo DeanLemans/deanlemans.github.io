@@ -10,7 +10,9 @@
   "autoGenerationScope": "vault",
   "autoGenerationFolder": "",
   "autoGenerationFolders": [],
-  "autoGenerationExclusions": [],
+  "autoGenerationExclusions": [
+    "static_files/templates"
+  ],
   "duplicateUidCheck": "notify",
   "folderToClear": "/",
   "copyFormatString": "{title} - {uidKey}: {uid}",

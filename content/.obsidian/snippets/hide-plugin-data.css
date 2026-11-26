@@ -1,0 +1,5 @@
+/* Hide the plugin sync data folder from the file explorer (folder itself is untouched) */
+.nav-folder:has(> .nav-folder-title[data-path="Plugin data"]),
+.nav-folder:has(> .nav-folder-title[data-path="@Plugin sync data (DO NOT REMOVE)"]) {
+  display: none;
+}

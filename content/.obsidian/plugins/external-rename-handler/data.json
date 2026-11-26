@@ -2,6 +2,7 @@
   "deletionRenameDetectionTimeoutInMilliseconds": 500,
   "isAdvancedRenameAndDeleteHandlerSuggestionDeclined": false,
   "pollingIntervalInMilliseconds": 2000,
+  "pollingMode": "auto",
   "proposedShouldHandleRenames": null,
   "shouldDetectOfflineRenames": true
 }
