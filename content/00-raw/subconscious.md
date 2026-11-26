@@ -988,7 +988,7 @@ Small problem:
 
 Conclusie:
 4. Tot nu toe is de sint lucas nog teleurstelend omdat we te weinig tijd besteden aan software development, en dat owns SD prac docent moet onze voor onze creativity invallen waardoor we nog minder tijd hebben voor onze lessen in sd.
-[School klachten](<./00_00-archive/internal/sintlucas_klachten.md>)
+[School klachten](<./00_00-archive/internal/school_project_learning.md>)
 
 ---
 
