@@ -8,7 +8,7 @@ unlisted: false
 type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
 tags:
   - philosophy
-publish: false
+publish: true
 id: dtgi7jd4xnd6puzf1bi62uyfpl9h32
 description: belief is a tool
 ---

@@ -67,7 +67,7 @@ vague plan long term;
 3. eco en wildlife: BOL geldermalsen en velp
 4. Toegepaste biologie: BOL, aalsmeer, tilburg, heerlen, velp
 
-a concern: if i turn my hobby of gardening into work, that i will not enjoy it anymore
+(moved to standalone note [If i turn my hobby into work, i will not enjoy it anymore](<../../notes/if_i_turn_my_hobby_into_work_i_will_not_enjoy_it_anymore.md>))
 
 ---
 
@@ -400,13 +400,7 @@ presenteer/vraag feedback dit profiel aan je medestudenten/collegas en stelt het
 - **Waar geloof je in en wat drijft je?**
 	1. ik geloof in mezelf, en ik wil invloed/meer willen zijn via doen wat ik leuk en/of volvullend en/of better kan worden/vinden.
 - **Welke werkzaamheden op je werk vind je leuk en minder leuk?**
-	1. Leuk;
-		1. dingen mooier maken dan wat ze orgineel zijn.
-		2. dingen beter maken dan wat ze orgineel zijn.
-		3. dingen maken/neerzetten dat er eerst niet was.
-	2. niet/minder leuk;
-		1. werk dat (bijna) niemand ziet.
-		2. werk dat (bijna) geen invloed heeft op project.
+	1. (moved to standalone note [If i turn my hobby into work, i will not enjoy it anymore](<../../notes/if_i_turn_my_hobby_into_work_i_will_not_enjoy_it_anymore.md>))
 - **Hoe ga je om met werkzaamheden die je minder leuk vindt of minder goed kan?**
 	1. also ik het minder goed kan ga ik vragen hoe/wat ik better kan doen
 	2. also ik het niet leuk vind; dat zou eraan liggen of ik het gewoon een beetje saai vind of ik het haat.

@@ -4,7 +4,7 @@ aliases:
   - Discipline
 created: 2026-03-17
 modified: 2026-11-26
-unlisted: true
+unlisted: false
 type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
 tags:
   - philosophy
@@ -18,13 +18,11 @@ description: my take on discipline
 It refers to a set of rules and regulations which are to be followed while undergoing any task or activity. It is a way of being honest, hard-working, motivated, and encouraged while doing any task.
 Discipline is the long term version of motivation
 
-## From my vault
-
 click for origin ["Motivation is what gets you started. Habit is what keeps you going."](<../quotes.md>)
 
 ## Related
 
-- [strategy_is_more_important_than_the_plan](<./strategy_is_more_important_than_the_plan.md>)
+- [strategy_is_more_important_than_the_plan](<./execution_matters_more_then_the_plan_itself.md>)
 - [pomodoro_technique](<./pomodoro_technique.md>)
 - [Philosophy MOC](<../MOC/philosophy_moc.md>)
 - [Motivation](<./motivation.md>)

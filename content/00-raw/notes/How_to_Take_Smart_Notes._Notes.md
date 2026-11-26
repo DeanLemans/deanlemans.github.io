@@ -39,7 +39,7 @@ The challenge is to structure ones workflow in a way that insight and new ideas 
 
 > "everyone has a plan before they get punched in theface" i think their teaching us that plans that have step by step need not be the main fovus, instead focus should instead also stratagies(effectiveness)
 > so plan for the unexpected, or at least less likely?
-> [Strategy is more important than then the plan](<./strategy_is_more_important_than_the_plan.md>)
+> [Strategy is more important than then the plan](<./execution_matters_more_then_the_plan_itself.md>)
 
 ---
 
@@ -57,7 +57,7 @@ That means that those who are not very good at something tend to be overly confi
 
 ---
 
-have into smaller stacks, piles or separate folders. They sort their notes by topics and sub-topics, which makes it look less complex, but quickly becomes very complicated. Plus, it reduces the likelihood of building and finding surprising connections between the notes themselves, which means a trade-off between its usability and usefulness. [My lifesycle of notes](<./my_lifesycle_of_notes.md>)
+(moved to standalone note [Sort writing by context/thought, not by chronological XOR topic](<./sort_writing_by_context_not_by_chronological_xor_topic.md>))
 
 ---
 
@@ -147,11 +147,7 @@ He usually wrote his notes with an eye towards already existing notes in the sli
 >
 > probb just goldilocs, I think I can just refine/make worthy notes better after finishing this book? Yeah.
 >
-> sometimes I need to think in order to reflect and learn, forgoing that and only writing permanent notes forgoes that.
-> ...
-> expanding on that, my note taking system should be for creating a system of thinking? At least learning, just capturing information misses the point, I would say.
->
-> Now that doesnt mean I must forging capturing information or the creation of permanent notes.
+> (moved to standalone note [Just capturing information misses the point](<./just_capturing_information_misses_the_point.md>))
 
 ---
 
@@ -292,9 +288,7 @@ Working like this will leave you with a lot of different notes in many different
 
 ---
 
-In the old system, the question is: Under which topic do I store this note? In the new system, the question is: In which context will I want to stumble upon it again? Most students sort their material by topic or even by seminars and semester. From the perspective of someone who writes, that makes as much sense as sorting your errands by purchase date and the store they were bought from. Cant find your trousers? Maybe they are with the bleach you bought the same day at your department store.
-
-> nice comparison
+(moved to standalone note [Sort writing by context/thought, not by chronological XOR topic](<./sort_writing_by_context_not_by_chronological_xor_topic.md>))
 
 ---
 
@@ -323,7 +317,7 @@ will continue with quotes for now
 is not surprising that my friend has a bookshelf filled with notebooks full of wonderful ideas, but not a single publication to show.
 
 > I would call that a digital hoarder, a hoarder physical stuff, a hoarder of physical stuff but sorts them(only minimally better then former), and hoarders of the information/digital. (which can also be either be sorted or not)
-> should make note of this, [Dont be a hoarder-archivist fallacy-collectors fallacy](<./dont_be_a_hoarder-archivist_fallacy-collectors_fallacy.md>)
+> should make note of this, [Dont be a hoarder-archivist fallacy-collectors fallacy](<./collecting_stuff_is_not_the_same_as_learning_it.md>)
 
 ---
 
@@ -352,15 +346,13 @@ The only permanently stored notes are the literature notes in the reference syst
 
 ---
 
-The [permanent] notes are no longer reminders of thoughts or ideas, but contain the actual thought or idea in written form. This is a crucial difference.
-
-> filter idea
+(moved to standalone note [Just capturing information misses the point](<./just_capturing_information_misses_the_point.md>))
 
 ---
 
 There is one reliable sign if you managed to structure your workflow according to the fact that writing is not a linear process, but a circular one: the problem of finding a topic is replaced by the problem of having too many topics to write about. Having trouble finding the right topic is a symptom of the wrong attempt to rely heavily on the limitations of the brain, not the inevitable problematic starting point, as most study guides insinuate. If you on the other hand develop your thinking in writing, open questions will become clearly visible and give you an abundance of possible topics to elaborate further in writing.
 
-> [sort writhing by context/thought, not by chronological XOR topic](<../../sort writhing by context/thought, not by chronological XOR topic.md>)
+> [sort writhing by context/thought, not by chronological XOR topic](<./sort_writing_by_context_not_by_chronological_xor_topic.md>)
 
 ---
 

@@ -31,8 +31,8 @@ part of the [Mind moc](<./mind_moc.md>)
 
 ## What to avoid
 
-- [Dont be a hoarder](<../notes/dont_be_a_hoarder-archivist_fallacy-collectors_fallacy.md>)
-- [Dont be wikipedia](<../notes/dont_be_wikipedia.md>)
+- [Dont be a hoarder](<../notes/collecting_stuff_is_not_the_same_as_learning_it.md>)
+- [Dont be wikipedia](<../notes/recreating_public_knowledge_is_inefficient.md>)
 
 ## Books and techniques
 

@@ -34,13 +34,13 @@ child of [Mind moc](<./mind_moc.md>)
 - [Knowledge is a form of awareness or familiarity](<../notes/knowledge_is_a_form_of_awareness_or_familiarity..md>)
 - [Using rationality to align thinking](<../notes/Using_rationality_to_align_thinking.md>)
 - [Using Pragmatism to increase effecifeness of being](<../notes/Using_Pragmatism_to_increase_effecifeness_of_being.md>)
-- [Strategy is more important than the plan](<../notes/strategy_is_more_important_than_the_plan.md>)
+- [Strategy is more important than the plan](<../notes/execution_matters_more_then_the_plan_itself.md>)
 - [Streisand effect](<../notes/streisand_effect.md>)
 
 ## Me
 
 - [Discipline is the long term version of motivation](<../notes/discipline_is_the_long_term_version_of_motivation.md>)
-- [On childishness](<../notes/on_childishness.md>)
+- [On childishness](<../notes/i_act_childish_on_purpose.md>)
 - [A manifesto for power](<../a_manifesto_for_power.md>)
 
 ---

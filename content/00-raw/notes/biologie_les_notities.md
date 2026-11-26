@@ -17,35 +17,25 @@ category: school
 
 # De Deanste Deans geweldige notities over Toegepaste Biologie les
 
-> [!NOTE] voorwoord/basisinformatie
-> de bronnen die ik link zijn meestal in het engels omdat die wikipedia begrippen meestal uitgebreider en hogere qualiteit zijn
-
 > [!NOTE] extracted notes from this source note
 > - [History doesnt decide shape environment does](<./history_doesnt_decide_shape_environment_does.md>)
 > - [Ecosystems compensate for removed components but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)
-
-# Geologie raw notes
-
-> docenten: Daan
+> - [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>)
+> - [Geen enkele soort kan domineren, waardoor er ruimte blijft voor veel soorten](<./geen_enkele_soort_kan_domineren_waardoor_er_ruimte_blijft_voor_veel_soorten.md>)
 
 > [!NOTE] vraag les
 > - welke tijdperiode zitten we?
 > - waarom is carboon "360 - 280 miljoen" ? en niet gewoon 300 of iets?
 > - waarom/hoezo hebben wij ijsperken
 
-vorming fosiele brandstoffen (process van miljoenen jaaren)
-1. plantmateriaal sterft
-2. veen vorming (irisch gold related?)
-3. bruinkool
-4. steenkool
-5. diamanten
+## Geologie = studie van de aarde
 
-- = studie van de aarde
+> docenten: Daan
+
+### Era, period en poche
 
 geologie tijdschaal;
 ![228](<../../static_files/file-20261120103618565.png>)
-
-#### Era, period en poche
 
 we zitten nog steeds in ijsperk/tijd
 meeste fosielen van mamoeten komen uit de noordzee
@@ -65,9 +55,18 @@ meeste fosielen van mamoeten komen uit de noordzee
 - laage zeespiegel door het ijs
 - vorming van huidige nederlandse landschap(door bijvoorbeeld: water, ijs, wind, ETC)
 
-#### Erosie
+### Vorming fosiele brandstoffen
 
-#### Sedimentatie
+vorming fosiele brandstoffen (process van miljoenen jaaren)
+1. plantmateriaal sterft
+2. veen vorming (irisch gold related?)
+3. bruinkool
+4. steenkool
+5. diamanten
+
+### Erosie
+
+### Sedimentatie
 
 ## Biodiversiteit
 
@@ -88,10 +87,7 @@ Er zijn 1500 soorten planten in Engeland en het regenwoud zit met 900 verschille
 - Voedselarme gebieden hebben meestal een hogere biodiversiteit
 - Hoe meer voedselarm, is meestal hoeveel meer diversiteit er is (niet alleen groene biodiversiteit)
 - 60% van de biodiversiteit komt van/door/in de bodem
-- Snelgroeiende planten groeien minder snel in gebieden met veel biodiversiteit:
-  - Bijvoorbeeld grote bomen groeien sneller
-  - Daardoor hebben de kleinere en langzamer groeiende planten de tijd om te groeien, en bijna geen enkele soort kan dan domineeren waardoor er ruimte blijft voor veel soorten
-	  - En daarom gaat de biodiversiteit omhoog
+- (moved to standalone note [Geen enkele soort kan domineren, waardoor er ruimte blijft voor veel soorten](<./geen_enkele_soort_kan_domineren_waardoor_er_ruimte_blijft_voor_veel_soorten.md>))
 
 **Hyperdiversiteit**
 - Betekent eigenlijk gewoon super/hyper biodiversiteit, geen echte term in de biologie
@@ -109,9 +105,7 @@ Er zijn 1500 soorten planten in Engeland en het regenwoud zit met 900 verschille
 Biodiversiteit is goed voor de economie. Een biodivers bos of gebied met veel soorten groeit sneller dan een monocultuur bos of gebied.
 
 **Waarom het sneller groeit**
-- In een monocultuur concurreren planten met elkaar voor dezelfde voedingsstoffen
-- Bij biodiversiteit heeft elke fauna en flora een andere voedingsstof nodig
-- Dus niet elke plant heeft dezelfde voeding nodig en ze hoeven niet met elkaar te strijden
+- (moved to standalone note [Geen enkele soort kan domineren, waardoor er ruimte blijft voor veel soorten](<./geen_enkele_soort_kan_domineren_waardoor_er_ruimte_blijft_voor_veel_soorten.md>))
 
 **Gevolgen voor de economie**
 - Economie gaat omhoog doordat er bijvoorbeeld meer hout gekapt kan worden, omdat bomen sneller groeien door de biodiversiteit
@@ -260,7 +254,7 @@ Een organisme is autotroof als het zijn eigen voedsel maakt. Heterotroof is alle
 
 > [!info] Referenties: [Ecosystem service - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem_service)
 
-**Natuurbeheer:** natuur bijhouden; Nederlandse natuur kan zichzelf niet in gang houden omdat Nederland houdt om alle bij te houden; zonder actief beheer gaan ecosysteem hun functies verliezen(more generally: functions lose their functions when not being/in use)
+**Natuurbeheer:** natuur bijhouden; (rest moved to standalone note [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>))
 
 Noord-Hollandse duingebied
 
@@ -545,8 +539,7 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 - West-Europa is meestal alleen maar cultuurgraslanden
 - 78% van Nederland is grasland?
 - Meeste graslanden worden gebruikt voor agrarische doelen (koeien en nog meer, idk specifiek)
-- Zonder onderhoud veranderen cultuurgraslanden in bos
-  - Dit process van pioniersoorten naar bos heet successie
+- (moved to standalone note [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>))
 
 **Voorbeelden van beheer**
 - Maaien

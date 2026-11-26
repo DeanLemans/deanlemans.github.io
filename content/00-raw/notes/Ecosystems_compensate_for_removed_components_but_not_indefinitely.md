@@ -16,17 +16,13 @@ description: ecosystems can handle losing parts, but not forever
 
 new plants will grow, but supply is unfortunately on infinite
 
-## From my notes
-
-From [biologie_les_notities](<./biologie_les_notities.md>):
-
 - Hoe meer biodiversiteit, hoe meer het ecosysteem tegen schade en druk kan.
 - Een gezond ecosysteem is in balans
 - Actie is reactie (loop)
 
 click for origin ["Ultimately the goal is to have an ecosystem in equilibrium"](<../00_00-archive/Mossariums’_How_To_Guide.md>)
 
-From [ecosysteem_project](<./ecosysteem_project.md>): "Rekening houden met stikstofen schijtkringloop… wie poept waar en wat doet er iets mee, dat moet kloppen"
+click for origin ["Rekening houden met stikstofen schijtkringloop… wie poept waar en wat doet er iets mee, dat moet kloppen"](<./ecosysteem_project.md>)
 
 ## Related
 

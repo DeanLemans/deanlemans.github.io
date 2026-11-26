@@ -1,6 +1,7 @@
 ---
-title: Strategy is more important than then the plan
+title: Execution matters more then the plan itself
 aliases:
+  - Strategy is more important than then the plan
   - strategy is more important than then the plan
   - Strategy is more important than the plan
 created: 2026-07-12
@@ -14,7 +15,7 @@ id: 547v3vyp8uhdspn9f3zt5dimyp581q
 description: strategy matters more than the plan
 ---
 
-# Strategy is more important than then the plan
+# Execution matters more then the plan itself
 
 plans are great and all, but how you exercise/do them matters more then the plan itself.
 

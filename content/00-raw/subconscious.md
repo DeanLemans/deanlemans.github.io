@@ -163,7 +163,7 @@ A hypocrite, saying without doing, giving advice and not doing it himself, my da
 He makes delicious food, cleans, dishes, and washes clothes.
 He become so weak? Soft. Compared to before, its still there but buried under in how one should act in the past he would have been different. But now with the divorce getting older. Stress because of me, changed because of my change.
 Idk
-He should follow his own advice and lead by example, i copy (subcosiously) what he does, not what he says. Word are cheap, talk has no direct value, it is an amplifier of what is, it strengthens examples. Not replaces them.
+(moved to standalone note [Talk is an amplifier of what is, it strengthens examples, not replaces them](<./notes/talk_is_an_amplifier_of_what_is_it_strengthens_examples_not_replaces_them.md>))
 Until he asks for help or fucks up to bad, i aint helping his ass when most of his health faults are his own, he could be way healthier, but prefers hedoism?
 Thing to thing, not not head to knies.
 
@@ -250,7 +250,7 @@ so many times, i have held on to the pieces of the past, and just waiting for th
 
 im currently trying to integrate a [planner](https://github.com/ivan-lednev/obsidian-day-planner) and [tasker](https://github.com/obsidian-tasks-group/obsidian-tasks) into my vault.(i also hope somebody is going to integrate the dataview plugin into quartz)
 
-i was motion without action, now i am better(the before)
+(moved to standalone note [In motion but not in action](<./notes/in_motion_but_not_in_action.md>))
 
 # 2025-11-02
 
@@ -268,7 +268,7 @@ Hidden behind the mask of pragmatism, lies the dreamer of the improbable. And eg
 
 # 2025-10-21
 
-The idea of self insight must be lessend, i must actually change, praticialityego
+(moved to standalone note [In motion but not in action](<./notes/in_motion_but_not_in_action.md>))
 
 Scab given life
 
@@ -429,9 +429,7 @@ Truth in lies, lies in truth.
 Metaphors:
 The dolls around my bed represent my inner child and my the dreamer, its also a statement that I will never abandon them for they are in the center of my identity and are one of my pillars that support my identity. (If they get destroyed for one reason or another I will try to recover them and/or buy new ones, this is too prevent my identity from collapsing)
 
-You temporary rise the level of your motivation and you fall to the level of your
-Established system. (You foundation/your anchor)
-Repeat this process and you will improve indefinitely.
+(moved to standalone note [You fall to the level of your systems](<./notes/you_fall_to_the_level_of_your_systems.md>))
 
 Habit breaking:
 Too much on phone; put away my phone, dont have my phone with me and say that I will not touch it with willpower, for that is just an excuse of fallback.
@@ -481,12 +479,13 @@ I dont think im that smart, i just stand on the shoulders of titans. But i dont 
 With the refinement of music ongong, i am turning yet more complete.
 
 - [ ] New rule about i discovered. Do not make you hobby your job. But also dont make you job all too shitty, do something you would almost do as an hobby. **important**
+[If i turn my hobby into work, i will not enjoy it anymore](<./notes/if_i_turn_my_hobby_into_work_i_will_not_enjoy_it_anymore.md>)
 
 Do not fall into the trap of fresh start. Just do it right now. But if possible use to advantage
 
-**small consistent changes, change your system**
+(moved to standalone note [You fall to the level of your systems](<./notes/you_fall_to_the_level_of_your_systems.md>))
 
-- [ ] i critisize people in my mind of how they can improven. When i dont even havr those things myself. **Change.** #important
+(moved to standalone note [Talk is an amplifier of what is, it strengthens examples, not replaces them](<./notes/talk_is_an_amplifier_of_what_is_it_strengthens_examples_not_replaces_them.md>))
 
 Rule discoverd. **do not invole myself in politics.**
 
@@ -589,8 +588,7 @@ I can do things before and after work.
 
 Love thyself.
 
-In motion but not in action.
-**action is needed**
+(moved to standalone note [In motion but not in action](<./notes/in_motion_but_not_in_action.md>))
 
 Funny reacion: i am Dean/ik ben dean.
 Reason: i am batman satire
@@ -669,11 +667,9 @@ My thought/words fill the crevases of my mind.
 The cement too fix.
 But it is only 1 thing. I need another material too structure mysel/improve the foundation.
 
-I am in motion but not in action.
-One of my bigger problems, to be honest.
+(moved to standalone note [In motion but not in action](<./notes/in_motion_but_not_in_action.md>))
 
-Still procrastinating with writhing this down instead of doing homework.
-This = writhing my thoughts down.
+(moved to standalone note [In motion but not in action](<./notes/in_motion_but_not_in_action.md>))
 
 Slacking in my meditation again. Need too do more. For letting out steam
 Too express myself in my own mind
@@ -695,10 +691,7 @@ i/me/you discovery. Too be less lazy. Extremely #important
 
 Too run an an uncencored ai on my computer. Dolphin mixtral
 
-Providing problems, in and of itself is not a bad thing.
-An assumption is that providing/proofing that a problem exist but not giving an immediate solution is a bad thing.
-That is not the case.
-just saying that a problem exist can go a long way too solving said problem. #important
+(moved to standalone note [Providing problems, in and of itself is not a bad thing](<./notes/providing_problems_in_and_of_itself_is_not_a_bad_thing.md>))
 
 Everyones solutiom is different. #important
 
@@ -744,7 +737,7 @@ Self-disatisfaction, self-improvement, self-rediscovery. Looping forever and eve
 Destroy the ilusions, see who you really are, how did you feel? The truth.
 Even if not 100% objective, it is seeing deeper who you really are
 
-You fall to the level of your systems.
+(moved to standalone note [You fall to the level of your systems](<./notes/you_fall_to_the_level_of_your_systems.md>))
 
 Apply: consistensy/decipline and meditations/reflections. (Only compare yourself too yourself, can look to other people for inspiration)
 

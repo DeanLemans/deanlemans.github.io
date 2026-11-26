@@ -44,7 +44,7 @@ note only moves (folder or type) when its stage changes.
 	- where it came from if aplicable
 	- like my [smart notes notes](<./How_to_Take_Smart_Notes._Notes.md>) and dream stuff
 - connect = pulling out 1 standalone claim that passes tests and linking it to other notes
-	- the test: [fundemental rules for evergreen notes](<./fundemental rules for evergreen notes.md>)
+	- the test: [fundemental\_rules\_for\_evergreen\_notes](<./fundemental_rules_for_evergreen_notes.md>)
 	- these get [atomic permanent zettel](<./atomic_permanent_zettel.md>) type, all of them in [all_atomic_notes](<../MOC/all_atomic_notes.base>)
 - create = permanent notes put together into smth for other people
 	- a [blog](<./guide_for_future_blog_i_havnt_even_written_yet.md>), a project writeup, a portfolio page, a raport, a book, ETC

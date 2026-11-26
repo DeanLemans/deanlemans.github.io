@@ -1,6 +1,7 @@
 ---
-title: Dont be wikipedia
+title: Recreating public knowledge is inefficient
 aliases:
+  - Dont be wikipedia
   - dont be wikipedia
 created: 2026-05-17
 modified: 2026-11-26
@@ -13,7 +14,7 @@ id: k395dlncviospwqkpau7o6mzxwn6wj
 description: write your own thinking, dont copy wikipedia
 ---
 
-# Dont be wikipedia
+# Recreating public knowledge is inefficient
 
 > [!tip] Dont be Wikipedia
 > In a PKM, its easy to end up duplicating public knowledge that already exists elsewhere or is otherwise widely known.
@@ -30,6 +31,6 @@ description: write your own thinking, dont copy wikipedia
 
 ## Related
 
-[Dont be a hoarder-archivist fallacy-collectors fallacy](<./dont_be_a_hoarder-archivist_fallacy-collectors_fallacy.md>)
+[Dont be a hoarder-archivist fallacy-collectors fallacy](<./collecting_stuff_is_not_the_same_as_learning_it.md>)
 
 [Note-taking MOC](<../MOC/note_taking_moc.md>)

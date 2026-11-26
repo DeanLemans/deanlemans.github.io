@@ -19,7 +19,7 @@ zettel/notes/permanent/atomic/evergreen all refer to the same thing
 when something is this type of note, doesnt mean its the final form.
 
 it must comply with these rules
-[fundemental rules for evergreen notes](<./fundemental rules for evergreen notes.md>)
+[fundemental\_rules\_for\_evergreen\_notes](<./fundemental_rules_for_evergreen_notes.md>)
 
 it prone to change and updates and such
 
