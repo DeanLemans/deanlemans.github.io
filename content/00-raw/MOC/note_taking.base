@@ -1,3 +1,6 @@
+properties:
+  file.name:
+    displayName: links
 views:
   - type: table
     name: Table
@@ -9,6 +12,3 @@ views:
       - file.name
       - created
       - modified
-properties:
-  file.name:
-    displayName: links
