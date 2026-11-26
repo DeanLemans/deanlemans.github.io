@@ -3,7 +3,7 @@ views:
     name: Table
     filters:
       and:
-        - type.containsAny("[Atomic permanent zettel](<./atomic_permanent_zettel.md>)")
+        - type == "growing note"
     sort:
       - property: file.name
         direction: ASC

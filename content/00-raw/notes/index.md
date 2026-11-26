@@ -14,7 +14,7 @@ contains notes and thoughs and insights of mine of mine,
 
 see the MOC
 
-![moc_collector](<../MOC/moc_collector.base>)
+![all_mocs](<../MOC/all_mocs.base>)
 
 ## Related
 

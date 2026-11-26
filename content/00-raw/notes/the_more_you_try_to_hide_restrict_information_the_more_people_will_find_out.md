@@ -1,5 +1,5 @@
 ---
-title: Streisand effect
+title: The more you try to hide/restrict information the more people will find out
 aliases:
   - streisand_effect
   - Streisand Effect
@@ -7,7 +7,7 @@ aliases:
 created: 2026-03-17
 modified: 2026-11-26
 unlisted: false
-type: fleeting
+type: growing note
 tags:
   - philosophy
 publish: true
@@ -15,9 +15,7 @@ id: zch5n6qsx1jvhdx6bacvymcbfrr2k0
 description: the streisand effect
 ---
 
-# Streisand effect
-
-the more you try to hide/restrict information the more people will find out.
+# The more you try to hide/restrict information the more people will find out
 
 The Streisand effect is an (unintended) consequence of attempts to hide, remove, or censor information, where the effort instead backfires by increasing awareness of that information.
 

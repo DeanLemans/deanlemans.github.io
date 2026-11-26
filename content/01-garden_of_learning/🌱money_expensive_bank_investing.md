@@ -56,7 +56,7 @@ crypto trading
 
 [Emergency fund](<../00-raw/notes/emergency_fund.md>)
 
-[Building a emergency fund](<../00-raw/notes/building_a_emergency_fund.md>)
+[Building a emergency fund](<../00-raw/notes/the_absolute_minimum_of_what_you_should_put_into_a_emergency_fund_is_10_percent_of_all_income.md>)
 
 investing vs pension
 

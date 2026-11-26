@@ -6,7 +6,7 @@ aliases:
 created: 2026-09-23
 modified: 2026-11-26
 unlisted: false
-type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
+type: growing note
 tags:
   - note-taking
 publish: true

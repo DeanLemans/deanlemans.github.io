@@ -35,7 +35,7 @@ child of [Mind moc](<./mind_moc.md>)
 - [Using rationality to align thinking](<../notes/Using_rationality_to_align_thinking.md>)
 - [Using Pragmatism to increase effecifeness of being](<../notes/Using_Pragmatism_to_increase_effecifeness_of_being.md>)
 - [Strategy is more important than the plan](<../notes/execution_matters_more_then_the_plan_itself.md>)
-- [Streisand effect](<../notes/streisand_effect.md>)
+- [Streisand effect](<../notes/the_more_you_try_to_hide_restrict_information_the_more_people_will_find_out.md>)
 
 ## Me
 
@@ -45,4 +45,4 @@ child of [Mind moc](<./mind_moc.md>)
 
 ---
 
-![philosophy](<./philosophy.base>)
+![philosophy_unsorted](<./philosophy_unsorted.base>)

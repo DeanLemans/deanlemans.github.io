@@ -3,7 +3,7 @@ title: Constraints force creativity
 created: 2026-11-26
 modified: 2026-11-26
 unlisted:
-type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
+type: growing note
 publish: true
 id: valcjhyuhj4nck5qk57ts845lzby14
 ---

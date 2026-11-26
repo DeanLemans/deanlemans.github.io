@@ -2,6 +2,7 @@
 title: atomic_permanent_zettel Type note
 aliases:
   - Atomic permanent zettel
+  - Growing note
 created: 2026-09-28
 modified: 2026-11-26
 unlisted: false
@@ -26,8 +27,8 @@ it prone to change and updates and such
 [My lifesycle of notes](<./my_lifesycle_of_notes.md>)
 [Vault rules](<../../vault_rules.md>)
 
-![all_atomic_notes](<../MOC/all_atomic_notes.base>)
-[all_atomic_notes](<../MOC/all_atomic_notes.base>)
+![all_growing_notes](<../MOC/all_growing_notes.base>)
+[all_growing_notes](<../MOC/all_growing_notes.base>)
 
 ## References
 

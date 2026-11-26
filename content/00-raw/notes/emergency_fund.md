@@ -25,6 +25,6 @@ And is should only draw from it when necary, this is the opposite of a [checking
 
 ## Related
 
-[Building a emergency fund](<./building_a_emergency_fund.md>)
+[Building a emergency fund](<./the_absolute_minimum_of_what_you_should_put_into_a_emergency_fund_is_10_percent_of_all_income.md>)
 
 How to get that money? Get a fucking job, when having a certain amount of income you can like start like investing [Money expensive bank investing](<../../01-garden_of_learning/🌱money_expensive_bank_investing.md>)

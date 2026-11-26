@@ -32,7 +32,7 @@ How? Idk bro, just talk to people I guess, but dont be overbearing.
 
 ---
 
-![toegepaste_biologie_moc](<./toegepaste_biologie_moc.base>)
+![toegepaste_biologie_notes](<./toegepaste_biologie_notes.base>)
 
 ### School canvas i made
 

@@ -47,7 +47,7 @@ skincare:
 
 [Improving my sleep](<../../01-garden_of_learning/🌿improving_my_sleep.md>)
 
-![body_stuff](<./body_stuff.base>)
+![body_notes](<./body_notes.base>)
 
 ## References
 

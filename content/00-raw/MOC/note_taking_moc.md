@@ -42,4 +42,4 @@ part of the [Mind moc](<./mind_moc.md>)
 
 ---
 
-![note_taking](<./note_taking.base>)
+![note_taking_unsorted](<./note_taking_unsorted.base>)

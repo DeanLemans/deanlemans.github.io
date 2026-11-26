@@ -9,7 +9,7 @@ id: q2f5stj3tl2ic4xt6y57fld6y4ba6x
 
 # Fundamental rules for evergreen notes
 
-1. decontextualized
-2. [not wikipedia](<./recreating_public_knowledge_is_inefficient.md>)
-3. [atomic](<./atomic_permanent_zettel.md>)
-4. not hierarchical
+1. [not wikipedia](<./recreating_public_knowledge_is_inefficient.md>)
+2. [atomic](<./atomic_permanent_zettel.md>)
+3. not hierarchical
+4. title as prose
