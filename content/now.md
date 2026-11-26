@@ -1,14 +1,14 @@
 ---
-unlisted: false
 title: /now
-tags: []
-publish: true
-modified: 2026-09-30
-id: f4r9ctuvy1wqcixhkzvfe1ah4i9uso
-description: "what im doing now"
-created: 2026-03-17
 aliases:
   - Now
+created: 2026-03-17
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: f4r9ctuvy1wqcixhkzvfe1ah4i9uso
+description: "what im doing now"
 ---
 
 # /now

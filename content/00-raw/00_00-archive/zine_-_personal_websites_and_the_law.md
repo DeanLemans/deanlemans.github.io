@@ -1,17 +1,17 @@
 ---
-unlisted: true
 title: Zine - personal websites and the law
-source: https://avas.bearblog.dev/zine-law/
-publish: false
-modified: 2026-11-16
-id: 9tnic5cfcezsljdq4g728k854tg6tv
-description: turned a submission into a zine.
-created: 2025-10-31
-author:
-  - "[[ava's blog]]"
 aliases:
   - Zine - personal websites and the law
   - 01KQQV6TTF16ZWKJJKX1PXB2GD
+created: 2025-10-31
+modified: 2026-11-26
+unlisted: true
+source: https://avas.bearblog.dev/zine-law/
+publish: false
+id: 9tnic5cfcezsljdq4g728k854tg6tv
+description: turned a submission into a zine.
+author:
+  - "[[ava's blog]]"
 ---
 
 > [!danger] NOT MINE

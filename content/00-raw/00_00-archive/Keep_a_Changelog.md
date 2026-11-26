@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: Keep a Changelog
-tags: []
-source: https://keepachangelog.com/en/1.1.0/
-publish: true
-modified: 2026-11-16
-id: 7vy99f7c3ujr7iiubqef2dl2yl9019
-description: Don’t let your friends dump git logs into changelogs.
-created: 2025-09-29
-author:
 aliases:
   - Keep a Changelog
   - 01KQQV6TVB3NPADVZP26JQJJVG
+created: 2025-09-29
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://keepachangelog.com/en/1.1.0/
+publish: true
+id: 7vy99f7c3ujr7iiubqef2dl2yl9019
+description: Don’t let your friends dump git logs into changelogs.
+author:
 ---
 
 > [!danger] NOT MINE

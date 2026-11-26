@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: Developer Certificate of Origin
-tags: []
-source: https://en.wikipedia.org/wiki/Developer_Certificate_of_Origin
-publish: true
-modified: 2026-11-16
-id: q3zye0nyp5vqbnmhxz0c7dspjlh084
-description:
-created: 2025-09-29
-author:
-  - "[[Contributors to Wikimedia projects]]"
 aliases:
   - Developer Certificate of Origin - Wikipedia
   - 01KQQV6TVZH679984D3JZ9TTX5
+created: 2025-09-29
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://en.wikipedia.org/wiki/Developer_Certificate_of_Origin
+publish: true
+id: q3zye0nyp5vqbnmhxz0c7dspjlh084
+description:
+author:
+  - "[[Contributors to Wikimedia projects]]"
 ---
 
 > [!danger] NOT MINE

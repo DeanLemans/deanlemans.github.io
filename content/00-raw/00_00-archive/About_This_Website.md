@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: About This Website
+aliases:
+  - About This Website
+created: 2026-05-09
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://gwern.net/about#confidence-tags
 published:
 publish: "true"
-modified: 2026-09-30
 id: ntxbjar9xrzon9u7ig4jltlfy6auk1
 description: Meta page describing Gwern.net site ideals of stable long-term essays which improve over time; idea sources and writing methodology; metadata deﬁnitions; site statistics; copyright license.
-created: 2026-05-09
 author:
   - Gwern
-aliases:
-  - About This Website
 ---
 
 > [!danger] NOT MINE

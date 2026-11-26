@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: Quotes
+aliases:
+  - quotes
+created: 2026-02-02
+modified: 2026-11-26
+unlisted: false
 tags:
   - dreamy
 publish: true
-modified: 2026-10-25
 id: paeo5cnewzvv6jjgnvul1zcdozis1x
 description: stuff from novels i read, quotes, i found them somewhere and i put them here
-created: 2026-02-02
-aliases:
-  - quotes
 ---
 
 # Quotes
@@ -37,7 +37,7 @@ Then, in the corner of their vision, like a phantom, a flicker, a momentary mira
 
 > "for richer, for poorer, in sickness and in health"
 
-> "The best long-term investment? Land. Real-estate. Thats why there isnt an acre of land left for sale on Earth. It was such a good investment that it was invested in."
+> "The best long-term investment? Land. Real-estate. That's why there isn't an acre of land left for sale on Earth. It was such a good investment that it was invested in."
 
 > "I dont speak", Bijaz said. "I operate a machine called language. It creaks and groans, but is mine own."
 
@@ -59,7 +59,7 @@ Then, in the corner of their vision, like a phantom, a flicker, a momentary mira
 
 > If you view everything through the lens of fear, then you tend to stay in retreat mode. You can just as easily see a crisis or problem as a challenge, an opportunity to prove your mettle, the chance to strengthen, toughen, and forge yourself.
 
-Do you know what kind of opportunity the average person has? Fuck-all. If youre not born in the right family, have the right connections, and go to the right schools, youre pretty much stuck kissing the ass of anyone one rung above you on the ladder while hoping theyll slip up badly enough you can take their spot. Worse, your fortunes can turn in a blink. Spent ten years working your way up to middle management in your department? Too fucking bad, some shareholders decided your entire division needs to be pruned to meet some elusive goal or to make the curve on their graphs look smoother. Good luck starting from the bottom again. Theres no one to blame but yourself for failing to read the room.
+Do you know what kind of opportunity the average person has? Fuck-all. If youre not born in the right family, have the right connections, and go to the right schools, youre pretty much stuck kissing the ass of anyone one rung above you on the ladder while hoping theyll slip up badly enough you can take their spot. Worse, your fortunes can turn in a blink. Spent ten years working your way up to middle management in your department? Too fucking bad, some shareholders decided your entire division needs to be pruned to meet some elusive goal or to make the curve on their graphs look smoother. Good luck starting from the bottom again. There's no one to blame but yourself for failing to read the room.
 
 Deadvods are videos, usually uploaded to a site like YouTube or one of its competitors, which features a content creator doing … whatever it is that they normally do. Game, beauty, movie reviews, commentary on events, creating memes, uploading minidocumentaries, etc. On a mechanical level, theyre not so different from a normal channel. Except that the creator is dead. The videos are prerecorded. Often by an ill content creator, or one who is planning on taking their own life. They often make light of their own demise, using it as a macabre punchline which resonates well with an equally dead-inside generation of viewers. With the advent of greater deepfakes, the number of such videos, even created against the explicit desires of their once-living creators, had increased tremendously.
 
@@ -67,13 +67,13 @@ Deadvods are videos, usually uploaded to a site like YouTube or one of its compe
 
 > "My greatest motivator? Laziness, the will to not have to do much in the future."
 
-> We need a new minority to pin things on. Its becoming increasingly difficult to blame trans people or the gays. I cant think of any new group to marginalize though. We have a few options, but none of them fit all of our criteria: 1. We need them to be relatively poor. 2. We cant have that group be associated with us politically already. 3. They need a distinct culture. 4. They cant be a group thats well integrated with our own community. 5. The less media representation they have, the better. Well take care of first impressions. 6. If they have historical reasons for being disliked, then that would be a bonus. Im thinking we can have the people in the south turn against the French? Theres a small but strong French community around New Orleans that we could pin things on. But then the actual French are pretty strong, so it could blow back against us. Ideas?
+> We need a new minority to pin things on. Its becoming increasingly difficult to blame trans people or the gays. I cant think of any new group to marginalize though. We have a few options, but none of them fit all of our criteria: 1. We need them to be relatively poor. 2. We cant have that group be associated with us politically already. 3. They need a distinct culture. 4. They cant be a group that's well integrated with our own community. 5. The less media representation they have, the better. Well take care of first impressions. 6. If they have historical reasons for being disliked, then that would be a bonus. Im thinking we can have the people in the south turn against the French? There's a small but strong French community around New Orleans that we could pin things on. But then the actual French are pretty strong, so it could blow back against us. Ideas?
 
 > heres meaning to be found in a stagnant life
 
 > I do have faith in you, **HATE**. Im mostly teasing you to keep your mood up. Youre unusually motivated by antagonism, even of the more friendly variety. But I do think that, if you set your mind to it, youll master this in due time.
 
-She doesnt talk and she doesnt grow up in her head, but she has a clever red hand with a clever red switch and a knife as long as fangs in her other hand, the normal fleshy hand, and she sneaks better than the others. She doesnt grow up, but she grows silent in her steps and she grows sneaky with her knife and sharp with her eyes. The pictures on the screen tell a story, a story of a girl who runs fast and sneaky and who has a long knife. She hunts in the houses and she hunts in the woods where there are scary beasts, and the story is of many dead monsters and many children who lived because they met the girl with the red hand who wouldnt grow up.
+She doesnt talk and she doesnt grow up in her head, but she has a clever red hand with a clever red switch and a knife as long as fangs in her other hand, the normal fleshy hand, and she sneaks better than the others. She doesnt grow up, but she grows silent in her steps and she grows sneaky with her knife and sharp with her eyes. The pictures on the screen tell a story, a story of a girl who runs fast and sneaky and who has a long knife. She hunts in the houses and she hunts in the woods where there are scary beasts, and the story is of many dead monsters and many children who lived because they met the girl with the red hand who wouldn't grow up.
 
 > For thousands of years our relationship to this emotion has evolved, from a primitive fear of nature, to generalized anxiety about the future, to the fearful attitude that now dominates us. As rational, productive adults we are called upon to finally overcome this downward trend and to evolve beyond our fears.
 
@@ -132,8 +132,8 @@ knife the way the busy man showed her, and then she pushes as hard as she can. T
 > - Tenet, The First : There is no soul or anything resembling it. Mans consciousness is purely a function of the physical interactions between itsy bitsy thingumajigs in his brain. Women are of course beyond belief.
 > - Corollary, The First: If we are indeed entirely physical entities, every aspect of us is subject to the vagaries of the environment, and I dont mean the weather. Even our thoughts, decisions and ideas are a function of the physical state of the brain; which in turn depends on its previous state, and so on...ad infinitum.
 > Old Corollary always was a presumptuous kid.
-> - Corollary, The Second: Physical dependence of mental states eliminates free will and choice. We become automata. The nice thing is that this solves the human/AI debate rather neatly. And neatness isnt one of the Ten Commandments. Or is it? Maybe it was put into the fine print.
-> - Corollary, The Third: Lack of choice leads to the trivialisation of all moral and behavioural questions, the negation of all thats good and bad and an emptiness of tautological dimensions.
+> - Corollary, The Second: Physical dependence of mental states eliminates free will and choice. We become automata. The nice thing is that this solves the human/AI debate rather neatly. And neatness isn't one of the Ten Commandments. Or is it? Maybe it was put into the fine print.
+> - Corollary, The Third: Lack of choice leads to the trivialisation of all moral and behavioural questions, the negation of all that's good and bad and an emptiness of tautological dimensions.
 > - Footnote, The Rescuer: Being a philosopher, I cant afford to resolve everything in a couple of paragraphs, so I resort to hierachial reductionism...or some such anachronism (notice my fondness for words I cant pronounce). At a fundamental level, everything can be explained in principle by physical laws, notwithstanding the Uncertainty Principle. Still, one can try to explain stuff at higher hierachial levels. For instance, I can try to explain human behaviour on the basis of behavioural patterns, analogies and edifying assumptions, rather than interactions between neurons in the brain. Phew! For a moment there, I thought I was out of a pastime.
 
 > "Volwasenen willen liever done alsof wij het niet snappen waarover zij het hebben."
@@ -222,7 +222,7 @@ She watches as the beasts head comes around the corner, and she looks into its b
 
 > "You do not need to leave your room. Remain sitting at your table and listen. Do not even listen, simply wait, be quiet, still and solitary. The world will freely offer itself to you to be unmasked, it has no choice, it will roll in ecstasy at your feet."
 
-> Thats the pain problem with AI. It all sounds good on first scan, because its verbose and well-written text. But the content doesnt make much sense if you read slowly and think about it.
+> That's the pain problem with AI. It all sounds good on first scan, because its verbose and well-written text. But the content doesnt make much sense if you read slowly and think about it.
 
 > A sage gets punched in the face. The sage responds: "Please show me my mistake that I am blind to, so that I can correct it or try to make up for it."
 
@@ -237,7 +237,7 @@ She watches as the beasts head comes around the corner, and she looks into its b
 
 > Such carelessness breaks one of the cardinal rules of keeping a low profile; never commit more than one crime at a time
 
-> Renzo, and most other individualists, admit that individualist anarchists and egoists will never be anything but a small minority of people. Because embracing truth and authenticity requires admitting all of the frameworks of morality, justice, solidarity, right and wrong, etc. you were raised with are all relative and made up. And thats terrifying!
+> Renzo, and most other individualists, admit that individualist anarchists and egoists will never be anything but a small minority of people. Because embracing truth and authenticity requires admitting all of the frameworks of morality, justice, solidarity, right and wrong, etc. you were raised with are all relative and made up. And that's terrifying!
 
 > Anarchism, which is the natural liberty of the individual freed from the odious yoke of spiritual and material rulers, is not the construction of a new and suffocating society. It is a decisive fight against all societies-christian, democratic, socialist, communist, etc., etc.
 
@@ -282,7 +282,7 @@ She watches as the beasts head comes around the corner, and she looks into its b
 
 > "The most effective way to change your habits is to focus not on what you want to achieve, but on who you wish to become."
 
-> "for her mediocrity wasnt failure. It was betrayal"
+> "for her mediocrity wasn't failure. It was betrayal"
 
 > "Motivation is what gets you started. Habit is what keeps you going."
 
@@ -300,7 +300,7 @@ She watches as the beasts head comes around the corner, and she looks into its b
 
 > "Absorb what is useful. Discard what is not. Add what is uniquely your own."
 
-> "Life isnt about finding yourself. Life is about creating yourself."
+> "Life isn't about finding yourself. Life is about creating yourself."
 
 She watches as the beasts head comes around the corner, and she looks into its black eyes, hungry eyes. The numb little girl did listen well when the busy man in the green clothes gave her the red switch and the long knife and said: "When your mama and your papa is gone, and your brother and your sister is gone, and youre all alone, and there is a scary beast, press this red button and keep it pressed, and take this knife and hold it so." And the busy man showed her how to hold the knife. "And when the scary beast comes close and you cant run and nobody is there, then you hold the knife and you push as hard as you can and you keep the button pressed." The little girl keeps the button pressed and the beast comes closer and there is nobody else. So she holds the
 
@@ -318,7 +318,7 @@ She watches as the beasts head comes around the corner, and she looks into its b
 > "Truth in lies, lies in truth."
 
 Im thoroughly memory safety pilled
-A lot of people using Zig and interacting with the Zig community seem to become engineering pilled. Thats a way more potent pill.
+A lot of people using Zig and interacting with the Zig community seem to become engineering pilled. That's a way more potent pill.
 
 > "But people dont always know whats good for them."
 
@@ -376,7 +376,7 @@ The lion had spent its entire life training to fight against men, but it was not
 
 > ## SIRE, I AM FROM THE OTHER COUNTRY
 >
-> We are bored in the city, there is no longer any Temple of the Sun. Between the legs of the women walking by, the dadaists imagined a monkey wrench and the surrealists a crystal cup. Thats lost. We know how to read every promise in faces--the latest stage of morphology. The poetry of the billboards lasted twenty years. We are bored in the city, we really have to strain to still discover mysteries on the sidewalk billboards, the latest state of humor and poetry:
+> We are bored in the city, there is no longer any Temple of the Sun. Between the legs of the women walking by, the dadaists imagined a monkey wrench and the surrealists a crystal cup. That's lost. We know how to read every promise in faces--the latest stage of morphology. The poetry of the billboards lasted twenty years. We are bored in the city, we really have to strain to still discover mysteries on the sidewalk billboards, the latest state of humor and poetry:
 >
 > - Shower
 > - Bath of the Patriarchs
@@ -398,7 +398,7 @@ The lion had spent its entire life training to fight against men, but it was not
 >
 > And the strange statue of Dr. Philippe Pinel, benefactor of the insane, in the last evenings of summer. To explore Paris.
 >
-> And you, forgotten, your memories ravaged by all the consternations of two hemispheres, stranded in the Red Cellars of Pali-Kao, without music and without geography, no longer setting out for the hacienda where the roots think of the child and where the wine is finished off with fables from an old almanac. Now thats finished. Youll never see the hacienda. It doesnt exist.
+> And you, forgotten, your memories ravaged by all the consternations of two hemispheres, stranded in the Red Cellars of Pali-Kao, without music and without geography, no longer setting out for the hacienda where the roots think of the child and where the wine is finished off with fables from an old almanac. Now that's finished. Youll never see the hacienda. It doesnt exist.
 >
 > _The hacienda must be built._
 >
@@ -448,9 +448,9 @@ The lion had spent its entire life training to fight against men, but it was not
 >
 > The economic obstacles are only apparent. We know that the more a place is set apart for free play, the more it influences peoples behavior and the greater is its force of attraction. This is demonstrated by the immense prestige of Monaco and Las Vegas--and Reno, that caricature of free love--although they are mere gambling places. Our first experimental city would live largely off tolerated and controlled tourism. Future avant-garde activities and productions would naturally tend to gravitate there. In a few years it would become the intellectual capital of the world and would be universally recognized as such.
 
-> Time by itself would still only result in failure, though. The issue was that one often realized the error of ones actions only when it was too late. An aspect could appear perfect to integrate at one moment, and only down the line would the Sword Saint realize it had been a mistake and would have to correct it. One correction would lead to more, and his entire Path could crumble. This was just another reason why most chose to focus on either a predetermined Path or have a far more focused scope, where even if they made a mistake, the consequences wouldnt be that bad.
+> Time by itself would still only result in failure, though. The issue was that one often realized the error of ones actions only when it was too late. An aspect could appear perfect to integrate at one moment, and only down the line would the Sword Saint realize it had been a mistake and would have to correct it. One correction would lead to more, and his entire Path could crumble. This was just another reason why most chose to focus on either a predetermined Path or have a far more focused scope, where even if they made a mistake, the consequences wouldn't be that bad.
 >
-> Fortunately for the Sword Saint, none of this applied to him, because unlike everyone else, he already knew the destination of his Path. He could already glimpse it. The core of his Transcendence remained the peak of his spring and his most ideal form, and while he couldnt enter it at will, he could always feel it. If something wasnt compatible with his ideal state of swordsmanship, he discarded it immediately without even thinking about it.
+> Fortunately for the Sword Saint, none of this applied to him, because unlike everyone else, he already knew the destination of his Path. He could already glimpse it. The core of his Transcendence remained the peak of his spring and his most ideal form, and while he couldn't enter it at will, he could always feel it. If something wasn't compatible with his ideal state of swordsmanship, he discarded it immediately without even thinking about it.
 >
 > Of course, even his ideal self grew as he grew, but it was always there, far ahead of the current him, serving as a milestone of where to go.
 
@@ -463,13 +463,13 @@ The lion had spent its entire life training to fight against men, but it was not
 > "I think, therefore I am" better =" i am my own"
 > - underlying system determines a large part of success.
 
-A lot like Stormild, her elemental nature shone through, making her innately more childish and flighty than a normal beast. This isnt to say she wasnt as smart as other monsters; it just meant that becoming more "mature" wasnt a prioritized development goal.
+A lot like Stormild, her elemental nature shone through, making her innately more childish and flighty than a normal beast. This isn't to say she wasn't as smart as other monsters; it just meant that becoming more "mature" wasn't a prioritized development goal.
 
 > If you must acknowledge my departure, heres how I want you to do it: Dont worry about the fucking internet. Eat, drink, be merry. Love your spouses. Play with your children. Run wild beneath the sun with your dogs. Let your cats curl up in your laps. Sing and dance skyclad beneath the moon and stars. Indulge in public fornication. Destroy your idols. Burn the churches down. Raze every prison to the ground. Smash the state. Seize the means of production. Shout at the Devil, curse God, and live free
 
 The notion that behavior can be separated into mutually exclusive components, such as mental or psychological aspects of behavior and purely physical aspects of behavior, is not sustainable given the current understanding of behavior. All psychological and emotional processes have a physiological basis, and all complicated behaviors (behaviors that are not simply reflex actions) have a significant emotional and psychological component. The old dualistic separation of mind and body is a myth and an unrealistic way to view nearly any type of behavior. This includes behaviors associated with substance use disorders and process addictions (e.g. compulsive gambling). Any designation of something as being "purely physical" or "purely psychological" reflects a misunderstanding of behavior in general.
 
-> The eye hummed. It was a sweet sound that Felix couldnt stand. It thundered across the horizon like a whale call, slipping through him like a sharp, freezing gale. His Aspects resonated with it, turning every piece of Felix on edge as metal drawn against metal. He convulsed, tossed back onto his knees.
+> The eye hummed. It was a sweet sound that Felix couldn't stand. It thundered across the horizon like a whale call, slipping through him like a sharp, freezing gale. His Aspects resonated with it, turning every piece of Felix on edge as metal drawn against metal. He convulsed, tossed back onto his knees.
 >
 > You Are Worthy.
 >

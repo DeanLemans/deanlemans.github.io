@@ -1,14 +1,14 @@
 ---
-unlisted: false
 title: Free (hosting) services
-tags: []
-publish: true
-modified: 2026-09-30
-id: hivv4vwup1mwe29ydx8t9g0tb52f59
-description: "free (hosting) services i found"
-created: 2026-09-19
 aliases:
   - Free services i found
+created: 2026-09-19
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: hivv4vwup1mwe29ydx8t9g0tb52f59
+description: "free (hosting) services i found"
 ---
 
 # Free (hosting) services

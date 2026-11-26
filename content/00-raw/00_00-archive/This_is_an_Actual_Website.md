@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: This is an Actual Website
-tags: []
-source: https://actualwebsite.org/
-publish: true
-modified: 2026-11-16
-id: jn7s7rh63ymswom2rzlef7bcj4jb56
-description: A less profane and non-Oedipal manifesto for a better World Wide Web
-created: 2025-10-26
-author:
-  - "[[Matthew Graybosch]]"
 aliases:
   - This is an Actual Website
   - 01KQQV6TTHH4QKV5BHB0NM6H7R
+created: 2025-10-26
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://actualwebsite.org/
+publish: true
+id: jn7s7rh63ymswom2rzlef7bcj4jb56
+description: A less profane and non-Oedipal manifesto for a better World Wide Web
+author:
+  - "[[Matthew Graybosch]]"
 ---
 
 > [!danger] NOT MINE

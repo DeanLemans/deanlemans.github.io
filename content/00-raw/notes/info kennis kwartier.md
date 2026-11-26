@@ -1,12 +1,12 @@
 ---
-unlisted:
 title: info/onderzoek Kennis kwartier
+created: 2026-11-18
+modified: 2026-11-26
+unlisted:
 tags:
   - toegepaste_biologie
 publish:
-modified: 2026-11-18
 id: v90uag20ypu649mmby8ue5bygpm0au
-created: 2026-11-18
 category: school
 ---
 

@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: About nownownow.com
-tags: []
-source: https://nownownow.com/about
-publish: true
-modified: 2026-11-16
-id: 1oa4h9r0z889klbxf9hf7br3k7vncp
-description: "nownownow.com: personal websites with a /now page"
-created: 2025-10-26
-author:
-  - "[[Derek Sivers]]"
 aliases:
   - About nownownow.com
   - 01KQQV6TTCH9B6K3SXMN7CWWVA
+created: 2025-10-26
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://nownownow.com/about
+publish: true
+id: 1oa4h9r0z889klbxf9hf7br3k7vncp
+description: "nownownow.com: personal websites with a /now page"
+author:
+  - "[[Derek Sivers]]"
 ---
 
 # About nownownow.com

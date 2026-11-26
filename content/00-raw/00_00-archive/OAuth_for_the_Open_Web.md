@@ -1,19 +1,19 @@
 ---
-unlisted: false
 title: OAuth for the Open Web
+aliases:
+  - OAuth for the Open Web
+  - 01KQQV6TV6SJY46MHTSEEDYJNP
+created: 2025-11-02
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://aaronparecki.com/2018/07/07/7/oauth-for-the-open-web
 published: 2018-07-07
 publish: true
-modified: 2026-11-16
 id: 6m7zk00sjmv10xvnicnk66ommt5tn4
 description:
-created: 2025-11-02
 author:
   - "[[Creating an Authorization Endpoint]]"
-aliases:
-  - OAuth for the Open Web
-  - 01KQQV6TV6SJY46MHTSEEDYJNP
 ---
 
 > [!danger] NOT MINE

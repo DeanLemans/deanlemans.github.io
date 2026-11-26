@@ -1,16 +1,16 @@
 ---
-unlisted:
 title: Samenwerking opdracht P2 2627
+aliases:
+  - Samenwerking opdracht P2 2627
+created: 2026-11-16
+modified: 2026-11-26
+unlisted:
 tags:
   - toegepaste_biologie
 publish:
-modified: 2026-11-18
 id: 5poajqaepjmybv6hti8uxctkcaga5s
 description: "samenwerking reflectie periode 2"
-created: 2026-11-16
 category: school
-aliases:
-  - Samenwerking opdracht P2 2627
 ---
 
 # Samenwerking opdracht P2 2627

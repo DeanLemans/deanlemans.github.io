@@ -1,14 +1,14 @@
 ---
-unlisted: false
 title: 00 Raw
-tags: []
-publish: true
-modified: 2026-10-25
-id: rk7wgp898ae6eyfcft97kubl5huq2k
-created: 2026-04-11
 aliases:
   - 00 Raw
   - 00 Hidden
+created: 2026-04-11
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: rk7wgp898ae6eyfcft97kubl5huq2k
 ---
 
 # 00 Raw
@@ -34,8 +34,8 @@ this is the true site/side of my site, the normal portion is filtered for normal
 ## Related
 
 - [notes](<./notes/index.md>)
-- [School moc](<./school_moc.md>)
-- [Body moc](<./body_moc.md>)
+- [School moc](<./MOC/school_moc.md>)
+- [Body moc](<./MOC/body_moc.md>)
 - [Project ideas](<./project_ideas.md>)
 - [01 Garden of Learning](<../01-garden_of_learning/index.md>)
 - [02 Digital Garden](<../02-digital_garden/index.md>)

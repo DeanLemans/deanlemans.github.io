@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: VCA (Veiligheid Certificaat Aannemer) les
-tags:
-  - toegepaste_biologie
-publish: true
-modified: 2026-11-20
-id: 3va1670n1a5gvf3mhj4cqtdm3l1365
-description: "notities van de vca les"
-created: 2026-09-17
-category: school
 aliases:
   - VCA les
   - 01M2QFNSJAYDM0RCX04MZQJ9KP
+created: 2026-09-17
+modified: 2026-11-26
+unlisted: false
+tags:
+  - toegepaste_biologie
+publish: true
+id: 3va1670n1a5gvf3mhj4cqtdm3l1365
+description: "notities van de vca les"
+category: school
 ---
 
 # VCA (Veiligheid Certificaat Aannemer) les
@@ -148,4 +148,3 @@ taken en verantwoordelijkheden van operationele medewerkers zijn:
 fouten toets;
 - onderaanemers vallen voor de werkgevers niet onder werknemers
 - als werknemer is jouw verplichting niet om gevaarlijke situaties te melden bij de inspectiedienst
-- 

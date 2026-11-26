@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: Tussenproduct 2 Week 5
-tags:
-  - toegepaste_biologie
-publish: true
-modified: 2026-11-16
-id: 6lm51qgfq2r2y14o4hs6xe1yer2m1z
-description: "tussenproduct 2, week 5"
-created: 2026-09-30
-category: school
 aliases:
   - Tussenproduct 2 week 5
   - 6lm51qgfq2r2y14o4hs6xe1yer2m1z
+created: 2026-09-30
+modified: 2026-11-26
+unlisted: false
+tags:
+  - toegepaste_biologie
+publish: true
+id: 6lm51qgfq2r2y14o4hs6xe1yer2m1z
+description: "tussenproduct 2, week 5"
+category: school
 ---
 
 # Tussenproduct 2 Week 5

@@ -1,17 +1,17 @@
 ---
-unlisted: true
 title: Price calculating garden maintence
+aliases:
+  - price_calculating_garden_maintence
+  - Price calculating garden maintence
+created: 2026-03-04
+modified: 2026-11-26
+unlisted: true
 tags:
   - research
   - green
 publish: true
-modified: 2026-09-30
 id: b6iflneywiuxf76uz0di0wibr0y4xc
 description: "what i charge per hour for garden work and extras"
-created: 2026-03-04
-aliases:
-  - price_calculating_garden_maintence
-  - Price calculating garden maintence
 ---
 
 # Price calculating garden maintence

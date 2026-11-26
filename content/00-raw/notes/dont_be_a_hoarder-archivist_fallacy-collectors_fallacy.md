@@ -1,17 +1,17 @@
 ---
+title: Dont be a hoarder. archivist fallacy
+aliases:
+  - dont be a hoarder. archavist fallacy. Collectors Fallacy
+  - Dont be a hoarder-archivist fallacy-collectors fallacy
+created: 2026-07-17
+modified: 2026-11-26
 unlisted: false
 type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
-title: Dont be a hoarder. archivist fallacy
 tags:
   - note-taking
 publish: true
-modified: 2026-11-18
 id: kxnyqsz4coe99ogfy8djvzxen837ug
 description: collecting stuff is not the same as learning it
-created: 2026-07-17
-aliases:
-  - Dont be a hoarder-archivist fallacy-collectors fallacy
-  - dont be a hoarder. archavist fallacy. Collectors Fallacy
 ---
 
 # Dont be a hoarder. archivist fallacy

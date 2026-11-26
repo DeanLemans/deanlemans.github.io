@@ -1,17 +1,17 @@
 ---
-unlisted: "true"
 title: The main differences between OpenBSD, FreeBSD, NetBSD and DragonFly BSD
+aliases:
+  - The main differences between OpenBSD, FreeBSD, NetBSD and DragonFly BSD
+created: 2026-10-25
+modified: 2026-11-26
+unlisted: "true"
 tags:
   - clippings
 source: "https://unixdigest.com/articles/the-main-differences-between-openbsd-freebsd-netbsd-and-dragonflybsd.html"
 published:
 publish: "true"
-modified: 2026-10-25
 description:
-created: 2026-10-25
 author:
-aliases:
-  - The main differences between OpenBSD, FreeBSD, NetBSD and DragonFly BSD
 ---
 
 > [!danger] NOT MINE

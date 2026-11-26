@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: Reflection on Project
+aliases:
+  - School project learning
+created: 2026-03-17
+modified: 2026-11-26
+unlisted: false
 tags:
   - sintlucas
 publish: false
-modified: 2026-11-16
 id: 15n3bay5sj211uxjl90o8hinouto4h
-created: 2026-03-17
 category: school
-aliases:
-  - School project learning
 ---
 
 [](<../../../static_files/software verdieping onderzoek.pdf>)

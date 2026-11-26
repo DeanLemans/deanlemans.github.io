@@ -4,3 +4,6 @@ views:
     filters:
       and:
         - category == "body"
+    order:
+      - file.name
+      - description

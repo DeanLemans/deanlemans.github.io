@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: A Manifesto To Return To Web 1.5
-tags: []
-source: https://cjthex.com/what-is-to-be-done/
-publish: true
-modified: 2026-11-16
-id: j1gth89zu71ljg76zrk6v2b8po38nh
-description:
-created: 2025-10-26
-author:
 aliases:
   - What Is To Be Done CJ The X
   - 01KQQV6TTF16ZWKJJKX1PXB2GD
+created: 2025-10-26
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://cjthex.com/what-is-to-be-done/
+publish: true
+id: j1gth89zu71ljg76zrk6v2b8po38nh
+description:
+author:
 ---
 
 > [!danger] NOT MINE

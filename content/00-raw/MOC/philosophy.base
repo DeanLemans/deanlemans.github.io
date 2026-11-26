@@ -1,14 +1,15 @@
-views:
-  - type: table
-    name: Table
-    filters:
-      and:
-        - file.tags.contains("philosophy")
-    order:
-      - title
-      - file.name
-      - created
-      - modified
 properties:
   file.name:
     displayName: links
+views:
+  - type: table
+    name: unsorted
+    filters:
+      and:
+        - file.tags.contains("philosophy")
+        - "!this.file.hasLink(file)"
+    order:
+      - file.name
+      - description
+      - created
+      - modified

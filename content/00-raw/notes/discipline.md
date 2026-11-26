@@ -1,16 +1,16 @@
 ---
+title: Discipline
+aliases:
+  - Discipline
+created: 2026-03-17
+modified: 2026-11-26
 unlisted: true
 type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
-title: Discipline
 tags:
   - philosophy
 publish: true
-modified: 2026-11-18
 id: uyx0nic3jrqz71zx25try7dfgu5o8x
 description: my take on discipline
-created: 2026-03-17
-aliases:
-  - Discipline
 ---
 
 # Discipline

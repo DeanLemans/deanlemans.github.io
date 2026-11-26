@@ -1,13 +1,13 @@
 ---
-unlisted: false
 title: /colophon
-tags: []
-publish: true
-modified: 2026-11-18
-id: gin5is7xobvzwbsnycdn8lzoncttr6
-created: 2026-04-30
 aliases:
   - colophon
+created: 2026-04-30
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: gin5is7xobvzwbsnycdn8lzoncttr6
 ---
 
 # /colophon
@@ -24,7 +24,7 @@ aliases:
 
 ### Why create (this) site
 
-- the inter-web has become a pool of utter hate and attention grabbing shorts nonsense, i didnt want that and would rather be reading, learning, and taking notes.
+- the inter-web has become a pool of utter hate and attention grabbing shorts nonsense, i didn't want that and would rather be reading, learning, and taking notes.
 	- and then i decided to publish it.
 
 see [vault rules](<./vault_rules.md>) for exact details, this page is just a brief statement containing information about the publication of the site and content

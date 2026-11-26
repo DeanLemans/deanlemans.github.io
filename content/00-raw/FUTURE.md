@@ -1,14 +1,14 @@
 ---
-unlisted: false
 title: FUTURE
-tags: []
-publish: true
-modified: 2026-11-18
-id: 5xvypyk7hs8r4gp48y4u9z3z8yml54
-description: things i still/want to do. + planning
-created: 2026-02-02
 aliases:
   - FUTURE
+created: 2026-02-02
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: 5xvypyk7hs8r4gp48y4u9z3z8yml54
+description: things i still/want to do. + planning
 "":
 ---
 

@@ -1,14 +1,14 @@
 ---
-unlisted: false
 title: Leerbedrijf dingen
-tags: []
-publish: false
-modified: 2026-11-16
-id: 6nwmwfqgv1sxpf8jnl6r33o6igtp4n
-created: 2026-03-17
 aliases:
   - Stage school problem
   - leerbedrijf dingen
+created: 2026-03-17
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: false
+id: 6nwmwfqgv1sxpf8jnl6r33o6igtp4n
 ---
 
 # Leerbedrijf dingen

@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: Note Taking & Obsidian
+aliases:
+  - Note Taking & Obsidian
+created: 2026-05-09
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://andresestrella.vercel.app/brain/20-areas/26-productivity/note-taking-and-obsidian/
 published:
 publish: true
-modified: 2026-09-30
 id: scd2t5ekqukmwojt29m3ygb6ab3rzl
 description:
-created: 2026-05-09
 author:
-aliases:
-  - Note Taking & Obsidian
 ---
 
 > [!danger] NOT MINE

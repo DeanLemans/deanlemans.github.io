@@ -1,17 +1,17 @@
 ---
+title: School MOC
+aliases:
+  - School moc
+created: 2026-07-07
+modified: 2026-11-26
 unlisted: false
 type: MOC
-title: School MOC
 tags:
   - toegepaste_biologie
 publish: true
-modified: 2026-11-18
 id: eo59a8xvz5dljrvuu7ughdipyziyug
 description: "links to all my school notes"
-created: 2026-07-07
 category: school
-aliases:
-  - School moc
 ---
 
 # School MOC
@@ -32,11 +32,9 @@ How? Idk bro, just talk to people I guess, but dont be overbearing.
 
 ---
 
-
-![toegepaste_biologie_moc](<./MOC/toegepaste_biologie_moc.base>)
-[toegepaste_biologie_moc](<./MOC/toegepaste_biologie_moc.base>)
+![toegepaste_biologie_moc](<./toegepaste_biologie_moc.base>)
 
 ### School canvas i made
 
-[water in je leefomgeving](<./notes/water in je leefomgeving.canvas>)
-[biodiversitiet opdracht](<./notes/biodiversitiet opdracht.canvas>)
+[water in je leefomgeving](<../notes/water in je leefomgeving.canvas>)
+[biodiversitiet opdracht](<../notes/biodiversitiet opdracht.canvas>)

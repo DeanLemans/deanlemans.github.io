@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: 'The psychology of "second brains" curious about your real struggles'
-tags: []
-source: https://reddit.nerdvpn.de/r/ObsidianMD/comments/1n9urpz/the_psychology_of_second_brains_curious_about/
-publish: true
-modified: 2026-11-16
-id: hyylaliav4mjmw5yo6vh9fzc2tfp0c
-description: View on Redlib, an alternative private front-end to Reddit.
-created: 2025-09-29
-author:
-  - "[[u/jerr9185]]"
 aliases:
   - The psychology of “second brains” curious about your real struggles - rObsidianMD
   - 01KQQV6TTRCVRHHVA6CJNRE48J
+created: 2025-09-29
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://reddit.nerdvpn.de/r/ObsidianMD/comments/1n9urpz/the_psychology_of_second_brains_curious_about/
+publish: true
+id: hyylaliav4mjmw5yo6vh9fzc2tfp0c
+description: View on Redlib, an alternative private front-end to Reddit.
+author:
+  - "[[u/jerr9185]]"
 ---
 
 > [!danger] NOT MINE

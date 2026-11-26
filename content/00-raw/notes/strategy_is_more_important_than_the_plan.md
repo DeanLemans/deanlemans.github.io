@@ -1,17 +1,17 @@
 ---
-unlisted: false
-type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
 title: Strategy is more important than then the plan
-tags:
-  - philosophy
-publish: true
-modified: 2026-11-18
-id: 547v3vyp8uhdspn9f3zt5dimyp581q
-description: strategy matters more than the plan
-created: 2026-07-12
 aliases:
   - strategy is more important than then the plan
   - Strategy is more important than the plan
+created: 2026-07-12
+modified: 2026-11-26
+unlisted: false
+type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
+tags:
+  - philosophy
+publish: true
+id: 547v3vyp8uhdspn9f3zt5dimyp581q
+description: strategy matters more than the plan
 ---
 
 # Strategy is more important than then the plan
@@ -25,7 +25,6 @@ I would say that plans are the outline/cover and the strategies/effectiveness th
 give a random dude a perfectly laid out plan on how and when he needs to play in a band/orchestra, with music notes, exact timestamps of when he needs to play, including who he needs to be playing with. is totally useless if he knows nothing about playing the flute or reading music.
 
 [execution](<../00_00-archive/John_Carmack_on_Idea_Generation.md>) matters more then the plan itself, I argue that technique/execution is more important even if they have a plan., you can give a man with good enough technique a half assed plan and he can improvise, you can give a perfect plan to someone with no technique and its useless
-
 
 ## References
 

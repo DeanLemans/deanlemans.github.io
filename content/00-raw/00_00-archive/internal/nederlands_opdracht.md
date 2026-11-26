@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: Nederlands opdracht
+aliases:
+  - Nederlands opdracht
+created: 2026-09-03
+modified: 2026-11-26
+unlisted: false
 tags:
   - toegepaste_biologie
 publish: false
-modified: 2026-09-30
 id: 5vw3qh6yxyurwzkeyrzbefszufjsy4
-created: 2026-09-03
 category: school
-aliases:
-  - Nederlands opdracht
 ---
 
 # Nederlands opdracht

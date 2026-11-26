@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: Delightful off-grid open tech
+aliases:
+  - Delightful off-grid open tech
+  - 01KQQV6TTA1TNA12R5EHAZ158T
+created: 2026-04-19
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://delightful.coding.social/delightful-off-grid-open-tech/
 published:
 publish: true
-modified: 2026-11-16
 id: t2tigzonlfj02wdxjhzvjwqfgokjcz
 description: Delightful curated lists of free software, open science and information sources.
-created: 2026-04-19
 author:
-aliases:
-  - Delightful off-grid open tech
-  - 01KQQV6TTA1TNA12R5EHAZ158T
 ---
 
 > [!danger] NOT MINE

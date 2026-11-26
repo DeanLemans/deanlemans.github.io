@@ -1,16 +1,16 @@
 ---
-unlisted: false
-type: MOC
 title: Philosophy MOC
-tags: []
-publish: true
-modified: 2026-11-16
-id: 25kwgz29q6wxccz6fee1kj9hu348wb
-description: "my philosophy notes: how i see life, thinking and myself"
-created: 2026-11-16
 aliases:
   - Philosophy moc
   - Philosophy meta
+created: 2026-11-16
+modified: 2026-11-26
+unlisted: false
+type: MOC
+tags: []
+publish: true
+id: 25kwgz29q6wxccz6fee1kj9hu348wb
+description: "my philosophy notes: how i see life, thinking and myself"
 ---
 
 > [!NOTE]- Alternative titles
@@ -19,14 +19,14 @@ aliases:
 
 # Philosophy MOC
 
-part of [Mind moc](<./mind_moc.md>)
+child of [Mind moc](<./mind_moc.md>)
 
 ## How i see life
 
-- [The meaning of life according to exestentialism](<../notes/the_meaning_of_life_according_to_exestentialism_is_too_create_your_own_meaning.md>) you create your own meaning
-- [Destiny](<../notes/destiny.md>) fate and fatalism
-- [Ubermensch overcoming of self](<../notes/ubermensch_overcoming_of_self.md>) exceeding your own limit
-- [What is the difference between religion vs cult?](<../notes/what_is_the_difference_between_religion_vs_cult?.md>) belief is a tool
+- [The meaning of life according to exestentialism](<../notes/the_meaning_of_life_according_to_exestentialism_is_too_create_your_own_meaning.md>)
+- [Destiny](<../notes/destiny.md>)
+- [Ubermensch overcoming of self](<../notes/ubermensch_overcoming_of_self.md>)
+- [What is the difference between religion vs cult?](<../notes/what_is_the_difference_between_religion_vs_cult?.md>)
 
 ## How i think
 
@@ -45,4 +45,3 @@ part of [Mind moc](<./mind_moc.md>)
 ---
 
 ![philosophy](<./philosophy.base>)
-[philosophy](<./philosophy.base>)

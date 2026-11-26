@@ -1,16 +1,16 @@
 ---
-unlisted: true
 title: Death of Me
-tags: []
-publish: true
-modified: 2026-09-30
-id: x5i0dqwm5ipb5cn2dwc6d4uu872cuv
-description: what will happen to this site when I die?
-created: 2026-04-29
 aliases:
   - Testament
   - death_of_me
   - death
+created: 2026-04-29
+modified: 2026-11-26
+unlisted: true
+tags: []
+publish: true
+id: x5i0dqwm5ipb5cn2dwc6d4uu872cuv
+description: what will happen to this site when I die?
 ---
 
 # Death of Me
@@ -36,7 +36,7 @@ idfk man, almost no one in my family is that tech savvy to know this/know what s
 
 ## On death
 
-it seems interesting? i do ofc hope to never die, because otherwise the world couldnt experience just how great i am. i do hope to get one of those near death experiences that i have heard people talking about, just without the permanent side effects.
+it seems interesting? i do ofc hope to never die, because otherwise the world couldn't experience just how great i am. i do hope to get one of those near death experiences that i have heard people talking about, just without the permanent side effects.
 I want to live forever, but i need to plan for that, i have some longlevity, biohacking, and health thoughs/research somewhere in my notes, hopefully i will become rich enough to act on that shit.
 kinda hoping that bioengineering becomes good enough that i cant upgrade myself to live longer (and better ofc), either with biomods, with biotech or robot arms, i want to change myself without detriments ofc with enhanced skin(subdermal plates also seem cool though), or i can go full mecha, depends on what develelops best though, hopefully both. (fuck purity of flesh and the puryt of machine)
 if i die before any of the cool shit, then just fucking freeze me i guess? seems like the most boring and expensive option(in 2026 at least)
@@ -44,8 +44,8 @@ if i die before any of the cool shit, then just fucking freeze me i guess? seems
 ## So what if it happens?
 
 well then Im death, seems kinda shitty though. but you cant code events, you can plat for them however, so:
-- someone must inherit my master password for my crypto and password-manager, i havent done this yet, because Im lazy.
-- if i die before i can sort this site out for inheritance/reading then hopefully someone will do that?(pretty peace, wouldnt want to trample on the wish of on death man would you?)
+- someone must inherit my master password for my crypto and password-manager, i haven't done this yet, because Im lazy.
+- if i die before i can sort this site out for inheritance/reading then hopefully someone will do that?(pretty peace, wouldn't want to trample on the wish of on death man would you?)
 	- if this is sorted out, then; have fun! hopefully you get something out of this, some divine or abyssal inspiration to change yourself or/and the world, and to contribute something to here for future generation(i hope at least, i plan to not make this just a the great Dean generation thing) but dont be burdend if you wont/cant, after all; im death!, (srs, dont stress about it)
 - i think there was a site where you set your state to alive or death(or have a loved one change that), it was its only task of that site. need to find it though and register on it
 - find the instructions on how to write and structure on this site(if i ever get around to writhing that)
@@ -55,7 +55,7 @@ well then Im death, seems kinda shitty though. but you cant code events, you can
 on what? the site? see above.
 for life?, hmmm, be a hater, be hated, love someone, experience things, be the most egotistical shitbag that ever existed, be the spit in gods eye, be the healing balm for the weak and broken, be the savior of the fucking world if you want to become that(seems like to much effort for me though)
 idk how its going in that hopefully future where i still exist, but listen to people, be open to listen at least, even if you hate them, dietest them, or love them. listen to peoples words and meaning behind those words, break them apart and use them for yourself. for me its been NO god, NO masters, NO idols and maybe you dont want to believe in that, i would think of you as stupid, but i would also acknowledge that not all people think/believe/are the same(or just not as amazing as me).
-bit of a ramble but thats my advise for those who came by this piece (hopefully never death) of mine.
+bit of a ramble but that's my advise for those who came by this piece (hopefully never death) of mine.
 
 ### So what the fuck is your advise then?
 

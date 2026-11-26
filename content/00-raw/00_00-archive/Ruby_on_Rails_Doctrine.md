@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: The Rails Doctrine
-tags: []
-source: https://web.archive.org/web/20160325124504if_/http://rubyonrails.org/doctrine/
-publish: true
-modified: 2026-11-16
-id: jst4g04iijz5nmsiuieqy51ziz4shw
-description:
-created: 2025-11-15
-author:
 aliases:
   - Ruby on Rails Doctrine
   - 01KQQV6TV3TWG8VDJ4GN7DP8PS
+created: 2025-11-15
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://web.archive.org/web/20160325124504if_/http://rubyonrails.org/doctrine/
+publish: true
+id: jst4g04iijz5nmsiuieqy51ziz4shw
+description:
+author:
 ---
 
 > [!danger] NOT MINE

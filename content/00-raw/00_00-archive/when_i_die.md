@@ -1,19 +1,19 @@
 ---
-unlisted: false
 title: When i die
+aliases:
+  - When i die
+  - 01KQQV6TTF16ZWKJJKX1PXB2GD
+created: 2026-04-29
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://avas.bearblog.dev/when-i-die/
 published: 2024-12-09
 publish: false
-modified: 2026-11-16
 id: hsad8le222g43wmvbm1cqivzzcfdw8
 description: contingency plan and clarifications for when i die.
-created: 2026-04-29
 author:
   - "[[ava's blog]]"
-aliases:
-  - When i die
-  - 01KQQV6TTF16ZWKJJKX1PXB2GD
 ---
 
 > [!danger] NOT MINE

@@ -1,18 +1,18 @@
 ---
-unlisted: "false"
 title: 'Follow-up: "This is my 4yo vault, AMA'
+aliases:
+  - Follow-up This is my 4yo vault, AMA
+created: 2026-06-30
+modified: 2026-11-26
+unlisted: "false"
 tags: []
 source: https://www.reddit.com/r/ObsidianMD/comments/1ugk4ph/followup_this_is_my_4yo_vault_ama/
 published: 2026-06-26
 publish: "true"
-modified: 2026-11-16
 id: g45t6yjn1kpxvl5gfnipxgyc6wj59x
 description: I was absolutely blown away by the response to my spur-of-the-moment post yesterday, so here is a more detailed follow-up! Including a quick
-created: 2026-06-30
 author:
   - Magical_cat_girl
-aliases:
-  - Follow-up This is my 4yo vault, AMA
 ---
 
 > [!danger] NOT MINE

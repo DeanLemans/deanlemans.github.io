@@ -1,16 +1,16 @@
 ---
-unlisted: false
 title: Site Rules
-tags: []
-publish: true
-modified: 2026-11-25
-id: kk3hvayboqh3zi7m5o0w2e7lg850wo
-description: vault rules, sorting system, naming rules, creating rules
-created: 2026-03-17
 aliases:
   - Vault rules
   - style
   - Site Rules and Vault System
+created: 2026-03-17
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: kk3hvayboqh3zi7m5o0w2e7lg850wo
+description: vault rules, sorting system, naming rules, creating rules
 ---
 
 # Site Rules
@@ -137,6 +137,8 @@ aliases:
   - `## Related` → links to my own notes
   - `## References` → outside sources, urls, and archive/clippings
   - not "see also", "sources", "inspiration" etc.
+- comments next to a link explain why its linked, not what the note is
+  - what a note is goes in its title/description
 
 ---
 

@@ -1,18 +1,18 @@
 ---
+title: "This time it's personal"
+aliases:
+  - 01KQQV6TTF16ZWKJJKX1PXB2GD
+  - "This time it's personal"
+created: 2026-04-06
+modified: 2026-11-26
 unlisted: false
-title: This time it's personal
 tags: []
 source: https://sadgrl.online/posts/its-personal/
 published:
 publish: true
-modified: 2026-11-16
 id: 3ggxkymmoeyae8m45jve09t4dd291x
 description:
-created: 2026-04-06
 author:
-aliases:
-  - 01KQQV6TTF16ZWKJJKX1PXB2GD
-  - This time it's personal
 ---
 
 > [!danger] NOT MINE

@@ -1,18 +1,18 @@
 ---
+title: Deans Vanlife Research
+aliases:
+  - Vanlife research
+  - Deans Vanlife Research
+created: 2026-03-17
+modified: 2026-11-26
 unlisted: false
-title: "Deans Vanlife Research"
 tags:
   - vanlife
   - research
 publish: true
-modified: 2026-11-16
 id: rorbr1w94ekdmmegk7s5q6edit9qvv
-description: "vanlife research"
 draft: true
-created: 2026-03-17
-aliases:
-  - Vanlife research
-  - "Deans Vanlife Research"
+description: "vanlife research"
 ---
 
 # Deans Vanlife Research

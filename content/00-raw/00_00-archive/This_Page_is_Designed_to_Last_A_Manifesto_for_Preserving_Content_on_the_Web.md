@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: This Page is Designed to Last A Manifesto for Preserving Content on the Web
-tags: []
-source: https://jeffhuang.com/designed_to_last/
-publish: true
-modified: 2026-11-16
-id: 5n48wwaflwwbiorq7r8aucf6rmwd9a
-description:
-created: 2025-10-31
-author:
 aliases:
   - This Page is Designed to Last A Manifesto for Preserving Content on the Web
   - 01KQQV6TTMEEVPZ0Z6B66XQ3RQ
+created: 2025-10-31
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://jeffhuang.com/designed_to_last/
+publish: true
+id: 5n48wwaflwwbiorq7r8aucf6rmwd9a
+description:
+author:
 ---
 
 # This Page is Designed to Last A Manifesto for Preserving Content on the Web

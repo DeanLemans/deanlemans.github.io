@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: Creating Plant terrarium
-tags:
-  - research
-  - green
-publish: true
-modified: 2026-11-18
-id: 8wv4cjualppr0badv89odi3m9kymcv
-description: "building a plant terrarium"
-created: 2026-03-12
 aliases:
   - Plant terrarium project
   - Creating Plant terrarium
   - create_plant_terrarium
+created: 2026-03-12
+modified: 2026-11-26
+unlisted: false
+tags:
+  - research
+  - green
+publish: true
+id: 8wv4cjualppr0badv89odi3m9kymcv
+description: "building a plant terrarium"
 ---
 
 # Creating Plant terrarium

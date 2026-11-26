@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: "On: childishness"
+aliases:
+  - On childishness
+created: 2026-09-23
+modified: 2026-11-26
+unlisted: false
 tags:
   - philosophy
 publish: false
-modified: 2026-09-30
 id: mmlzdecfixb5ke24t48mlcxm46g5vc
 description: "yes i act childish on purpose"
-created: 2026-09-23
-aliases:
-  - On childishness
 ---
 
 # On: childishness

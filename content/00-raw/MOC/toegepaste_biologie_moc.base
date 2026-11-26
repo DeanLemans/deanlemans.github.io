@@ -12,6 +12,7 @@ views:
     order:
       - title
       - file.name
+      - description
       - created
       - modified
       - id

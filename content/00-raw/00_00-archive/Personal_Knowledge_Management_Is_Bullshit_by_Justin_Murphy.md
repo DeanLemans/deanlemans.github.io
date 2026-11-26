@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: Personal Knowledge Management Is Bullshit by Justin Murphy
+aliases:
+  - Personal Knowledge Management Is Bullshit by Justin Murphy
+created: 2026-05-09
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://lite.evernote.com/note/d69cf793-1f14-48f4-bd48-43f41bd88678
 published:
 publish: "true"
-modified: 2026-09-30
 id: 66j5pgxmluo4iprbxxdu3bbhsa4sna
 description:
-created: 2026-05-09
 author:
-aliases:
-  - Personal Knowledge Management Is Bullshit by Justin Murphy
 ---
 
 > [!danger] NOT MINE

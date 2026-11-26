@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: Inzicht als cadeau aan mezelf (Versie 2)
-tags:
-  - toegepaste_biologie
-publish: true
-modified: 2026-11-16
-id: jssrkf1jv3391sra6yu3pvegw90qee
-description: "tussenproduct 3, inzicht als cadeau aan mezelf"
-created: 2026-10-05
-category: school
 aliases:
   - Tussenproduct 3 week 7
   - jssrkf1jv3391sra6yu3pvegw90qee
+created: 2026-10-05
+modified: 2026-11-26
+unlisted: false
+tags:
+  - toegepaste_biologie
+publish: true
+id: jssrkf1jv3391sra6yu3pvegw90qee
+description: "tussenproduct 3, inzicht als cadeau aan mezelf"
+category: school
 ---
 
 # Inzicht als cadeau aan mezelf (Versie 2)

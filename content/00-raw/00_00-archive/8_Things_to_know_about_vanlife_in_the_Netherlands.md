@@ -1,19 +1,19 @@
 ---
-unlisted: false
 title: 8 Things to know about vanlife in the Netherlands
+aliases:
+  - 8 Things to know about vanlife in the Netherlands
+  - 01KQQV6TWKVP0EEWD5YPWX7EW2
+created: 2025-10-03
+modified: 2026-11-26
+unlisted: false
 tags:
   - vanlilfe
 source: https://neldatraveldiaries.com/8-things-to-know-about-vanlife-in-the-netherlands/
 publish: true
-modified: 2026-11-16
 id: ue22bxaky8eqxzzry4k6wyfc58pkw6
 description: 8 Things to know about vanlife in the Netherlands. A blog about travel and life on the road. Nelda Travel Diaries
-created: 2025-10-03
 author:
   - "[[rainelda17herta]]"
-aliases:
-  - 8 Things to know about vanlife in the Netherlands
-  - 01KQQV6TWKVP0EEWD5YPWX7EW2
 ---
 
 > [!danger] NOT MINE

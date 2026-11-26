@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: How to Make Yourself Into a Learning Machine
+aliases:
+  - How to Make Yourself Into a Learning Machine
+created: 2026-05-24
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://superorganizers.substack.com/p/how-to-build-a-learning-machine###
 published: 2022-09-17
 publish: true
-modified: 2026-09-30
 id: j1dyg5ledqqivm8uedrs5v2hnalff8
 description: "Imagine this:"
-created: 2026-05-24
 author:
   - Seliria
-aliases:
-  - How to Make Yourself Into a Learning Machine
 ---
 
 > [!danger] NOT MINE

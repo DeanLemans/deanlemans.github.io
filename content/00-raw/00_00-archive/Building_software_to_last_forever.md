@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: Building software to last forever
-tags: []
-source: https://herman.bearblog.dev/building-software-to-last-forever/
-publish: true
-modified: 2026-11-16
-id: uzcrermjgsb2tonsaoev47ejt25my5
-description: How Bear is going to live a long and healthy life
-created: 2025-10-31
-author:
-  - "[[Herman's blog]]"
 aliases:
   - Building software to last forever
   - 01KQQV6TWEDRF3RTJRYK6PJA97
+created: 2025-10-31
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://herman.bearblog.dev/building-software-to-last-forever/
+publish: true
+id: uzcrermjgsb2tonsaoev47ejt25my5
+description: How Bear is going to live a long and healthy life
+author:
+  - "[[Herman's blog]]"
 ---
 
 > [!danger] NOT MINE

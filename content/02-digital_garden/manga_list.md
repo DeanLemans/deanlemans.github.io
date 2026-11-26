@@ -1,14 +1,14 @@
 ---
-unlisted: false
-title: "Deans Manga List"
-tags: []
-publish: true
-modified: 2026-09-30
-id: m5gsetpdvmxz4shempcszge2cj7m3f
-description: "Deans manga tracking  list"
-created: 2026-03-30
+title: Deans Manga List
 aliases:
   - Manga list
+created: 2026-03-30
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: m5gsetpdvmxz4shempcszge2cj7m3f
+description: "Deans manga tracking  list"
 ---
 
 # Deans Manga List

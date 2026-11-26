@@ -1,14 +1,14 @@
 ---
-unlisted: false
 title: 02 Digital Garden
-tags: []
-publish: true
-modified: 2026-09-30
-id: cr4ftmssx9deqb0dxnli5o8w7dlx2j
-created: 2026-03-17
 aliases:
   - bookmarks
   - bookmark
+created: 2026-03-17
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: cr4ftmssx9deqb0dxnli5o8w7dlx2j
 ---
 
 # 02 Digital Garden

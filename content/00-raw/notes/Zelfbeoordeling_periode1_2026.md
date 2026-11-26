@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: Zelfbeoordeling period 1 2026
-tags:
-  - toegepaste_biologie
-publish: true
-modified: 2026-11-16
-id: dx4xm5rh3ooh7wixc2lkkje0e9jgbh
-description: "zelfbeoordeling periode 1 2026"
-created: 2026-09-30
-category: school
 aliases:
   - Zelfbeoordeling periode1 2026
   - dx4xm5rh3ooh7wixc2lkkje0e9jgbh
+created: 2026-09-30
+modified: 2026-11-26
+unlisted: false
+tags:
+  - toegepaste_biologie
+publish: true
+id: dx4xm5rh3ooh7wixc2lkkje0e9jgbh
+description: "zelfbeoordeling periode 1 2026"
+category: school
 ---
 
 # Zelfbeoordeling period 1 2026

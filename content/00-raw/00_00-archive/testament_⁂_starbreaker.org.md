@@ -1,19 +1,19 @@
 ---
-unlisted: false
 title: Testament ⁂ starbreaker.org
+aliases:
+  - Testament ⁂ starbreaker.org
+  - 01KQQV6TT5RX47Q69KE2MFTFJ0
+created: 2026-04-29
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://starbreaker.org/testament/index.html
 published: 2020-05-29
 publish: true
-modified: 2026-11-16
 id: gmrd01zo512x0l36s16ra01lzrkyb8
 description: it might not be legally binding, but this is what I want done with my website after I die
-created: 2026-04-29
 author:
   - Matthew Cambion
-aliases:
-  - Testament ⁂ starbreaker.org
-  - 01KQQV6TT5RX47Q69KE2MFTFJ0
 ---
 
 > [!danger] NOT MINE

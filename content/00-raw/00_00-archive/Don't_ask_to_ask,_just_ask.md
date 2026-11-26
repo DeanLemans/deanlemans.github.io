@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: "Don't ask to ask, just ask"
-tags: []
-source: https://dontasktoask.com/
-publish: true
-modified: 2026-11-16
-id: rfng75m1qy98nx2thlsj6gevifv9xh
-description:
-created: 2025-11-15
-author:
 aliases:
   - 01KQQV6TVRVEJ9KSAFPY2040EE
   - "Don't ask to ask, just ask"
+created: 2025-11-15
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://dontasktoask.com/
+publish: true
+id: rfng75m1qy98nx2thlsj6gevifv9xh
+description:
+author:
 ---
 
 > [!danger] NOT MINE

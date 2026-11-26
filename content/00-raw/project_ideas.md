@@ -1,14 +1,14 @@
 ---
-unlisted: false
 title: Project ideas
-tags: []
-publish: true
-modified: 2026-11-18
-id: 0wmlg5vmfh7no3evzgs1qcaa62d3m1
-description: "bunch of project ideas i want to do, software, music players, etc"
-created: 2026-07-17
 aliases:
   - Project ideas
+created: 2026-07-17
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: 0wmlg5vmfh7no3evzgs1qcaa62d3m1
+description: "bunch of project ideas i want to do, software, music players, etc"
 ---
 
 # Project ideas
@@ -194,4 +194,4 @@ Opel C24NE, 2.4L gas 4-cylinder. Iron block, iron head. Ultra-basic design equal
 
 Mercedes OM314, old-school 3.8L industrial diesel. 4-cylinder, gear-driven cam, no turbo. Tiny footprint, giant heart.
 
-This list sticks to fully cast-iron engines only. There are plenty of other legendary "million-mile" motors out there with aluminum heads (but those arent really meant to last a million miles).
+This list sticks to fully cast-iron engines only. There are plenty of other legendary "million-mile" motors out there with aluminum heads (but those aren't really meant to last a million miles).

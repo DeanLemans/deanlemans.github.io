@@ -1,11 +1,11 @@
 ---
-unlisted: false
 title: Notes folder
+created: 2026-04-10
+modified: 2026-11-26
+unlisted: false
 tags: []
 publish: true
-modified: 2026-09-30
 id: 970uuyliwedxm45weplayoa4n0vcp4
-created: 2026-04-10
 ---
 
 # Notes folder
@@ -18,7 +18,7 @@ see the MOC
 
 ## Related
 
-- [School moc](<../school_moc.md>)
-- [Body moc](<../body_moc.md>)
+- [School moc](<../MOC/school_moc.md>)
+- [Body moc](<../MOC/body_moc.md>)
 - [Mind moc](<../MOC/mind_moc.md>)
 - [Note taking moc](<../MOC/note_taking_moc.md>)

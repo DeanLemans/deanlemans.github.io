@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: Ideas for my note-taking workflow ¶
+aliases:
+  - Ideas for my note-taking workflow ¶
+created: 2026-05-09
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://www.edwinwenink.xyz/zettelkasten/notetaking_ideas/
 published:
 publish: true
-modified: 2026-09-30
 id: ce00gps0uj5n3g5wq69qjpifbji0rg
 description:
-created: 2026-05-09
 author:
   - Edwin Wenink
-aliases:
-  - Ideas for my note-taking workflow ¶
 ---
 
 > [!danger] NOT MINE

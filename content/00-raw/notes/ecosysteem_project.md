@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: Ecosysteem Project
-tags:
-  - toegepaste_biologie
-publish: true
-modified: 2026-11-25
-id: 5jsyrhgb2k54di3mepd2jm5wjtjk2g
-description: "ecosysteem project, notities en planning"
-created: 2026-09-07
-category: school
 aliases:
   - ecosysteem project
   - 01M1XWHCFDRGGJXBWZQRBS1279
+created: 2026-09-07
+modified: 2026-11-26
+unlisted: false
+tags:
+  - toegepaste_biologie
+publish: true
+id: 5jsyrhgb2k54di3mepd2jm5wjtjk2g
+description: "ecosysteem project, notities en planning"
+category: school
 ---
 
 # Ecosysteem Project

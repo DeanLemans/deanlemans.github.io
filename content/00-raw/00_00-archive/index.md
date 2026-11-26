@@ -1,13 +1,13 @@
 ---
-unlisted: false
 title: 00.00 Archive
-tags: []
-publish: true
-modified: 2026-09-30
-id: xhga10zijrkdoiwozkuv4sps36grge
-created: 2026-04-19
 aliases:
   - shoebox
+created: 2026-04-19
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: xhga10zijrkdoiwozkuv4sps36grge
 ---
 
 # 00.00 Archive

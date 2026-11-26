@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: Shed Greenhouse Project
+aliases:
+  - Shed Greenhouse Project
+  - Shed greenhouse
+created: 2026-03-15
+modified: 2026-11-26
+unlisted: false
 tags:
   - research
   - green
 publish: true
-modified: 2026-11-18
 id: g6or82heqglosy1r2qoh23xhcdnpvj
 description: "turning a shed into a greenhouse, lights, heat, etc"
-created: 2026-03-15
-aliases:
-  - Shed Greenhouse Project
-  - Shed greenhouse
 ---
 
 # Shed Greenhouse Project
@@ -108,14 +108,14 @@ Finally cleaned up the shed, can now use it for projects. Decided on building 2 
 
 <img src="../static_files/IMG_20260315_235646_937.jpg" width="500">
 
-Tried to find the stuff I need at Boerenbond Uden — they didnt have anything, except a shitty hygrometer and basic thermometer. Bought 2 hygrometers and 2 thermometers. Tomorrow going to Intratuin.
+Tried to find the stuff I need at Boerenbond Uden — they didn't have anything, except a shitty hygrometer and basic thermometer. Bought 2 hygrometers and 2 thermometers. Tomorrow going to Intratuin.
 
 ### 2026-04-17
 
 <img src="../static_files/IMG_20260317_232205_257.jpg" width="300">
 <img src="../static_files/IMG_20260317_232154_349.jpg" width="500">
 
-Went to Intratuin Veghel, also didnt have anything. No lamps for plants, no grow lights, no heat lamps, no redlight, no LED lights. Then went to find heating-related stuff — none of that either. How do you not have a basic heat pad to grow seedlings? Also no cocos ground, not even the expanding ones. Only thing bought there was some moss, put in the greenhouse to test.
+Went to Intratuin Veghel, also didn't have anything. No lamps for plants, no grow lights, no heat lamps, no redlight, no LED lights. Then went to find heating-related stuff — none of that either. How do you not have a basic heat pad to grow seedlings? Also no cocos ground, not even the expanding ones. Only thing bought there was some moss, put in the greenhouse to test.
 
 Went to the Action to buy some lamps and cocos ground instead.
 

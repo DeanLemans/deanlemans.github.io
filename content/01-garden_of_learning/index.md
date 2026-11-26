@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: 01 Garden of Learning
-tags: []
-publish: true
-modified: 2026-11-18
-id: 1juda4gq5jun6tkit25k5ocaf033rv
-description: "Deans very cool projects"
-created: 2026-03-17
 aliases:
   - 01 garden_of_learning
   - 01  Projects
+created: 2026-03-17
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: 1juda4gq5jun6tkit25k5ocaf033rv
+description: "Deans very cool projects"
 ---
 
 # 01 Garden of Learning

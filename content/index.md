@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: Dean Lemans
-tags: []
-publish: true
-modified: 2026-11-18
-id: 7nk2hwne4xsrx09fh2mk1lnsqs5hab
-description: "Deans Personal Site"
-created: 2025-09-25
 aliases:
   - my-site/
   - my-site
   - /my-site/
   - /my-site
+created: 2025-09-25
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: 7nk2hwne4xsrx09fh2mk1lnsqs5hab
+description: "Deans Personal Site"
 ---
 
 # Dean Lemans

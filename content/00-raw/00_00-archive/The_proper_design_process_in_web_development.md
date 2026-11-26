@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: The proper design process in web development
-tags: []
-source: https://unixdigest.com/articles/the-proper-design-process-in-web-development.html
-publish: true
-modified: 2026-11-16
-id: ujvex8k6nbh504g95w4rwwyfplinqj
-description:
-created: 2025-11-04
-author:
 aliases:
   - The proper design process in web development
   - 01KQQV6TTT4T9WA45NXECEF7W9
+created: 2025-11-04
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://unixdigest.com/articles/the-proper-design-process-in-web-development.html
+publish: true
+id: ujvex8k6nbh504g95w4rwwyfplinqj
+description:
+author:
 ---
 
 > [!danger] NOT MINE

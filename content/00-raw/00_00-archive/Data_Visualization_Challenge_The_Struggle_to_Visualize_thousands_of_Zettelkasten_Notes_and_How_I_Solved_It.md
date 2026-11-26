@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: Data Visualization Challenge The Struggle to Visualize thousands of Zettelkasten Notes and How I Solved It
-tags: []
-source: https://wasi0013.com/2025/09/22/data-visualization-challenge-the-struggle-to-visualize-thousands-of-zettelkasten-notes-and-how-i-solved-it/
-publish: true
-modified: 2026-11-16
-id: 7nqdxlrt5tvul83fsm2sppcznrshp0
-description: My Obsidian vault had grown beyond 6,000 notes, and opening the graph view became a frustrating chore. I wanted to explore the connections without waiting for it to catch up. By converting all my notes to JSON, generating metadata and link CSVs, and loading them into Cosmograph, I could finally pan, zoom, and explore my…
-created: 2025-11-16
-author:
-  - "[[Wasi's Log]]"
 aliases:
   - Data Visualization Challenge The Struggle to Visualize thousands of Zettelkasten Notes and How I Solved It
   - 01KQQV6TW9HRSRGJMK5NZJAAA6
+created: 2025-11-16
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://wasi0013.com/2025/09/22/data-visualization-challenge-the-struggle-to-visualize-thousands-of-zettelkasten-notes-and-how-i-solved-it/
+publish: true
+id: 7nqdxlrt5tvul83fsm2sppcznrshp0
+description: My Obsidian vault had grown beyond 6,000 notes, and opening the graph view became a frustrating chore. I wanted to explore the connections without waiting for it to catch up. By converting all my notes to JSON, generating metadata and link CSVs, and loading them into Cosmograph, I could finally pan, zoom, and explore my…
+author:
+  - "[[Wasi's Log]]"
 ---
 
 > [!danger] NOT MINE

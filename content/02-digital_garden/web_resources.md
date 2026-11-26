@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: Random Web Resources
-tags: []
-publish: true
-modified: 2026-11-16
-id: ixtta46gfjm11lefqgbgh3qzzm4mxt
-description: "random web stuff worth keeping"
-created: 2025-10-10
 aliases:
   - Web resources
   - nice web resources
   - My Bookmarks
   - Cool Web Resources
   - bookmarks
+created: 2025-10-10
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: ixtta46gfjm11lefqgbgh3qzzm4mxt
+description: "random web stuff worth keeping"
 alias_sugestion: My Bookmarks
 ---
 

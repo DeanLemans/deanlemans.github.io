@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: Evil Overlord List
-tags: []
-source: https://tvtropes.org/pmwiki/pmwiki.php/Main/EvilOverlordList
-publish: true
-modified: 2026-11-16
-id: zpwqx2o0zgqtjfnw5251fxjjrcqidp
-description: "A page for describing Main: Evil Overlord List. The infamous lists of \"Things I'll do if I ever become an Evil Overlord\". Read them, and you'll be Genre …"
-created: 2025-11-11
-author:
-  - "[[Contributors to TV Tropes (aka Tropers)]]"
 aliases:
   - Evil Overlord List
   - 01KQQV6TVEYHMQZDB65VH1X8RA
+created: 2025-11-11
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://tvtropes.org/pmwiki/pmwiki.php/Main/EvilOverlordList
+publish: true
+id: zpwqx2o0zgqtjfnw5251fxjjrcqidp
+description: "A page for describing Main: Evil Overlord List. The infamous lists of \"Things I'll do if I ever become an Evil Overlord\". Read them, and you'll be Genre …"
+author:
+  - "[[Contributors to TV Tropes (aka Tropers)]]"
 ---
 
 > [!danger] NOT MINE

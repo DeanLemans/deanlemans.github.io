@@ -1,20 +1,20 @@
 ---
-unlisted: false
 title: Tussen Product 1, week 3 en 4
-tags:
-  - toegepaste_biologie
-publish: true
-modified: 2026-11-16
-id: 326pi4i1ddomxw44tickixquuok0z1
-description: "tussenproduct 1, afval onderzoek thuis"
-created: 2026-09-07
-category: school
 aliases:
   - Tussenproduct 1 week 3
   - tussenopdracht_1_week_3
   - tussenopdracht 1 week3
   - 326pi4i1ddomxw44tickixquuok0z1
   - 01M1XS2MXGBS6CGXHJ6SCD3MZ3
+created: 2026-09-07
+modified: 2026-11-26
+unlisted: false
+tags:
+  - toegepaste_biologie
+publish: true
+id: 326pi4i1ddomxw44tickixquuok0z1
+description: "tussenproduct 1, afval onderzoek thuis"
+category: school
 ---
 
 # Tussen Product 1, week 3 en 4

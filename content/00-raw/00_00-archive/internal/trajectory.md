@@ -1,12 +1,12 @@
 ---
-unlisted: true
 title: Trajectory
-publish: true
-modified: 2026-09-30
-id: hhy38c02w5y4xu4firdiyayadke4l9
-created: 2025-07-25
 aliases:
   - Trajectory
+created: 2025-07-25
+modified: 2026-11-26
+unlisted: true
+publish: true
+id: hhy38c02w5y4xu4firdiyayadke4l9
 ---
 
 # Trajectory

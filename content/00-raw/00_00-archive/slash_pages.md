@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: Slash Pages
-tags: []
-source: https://slashpages.net/
-publish: true
-modified: 2026-11-16
-id: jaqso2ob4tnjuu2kreh2wq495roklj
-description: A guide to common pages you can add to your website
-created: 2025-10-26
-author:
 aliases:
   - Slash pages
   - 01KQQV6TT68C4RAZKD3ADP5HH0
+created: 2025-10-26
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://slashpages.net/
+publish: true
+id: jaqso2ob4tnjuu2kreh2wq495roklj
+description: A guide to common pages you can add to your website
+author:
 ---
 
 > [!danger] NOT MINE

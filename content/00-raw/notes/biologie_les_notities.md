@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: De Deanste Deans geweldige notities over Toegepaste Biologie les
-tags:
-  - toegepaste_biologie
-publish: true
-modified: 2026-11-20
-id: t937fxwo4owk4pghp5vhilvn60n8ym
-description: "mijn notities van de toegepaste biologie lessen"
-created: 2026-09-16
-category: school
 aliases:
   - t937fxwo4owk4pghp5vhilvn60n8ym
   - biologie les notities
   - 01M2MGMVKJ5F1BF8AM149QD6FS
+created: 2026-09-16
+modified: 2026-11-26
+unlisted: false
+tags:
+  - toegepaste_biologie
+publish: true
+id: t937fxwo4owk4pghp5vhilvn60n8ym
+description: "mijn notities van de toegepaste biologie lessen"
+category: school
 ---
 
 # De Deanste Deans geweldige notities over Toegepaste Biologie les

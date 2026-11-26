@@ -3,12 +3,13 @@ properties:
     displayName: links
 views:
   - type: table
-    name: Table
+    name: unsorted
     filters:
       and:
         - file.tags.contains("note-taking")
+        - "!this.file.hasLink(file)"
     order:
-      - title
       - file.name
+      - description
       - created
       - modified

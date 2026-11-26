@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: Lazygit Turns 5 Musings on Git, TUIs, and Open Source
-tags: []
-source: https://jesseduffield.com/Lazygit-5-Years-On/
-publish: true
-modified: 2026-11-16
-id: j0m8fbm9k58j649n5g440g5rojckbh
-description:
-created: 2025-09-29
-author:
-  - "[[Pursuit Of Laziness]]"
 aliases:
   - Lazygit Turns 5 Musings on Git, TUIs, and Open Source
   - 01KQQV6TVAG4BVNYTT1P9GT3M0
+created: 2025-09-29
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://jesseduffield.com/Lazygit-5-Years-On/
+publish: true
+id: j0m8fbm9k58j649n5g440g5rojckbh
+description:
+author:
+  - "[[Pursuit Of Laziness]]"
 ---
 
 > [!danger] NOT MINE

@@ -1,16 +1,16 @@
 ---
-unlisted: false
 title: Subconsious
+aliases:
+  - Subconscious
+created: 2024-07-17
+modified: 2026-11-26
+unlisted: false
 tags:
   - dreamy
 publish: false
-modified: 2026-09-30
 id: p1aynhmijkkhz49rd0tq445f4h7jll
 enableToc: false
 description: this does not exist
-created: 2024-07-17
-aliases:
-  - Subconscious
 ---
 
 # Subconsious
@@ -72,7 +72,7 @@ im scared, so i musf
 ---
 
 words, words words words, so empty arenth they? mascerading truth, or at the veryleast a shitty translation of **feeling, emotion, knowledge, information and more**
-sad isnt it? written down, talking, recording.
+sad isn't it? written down, talking, recording.
 the main fuckign way, and its this? how sad.
 so what is the solution? i dont know, brain to brain contact
 
@@ -157,7 +157,7 @@ So great and tall, i will subsume you.
 
 # 2025-11-19
 
-Last 2 days i sat on my ass and didnt do shit, lied to them for examams, unfortunate timing and stress and expectations
+Last 2 days i sat on my ass and didn't do shit, lied to them for examams, unfortunate timing and stress and expectations
 
 A hypocrite, saying without doing, giving advice and not doing it himself, my dad
 He makes delicious food, cleans, dishes, and washes clothes.
@@ -236,14 +236,14 @@ FUCK YOU
 i need that van.
 will i really reatrict myself like this, because of resentment.
 
-- and so, why shouldnt i use my grandmas dead to run away, to be my own? a reasonable reason for them for why i would run away
+- and so, why shouldn't i use my grandmas dead to run away, to be my own? a reasonable reason for them for why i would run away
 - your labels are sad, i like to eat food, suddenly im a foodie, etc
 - oh woe the fatebreaker
 
 # 2025-11-07
 
 lies on lies on lies,
-didnt have energy to go to school today because of the stupid fucking work, im already searching for a new company.
+didn't have energy to go to school today because of the stupid fucking work, im already searching for a new company.
 i love gardening, but do i love everything green? no, i need to find the specifics [Now](<../now.md>)
 
 so many times, i have held on to the pieces of the past, and just waiting for the future is going to fall into place. what bullshit, i should not wait for the future i should [plan](<./00_00-archive/internal/trajectory.md>) for it. capture it.
@@ -340,7 +340,7 @@ Perhaps. Does it matter? Change will come for all.
 It will, doesnt mean i cant change it.
 
 The terrarium, before she died i implied/promised to buy/work on a plant terrarium with her, so she could garden again/do something with plants again, she is to old, was to old.
-And then she died, im sorry i wast there. (I SHOULD HAVE BEEN THERE MORE! No it isnt, you were on vacation, and she would have forgiven you. Make peace with that fact. I Wasnt THERE, im sorry. Last day i sawlivelife you i told you that i was going to bali to study plants. I brought gifts, i wanted to give you plants. Wanted, wanted, wanted. A possibility, that could have been, but isnt.)
+And then she died, im sorry i wast there. (I SHOULD HAVE BEEN THERE MORE! No it isn't, you were on vacation, and she would have forgiven you. Make peace with that fact. I Wasn't THERE, im sorry. Last day i sawlivelife you i told you that i was going to bali to study plants. I brought gifts, i wanted to give you plants. Wanted, wanted, wanted. A possibility, that could have been, but isn't.)
 
 ---
 
@@ -802,7 +802,7 @@ Fucking hell
 Im still procrastinating
 But but but
 Im starting to do my English homework
-Thats good
+That's good
 Did a long session of meditations before sleep
 And slept for 11 FUCKING HOURS
 Bruh
@@ -887,10 +887,10 @@ Decided to simplify my obsidian structure, so i deleted a lot of useless extensi
 
 # 2023-11-26
 
-Didnt do fuck shit today
+Didn't do fuck shit today
 Only thing i did was set up my floorp and cleaned up my pc
 Im still fucking sick, i though i was getting better on friday but now i caught a fucking cold
-So thats great :)
+So that's great :)
 its currently 23:08 btw
 Should have started working earlier, but i was too sick and was procrastinating once again.
 I for tomorow im going to catch up on my unfinished homework, (that i let built up bc i was sick and procrastinating once again…)
@@ -900,8 +900,8 @@ Oh and i cleaned up my room a bit
 
 # 2023-11-25
 
-I have been sick for 4 days and havent done shit for homework.
-but im making my obsidian page now, so thats good.
+I have been sick for 4 days and haven't done shit for homework.
+but im making my obsidian page now, so that's good.
 [https://youtu.be/dgTLNLaPqkg](https://youtu.be/dgTLNLaPqkg)
 
 ---
@@ -935,7 +935,7 @@ Considering to use vault warden and self hosting in the future
 
 # 2023-11-02
 
-We didnt do fuck shit on school
+We didn't do fuck shit on school
 Badly organised
 but i did learn how to use /// slash for for commenting.
 and devoped a further understanding for reading
@@ -962,7 +962,7 @@ i read about it in the book about a month before
 
 # 2023-10-28
 
-Did nothing of importants, still didnt do my homework
+Did nothing of importants, still didn't do my homework
 But the meditation streak is still going
 created synch and made a
 
@@ -971,7 +971,7 @@ created synch and made a
 Im trying to get the routine of making homework every other day
 Its not realy working but it is what its is, and i am making homework more ofter then before
 
-But i have a meditation streak of over a month so thats pretty good
+But i have a meditation streak of over a month so that's pretty good
 
 ---
 
@@ -1072,7 +1072,7 @@ Forgot to visit my grandma
 
 # 2023-08-05
 
-i was eaten pancaces for the last day of vacation with my mom and got mad at her because she ate 3 pieces of my chocolate and because of that i didnt talk to her for 1,5 hours, the shitty part was that my step brother and sister were there and wanted to play with me and i didnt.
+i was eaten pancaces for the last day of vacation with my mom and got mad at her because she ate 3 pieces of my chocolate and because of that i didn't talk to her for 1,5 hours, the shitty part was that my step brother and sister were there and wanted to play with me and i didn't.
 Now i feel like shit.
 
 ---
@@ -1085,7 +1085,7 @@ just started looking into, i finnaly started looking into the de-aging program, 
 
 # 2023-08-03
 
-I havent done shit today, i was just reading a book and visiting family
+I haven't done shit today, i was just reading a book and visiting family
 
 ---
 

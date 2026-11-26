@@ -1,15 +1,15 @@
 ---
-unlisted: true
 title: Dream Jam 10
+aliases:
+  - uwrecpdqcli9ruiu3hwjh8ew71hvny
+created: 2026-05-18
+modified: 2026-11-26
+unlisted: true
 tags:
   - finished
 publish: true
-modified: 2026-10-21
 id: uwrecpdqcli9ruiu3hwjh8ew71hvny
 description: "my dream jam 10 game jam project"
-created: 2026-05-18
-aliases:
-  - uwrecpdqcli9ruiu3hwjh8ew71hvny
 ---
 
 # Dream Jam 10

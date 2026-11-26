@@ -1,13 +1,13 @@
 ---
-unlisted: false
 title: work_time
-tags: []
-publish: false
-modified: 2026-11-16
-id: jctup1uns0ba1pxa46kjw92h82rllg
-created: 2026-04-22
 aliases:
   - Work time
+created: 2026-04-22
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: false
+id: jctup1uns0ba1pxa46kjw92h82rllg
 ---
 
 # work\_time

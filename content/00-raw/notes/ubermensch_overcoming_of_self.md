@@ -1,17 +1,17 @@
 ---
-unlisted: true
-type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
 title: Ubermensch
-tags:
-  - philosophy
-publish: true
-modified: 2026-11-18
-id: gq3jl7jlbssc6gsgchkfmt6jvesy5b
-description: ubermensch and overcoming yourself
-created: 2026-07-08
 aliases:
   - Ubermensch, overcoming of self
   - Ubermensch overcoming of self
+created: 2026-07-08
+modified: 2026-11-26
+unlisted: true
+type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
+tags:
+  - philosophy
+publish: true
+id: gq3jl7jlbssc6gsgchkfmt6jvesy5b
+description: exceeding your own limit
 ---
 
 # Ubermensch

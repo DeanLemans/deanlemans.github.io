@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: The Bear Manifesto
-tags: []
-source: https://herman.bearblog.dev/manifesto/
-publish: true
-modified: 2026-11-16
-id: p9fgubtd3ngjroj89po6z21z1skgah
-description: An outline of my philosophy and direction for the platform
-created: 2025-10-31
-author:
-  - "[[Herman's blog]]"
 aliases:
   - The Bear Manifesto
   - 01KQQV6TT5RX47Q69KE2MFTFJ0
+created: 2025-10-31
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://herman.bearblog.dev/manifesto/
+publish: true
+id: p9fgubtd3ngjroj89po6z21z1skgah
+description: An outline of my philosophy and direction for the platform
+author:
+  - "[[Herman's blog]]"
 ---
 
 > [!danger] NOT MINE

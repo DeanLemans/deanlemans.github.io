@@ -1,19 +1,19 @@
 ---
-unlisted: false
 title: The Universal Genre Savvy Guide
+aliases:
+  - The Universal Genre Savvy Guide
+  - 01KQQV6TTVEV948HZXKA3Z3CYR
+created: 2026-04-19
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://tvtropes.org/pmwiki/pmwiki.php/JustForFun/TheUniversalGenreSavvyGuide
 published: 2012-04-18
 publish: true
-modified: 2026-11-16
 id: iv32ypuah994c2m5mrkcskk1mywu9g
 description: "A page for describing JustForFun: Universal Genre Savvy Guide. Why should the Evil Overlord have all the Genre Savvy knowledge? Anyone can figure out what to …"
-created: 2026-04-19
 author:
   - Contributors to TV Tropes (aka Tropers)
-aliases:
-  - The Universal Genre Savvy Guide
-  - 01KQQV6TTVEV948HZXKA3Z3CYR
 ---
 
 > [!danger] NOT MINE

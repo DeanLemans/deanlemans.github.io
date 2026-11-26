@@ -1,19 +1,19 @@
 ---
-unlisted: false
 title: "Mossariums' How To Guide"
+aliases:
+  - Mossariums’ How To Guide
+  - 01KQQV6TV70160WSPK63T3SF0W
+created: 2026-03-15
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://www.reddit.com/r/Mossariums/comments/s0yjcu/mossariums_how_to_guide/
 published: 2022-01-11
 publish: true
-modified: 2026-11-16
 id: i91avp7t4l40pgukm4s3i2omx73odk
 description:
-created: 2026-03-15
 author:
   - xhysics
-aliases:
-  - Mossariums’ How To Guide
-  - 01KQQV6TV70160WSPK63T3SF0W
 ---
 
 > [!danger] NOT MINE
@@ -228,6 +228,7 @@ Thank you for reading.
 > > > **xhysics** • [20 points](https://reddit.com/r/Mossariums/comments/s0yjcu/comment/hsewsnd/) •
 > > >
 > > > Just added a How To Maintain Mossariums section that addresses some of these issues.
+> > >
 > >
 > **\[deleted\]** • [4 points](https://reddit.com/r/Mossariums/comments/s0yjcu/comment/insionm/) •
 >
@@ -240,6 +241,7 @@ Thank you for reading.
 > > > **\[deleted\]** • [5 points](https://reddit.com/r/Mossariums/comments/s0yjcu/comment/int4fu9/) •
 > > >
 > > > Thank you you've been so helpful
+> > >
 > >
 > **Rats\_In\_Boxes** • [4 points](https://reddit.com/r/Mossariums/comments/s0yjcu/comment/jo959sk/) •
 >
@@ -258,6 +260,7 @@ Thank you for reading.
 > > > **Tremosir** • [2 points](https://reddit.com/r/Mossariums/comments/s0yjcu/comment/nsl7mbz/) •
 > > >
 > > > Wow thank you, that's precious information for me!
+> > >
 > >
 > **Drummer2427** • [1 points](https://reddit.com/r/Mossariums/comments/s0yjcu/comment/n03lt4k/) •
 >

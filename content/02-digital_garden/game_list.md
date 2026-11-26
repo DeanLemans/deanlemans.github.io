@@ -1,15 +1,15 @@
 ---
-unlisted: false
-title: "Deans Game Collection"
-tags: []
-publish: true
-modified: 2026-11-16
-id: hyxgkrdmhd2b4h7nibm1kd7xmn4sjr
-description: my collection of games
-created: 2024-10-08
+title: Deans Game Collection
 aliases:
   - Game list
-  - "Deans Game Collection"
+  - Deans Game Collection
+created: 2024-10-08
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: hyxgkrdmhd2b4h7nibm1kd7xmn4sjr
+description: my collection of games
 ---
 
 # Deans Game Collection

@@ -1,19 +1,19 @@
 ---
-unlisted: false
 title: Everything you always wanted to know about DACs (but were afraid to ask)
-tags: []
-source: https://www.whathifi.com/advice/dacs-what-is-a-dac-and-do-you-need-one
-publish: true
-modified: 2026-11-16
-id: m3jktiqiclq9n89dz47zqqthmyfxjl
-description: Got digital music? You should probably learn about digital-to-analogue converters and what they bring to the digital audio party.
-created: 2025-09-29
-author:
-  - "[[Verity Burns]]"
-  - "[[Becky Roberts]]"
 aliases:
   - Everything you always wanted to know about DACs (but were afraid to ask)
   - 01KQQV6TVKVNR5FNB8NN4ERW1H
+created: 2025-09-29
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://www.whathifi.com/advice/dacs-what-is-a-dac-and-do-you-need-one
+publish: true
+id: m3jktiqiclq9n89dz47zqqthmyfxjl
+description: Got digital music? You should probably learn about digital-to-analogue converters and what they bring to the digital audio party.
+author:
+  - "[[Verity Burns]]"
+  - "[[Becky Roberts]]"
 ---
 
 > [!danger] NOT MINE

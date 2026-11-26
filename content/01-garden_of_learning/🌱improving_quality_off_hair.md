@@ -1,16 +1,16 @@
 ---
-unlisted: false
 title: Hair stuff
+aliases:
+  - Improving quality off hair
+created: 2026-04-30
+modified: 2026-11-26
+unlisted: false
 tags:
   - research
 publish: true
-modified: 2026-09-30
 id: 08vauxo7ou7eicf2stnuyu5lbbv79o
 description: "trying to get better hair"
-created: 2026-04-30
 category: body
-aliases:
-  - Improving quality off hair
 ---
 
 # Hair stuff

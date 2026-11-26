@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: My Suplement Stack
-tags: []
-publish: true
-modified: 2026-09-30
-id: bjaj91ty8z0omldmrf7jzgyeubtyf6
-description: "my supplement stack and what order i take it in"
-created: 2026-03-15
-category: body
 aliases:
   - My Suplement Stack
+created: 2026-03-15
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: bjaj91ty8z0omldmrf7jzgyeubtyf6
+description: "my supplement stack and what order i take it in"
+category: body
 ---
 
 # My Suplement Stack

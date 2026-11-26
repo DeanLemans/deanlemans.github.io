@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: noKYC Only
-tags: []
-source: https://bitcoiner.guide/nokyconly/
-publish: true
-modified: 2026-11-16
-id: 9r8tjf10459mhrmhc9ajv0xaxquv6v
-description: Avoid the creep
-created: 2025-10-31
-author:
-  - "[[QnA]]"
 aliases:
   - NoKYC Only
   - 01KQQV6TT8YFYMAVXTPHS5S0MW
+created: 2025-10-31
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://bitcoiner.guide/nokyconly/
+publish: true
+id: 9r8tjf10459mhrmhc9ajv0xaxquv6v
+description: Avoid the creep
+author:
+  - "[[QnA]]"
 ---
 
 > [!danger] NOT MINE

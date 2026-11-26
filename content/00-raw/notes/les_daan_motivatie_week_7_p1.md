@@ -1,16 +1,16 @@
 ---
-unlisted: true
 title: Les daan motivatie week 7 P1
+aliases:
+  - Les daan motivatie week 7 P1
+created: 2026-10-06
+modified: 2026-11-26
+unlisted: true
 tags:
   - toegepaste_biologie
 publish: true
-modified: 2026-11-18
 id: catcq5wptfori1su3eo0k0rchurld5
 description: "mijn doelen voor school en voor de deanste dean binnen 1 jaar"
-created: 2026-10-06
 category: school
-aliases:
-  - Les daan motivatie week 7 P1
 ---
 
 # Les daan motivatie week 7 P1

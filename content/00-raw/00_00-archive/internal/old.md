@@ -1,12 +1,12 @@
 ---
-unlisted: true
 title: Old/fleeting
-publish: true
-modified: 2026-09-30
-id: 32jt61dqiz7j9iltobhzyol25136rb
-created: 2023-06-21
 aliases:
   - old
+created: 2023-06-21
+modified: 2026-11-26
+unlisted: true
+publish: true
+id: 32jt61dqiz7j9iltobhzyol25136rb
 ---
 
 # Old/fleeting

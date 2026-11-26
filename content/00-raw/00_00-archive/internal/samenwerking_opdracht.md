@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: Samenwerking
+aliases:
+  - Samenwerking opdracht
+created: 2026-08-31
+modified: 2026-11-26
+unlisted: false
 tags:
   - toegepaste_biologie
 publish: false
-modified: 2026-09-30
 id: r1pv6mks43duq94j0jnyqdtqt1ejk3
-created: 2026-08-31
 category: school
-aliases:
-  - Samenwerking opdracht
 ---
 
 # Samenwerking

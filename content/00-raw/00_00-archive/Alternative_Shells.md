@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: Alternative Shells
+aliases:
+  - Alternative Shells
+  - 01KQQV6TWFPNPRRFGKPFGQVG06
+created: 2026-04-19
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://purarue.xyz/x/notes/programming/languages/shell/alternative_shells/
 published:
 publish: true
-modified: 2026-11-16
 id: ejigxkt7xpo1oz2bj0a7b40jzjkyxm
 description: Alternative Shells
-created: 2026-04-19
 author:
-aliases:
-  - Alternative Shells
-  - 01KQQV6TWFPNPRRFGKPFGQVG06
 ---
 
 > [!danger] NOT MINE

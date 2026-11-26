@@ -1,16 +1,16 @@
 ---
+title: Destiny
+aliases:
+  - Destiny
+created: 2026-03-17
+modified: 2026-11-26
 unlisted: true
 type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
-title: Destiny
 tags:
   - philosophy
 publish: true
-modified: 2026-09-30
 id: labfe925imrvqu4pli740jmgyan26h
 description: destiny, fate and fatalism
-created: 2026-03-17
-aliases:
-  - Destiny
 ---
 
 # Destiny

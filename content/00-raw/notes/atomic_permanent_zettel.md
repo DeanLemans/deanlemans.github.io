@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: atomic_permanent_zettel Type note
+aliases:
+  - Atomic permanent zettel
+created: 2026-09-28
+modified: 2026-11-26
+unlisted: false
 tags:
   - note-taking
 publish: true
-modified: 2026-11-18
 id: t2v2xwewkflxjstnvk643vuz456d7u
 description: "what a permanent zettel is in my vault"
-created: 2026-09-28
-aliases:
-  - Atomic permanent zettel
 ---
 
 # atomic\_permanent\_zettel Type note

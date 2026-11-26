@@ -1,16 +1,16 @@
 ---
-unlisted: true
-type:
 title: My Prompts
-tags: []
-publish: true
-modified: 2026-11-26
-id: 00axo7mgxewctax4b12m8iliv0iuzk
-description: some promps i use for LLM
-created: 2026-03-17
 aliases:
   - My Prompt
   - Llm prompt
+created: 2026-03-17
+modified: 2026-11-26
+unlisted: true
+type:
+tags: []
+publish: true
+id: 00axo7mgxewctax4b12m8iliv0iuzk
+description: some promps i use for LLM
 ---
 
 # My Prompts

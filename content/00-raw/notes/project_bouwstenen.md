@@ -1,20 +1,20 @@
 ---
+title: Project bouwstenen van De Deaste Dean
+aliases:
+  - project bouwstenen
+  - 01M2T2Z4HRBC318QEQ9ZY0Y2Z3
+created: 2026-09-18
+modified: 2026-11-26
 unlisted: true
 transition: slide
-title: Project bouwstenen van De Deaste Dean
 theme: black
 tags:
   - toegepaste_biologie
 slideNumber: true
 publish: true
-modified: 2026-10-09
 id: lpl4alxh3l0oewb7x80q23et93lx9k
 description: "project met de 10 bouwstenen van mezelf"
-created: 2026-09-18
 category: school
-aliases:
-  - project bouwstenen
-  - 01M2T2Z4HRBC318QEQ9ZY0Y2Z3
 ---
 
 # Project bouwstenen van De Deaste Dean

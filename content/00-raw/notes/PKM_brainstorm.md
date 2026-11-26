@@ -1,16 +1,16 @@
 ---
-unlisted: true
 title: PKM
-tags:
-  - note-taking
-publish: true
-modified: 2026-11-18
-id: 9w7nr3og30sj36cob7zl1njz1ljjxd
-description: "brainstorm on my pkm, zettelkasten vs para, capture -> process -> connect -> create"
-created: 2026-05-02
 aliases:
   - PKM brainstorm
   - my_PKM
+created: 2026-05-02
+modified: 2026-11-26
+unlisted: true
+tags:
+  - note-taking
+publish: true
+id: 9w7nr3og30sj36cob7zl1njz1ljjxd
+description: "brainstorm on my pkm, zettelkasten vs para, capture -> process -> connect -> create"
 ---
 
 # PKM

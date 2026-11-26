@@ -1,15 +1,15 @@
 ---
-unlisted: true
 title: Backlinks stuff
+aliases:
+  - Backlinks stuff i need to split eventually
+created: 2026-09-23
+modified: 2026-11-26
+unlisted: true
 tags:
   - note-taking
 publish: true
-modified: 2026-11-18
 id: ksine4jffep3pzph8ku88arevlli9w
 description: "why linking notes with backlinks helps navigation and memory"
-created: 2026-09-23
-aliases:
-  - Backlinks stuff i need to split eventually
 ---
 
 # Backlinks stuff

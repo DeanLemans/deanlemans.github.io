@@ -1,15 +1,15 @@
 ---
-unlisted: true
 title: Terminal emulators stuff
+aliases:
+  - Terminal emulator comparisons
+created: 2026-05-02
+modified: 2026-11-26
+unlisted: true
 tags:
   - research
 publish: true
-modified: 2026-09-30
 id: bgrw2h33hqg62mrvphsvvnnwe6k444
 description: "terminal emulators compared"
-created: 2026-05-02
-aliases:
-  - Terminal emulator comparisons
 ---
 
 # Terminal emulators stuff

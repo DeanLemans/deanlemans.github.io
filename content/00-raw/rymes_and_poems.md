@@ -1,15 +1,15 @@
 ---
-unlisted: true
 title: Rymes and Poems
-tags: []
-publish: true
-modified: 2026-09-30
-id: z8hshizmar05kquzux3vnvd6p9k87o
-description: "rhymes and poems i wrote"
-created: 2026-02-02
 aliases:
   - rymes_and_poems
   - Rymes and poems
+created: 2026-02-02
+modified: 2026-11-26
+unlisted: true
+tags: []
+publish: true
+id: z8hshizmar05kquzux3vnvd6p9k87o
+description: "rhymes and poems i wrote"
 ---
 
 # Rymes and Poems

@@ -1,12 +1,12 @@
 ---
-unlisted: false
 title: Toegepaste biologie stage dingen
+created: 2026-11-26
+modified: 2026-11-26
+unlisted: false
 tags:
   - toegepaste_biologie
 publish: false
-modified: 2026-11-26
 id: 9f89xohilyfusrwv41jn56ry685g64
-created: 2026-11-26
 category: school
 ---
 
@@ -20,6 +20,7 @@ category: school
 [CV/portofolio](<../../static_files/Dean-Lemans-Cv-pdfa4.pdf>) V1
 
 [CV/portofolio](<../../static_files/Dean-Lemans-Cv-pdfa4-1.pdf>) V2 verified with [Release v1.31.241 · veraPDF/veraPDF-apps · GitHub](https://github.com/veraPDF/veraPDF-apps/releases/tag/v1.31.241)
+
 ## Opdracht
 
 Lever hier de opzet in voor je sollicitatiebrief / mail. 

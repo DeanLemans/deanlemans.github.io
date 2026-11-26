@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: /slashes
-tags: []
-publish: true
-modified: 2026-11-16
-id: t0h4bgktfflmzqkwczmsdwb6mg0wwz
-description: "slash pages i adopted"
-created: 2026-09-24
 aliases:
   - Slashes
   - Slash
+created: 2026-09-24
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: t0h4bgktfflmzqkwczmsdwb6mg0wwz
+description: "slash pages i adopted"
 ---
 
 # /slashes

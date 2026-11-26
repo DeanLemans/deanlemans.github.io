@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: The power of now notes
+aliases:
+  - The power of now notes
+created: 2026-05-09
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://andresestrella.vercel.app/brain/30-resources/32-books/the-power-of-now-notes/
 published:
 publish: true
-modified: 2026-09-30
 id: pm14oxov9dh8gfuv7dfgbwiu8ouhbf
 description:
-created: 2026-05-09
 author:
-aliases:
-  - The power of now notes
 ---
 
 > [!danger] NOT MINE

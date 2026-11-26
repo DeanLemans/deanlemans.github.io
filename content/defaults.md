@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: /defaults
-tags: []
-publish: true
-modified: 2026-11-18
-id: 3k100zejvkwvlqsyyut0yyi97nbvmr
-description: "apps i use by default"
-created: 2026-09-24
 aliases:
   - Defaults
   - default
+created: 2026-09-24
+modified: 2026-11-26
+unlisted: false
+tags: []
+publish: true
+id: 3k100zejvkwvlqsyyut0yyi97nbvmr
+description: "apps i use by default"
 ---
 
 # /defaults

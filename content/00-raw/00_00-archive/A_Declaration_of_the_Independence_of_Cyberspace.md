@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: A Declaration of the Independence of Cyberspace
-tags: []
-source: https://www.eff.org/cyberspace-independence
-publish: true
-modified: 2026-11-16
-id: 2sr08w3fxvzxjbrhzk30sfeq1o13kn
-description: by John Perry Barlow Governments of the Industrial World, you weary giants of flesh and steel, I come from Cyberspace, the new home of Mind. On behalf of the future, I ask you of the past to leave us alone. You are not welcome among us. You have no sovereignty where we gather.We have no elected...
-created: 2025-10-29
-author:
-  - "[[Electronic Frontier Foundation]]"
 aliases:
   - A Declaration of the Independence of Cyberspace
   - 01KQQV6TWHFJM05JTKK3XZFWDM
+created: 2025-10-29
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://www.eff.org/cyberspace-independence
+publish: true
+id: 2sr08w3fxvzxjbrhzk30sfeq1o13kn
+description: by John Perry Barlow Governments of the Industrial World, you weary giants of flesh and steel, I come from Cyberspace, the new home of Mind. On behalf of the future, I ask you of the past to leave us alone. You are not welcome among us. You have no sovereignty where we gather.We have no elected...
+author:
+  - "[[Electronic Frontier Foundation]]"
 ---
 
 > [!danger] NOT MINE

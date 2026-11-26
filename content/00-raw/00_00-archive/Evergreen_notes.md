@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: Evergreen notes
-tags: []
-source: https://notes.andymatuschak.org/Evergreen_notes
-publish: false
-modified: 2026-11-16
-id: gtfvhwgicxcjjw66ta3bus79j79op0
-description:
-created: 2025-10-24
-author:
-  - "[[Andyʼs working notes]]"
 aliases:
   - Evergreen notes
   - 01KQQV6TVPZ2Z4DB8SAPP80P0F
+created: 2025-10-24
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://notes.andymatuschak.org/Evergreen_notes
+publish: false
+id: gtfvhwgicxcjjw66ta3bus79j79op0
+description:
+author:
+  - "[[Andyʼs working notes]]"
 ---
 
 > [!danger] NOT MINE

@@ -1,18 +1,18 @@
 ---
-unlisted: false
-type:
 title: My lifesycle of notes
-tags:
-  - note-taking
-publish: true
-modified: 2026-11-26
-id: iei1okfsst3zpm31rd8g5lax30l9g3
-description: "how a note grows in my vault"
-created: 2026-07-13
 aliases:
   - My lifesycle of notes
   - a_possible_lifesycle_of_notes
   - a possible lifesycle of notes
+created: 2026-07-13
+modified: 2026-11-26
+unlisted: false
+type:
+tags:
+  - note-taking
+publish: true
+id: iei1okfsst3zpm31rd8g5lax30l9g3
+description: "how a note grows in my vault"
 ---
 
 # My lifesycle of notes

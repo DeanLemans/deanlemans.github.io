@@ -1,19 +1,19 @@
 ---
-unlisted: "true"
 title: Death
+aliases:
+  - Death- toby3d
+created: 2026-09-24
+modified: 2026-11-26
+unlisted: "true"
 tags: []
 source: https://toby3d.me/en/death/
 published:
 publish: "true"
-modified: 2026-09-30
 id: zcdot2u4ml54zwmk0k9fu6m5r5ihvv
 description: Postmortem instructions for people after me
-created: 2026-09-24
 author:
   - toby3d@toby3d.me
   - Maksim Lebedev
-aliases:
-  - Death- toby3d
 ---
 
 > [!danger] NOT MINE

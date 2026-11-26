@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: "The Second Brain Delusion: Why PKM Systems Don't Work"
-tags: []
-source: https://turbulencegains.com/second-brain/
-publish: true
-modified: 2026-11-16
-id: dk4549bot0jiade08qp5vl5gnc2w4x
-description: "I spent 200+ hours building a 'second brain' in Obsidian that made me dumber. Here's what I learned about the psychology of PKM systems, the collector's fallacy, and how to actually think."
-created: 2025-10-05
-author:
-  - "[[Jay]]"
 aliases:
   - 01KQQV6TTXZPMP27B9JW89S2WJ
   - "The Second Brain Delusion Why PKM Systems Don't Work"
+created: 2025-10-05
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://turbulencegains.com/second-brain/
+publish: true
+id: dk4549bot0jiade08qp5vl5gnc2w4x
+description: "I spent 200+ hours building a 'second brain' in Obsidian that made me dumber. Here's what I learned about the psychology of PKM systems, the collector's fallacy, and how to actually think."
+author:
+  - "[[Jay]]"
 ---
 
 > [!danger] NOT MINE

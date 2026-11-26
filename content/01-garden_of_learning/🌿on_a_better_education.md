@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: On a better education
+aliases:
+  - On a better education
+created: 2026-02-02
+modified: 2026-11-26
+unlisted: false
 tags:
   - research
 publish: true
-modified: 2026-09-30
 id: 5skd9j4mudhx2vved540can2vwi97e
 description: education problem research
-created: 2026-02-02
-aliases:
-  - On a better education
 ---
 
 # On a better education

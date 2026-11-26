@@ -1,16 +1,16 @@
 ---
-unlisted: false
 title: Hovenier school notes
-tags:
-  - hovenier
-publish: false
-modified: 2026-11-16
-id: 71bfbdvj522a82g391a9cdhb7sbr0x
-created: 2026-03-18
-category: school
 aliases:
   - New school notes
   - Hovenier school notes
+created: 2026-03-18
+modified: 2026-11-26
+unlisted: false
+tags:
+  - hovenier
+publish: false
+id: 71bfbdvj522a82g391a9cdhb7sbr0x
+category: school
 ---
 
 [Pastebin](../pastebin.md)

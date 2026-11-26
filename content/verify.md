@@ -1,17 +1,17 @@
 ---
-unlisted: true
 title: /verify
-tags: []
-publish: true
-modified: 2026-10-07
-id: mm8gq08hogzr98gqx1ozxdf36rbotc
-description: "ways to verify its me"
-created: 2026-09-24
 aliases:
   - verify
   - appearances
   - appearance
   - apearance
+created: 2026-09-24
+modified: 2026-11-26
+unlisted: true
+tags: []
+publish: true
+id: mm8gq08hogzr98gqx1ozxdf36rbotc
+description: "ways to verify its me"
 ---
 
 # /verify

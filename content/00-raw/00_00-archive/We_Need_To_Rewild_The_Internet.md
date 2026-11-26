@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: We Need To Rewild The Internet
+aliases:
+  - We Need To Rewild The Internet
+created: 2026-05-09
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://www.noemamag.com/we-need-to-rewild-the-internet/
 published: 2024-04-16
 publish: true
-modified: 2026-09-30
 id: pbalryxhe9a53pytze71289ekuqisa
 description: The internet has become an extractive and fragile monoculture. But we can revitalize it using lessons learned by ecologists.
-created: 2026-05-09
 author:
   - Maria Farrell
-aliases:
-  - We Need To Rewild The Internet
 ---
 
 > [!danger] NOT MINE

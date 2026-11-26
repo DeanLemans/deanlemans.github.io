@@ -1,16 +1,16 @@
 ---
-unlisted: true
 title: A Manifesto for Power
+aliases:
+  - a manifesto for power
+created: 2024-05-09
+modified: 2026-11-26
+unlisted: true
 tags:
   - philosophy
 publish: true
-modified: 2026-09-30
 id: 4t4ec0sf4sn9vhe1htp054cxqcyv23
 draft: true
 description: No Gods, No Masters, No Idols
-created: 2024-05-09
-aliases:
-  - a manifesto for power
 ---
 
 # A Manifesto for Power
@@ -42,7 +42,7 @@ aliases:
 	to influence the world the way I want (while remaining anonymous, with a mask carved in lies and deception), to change myself, to not have to change myself to match social expectation
 	trust fully in your own cause, use that of others to your own benefit.
 
-- Eruditas, the pursuit of knowledge and intellectual clarity. Knowledge isnt static, its the process of constantly refining and learning more.
+- Eruditas, the pursuit of knowledge and intellectual clarity. Knowledge isn't static, its the process of constantly refining and learning more.
  - Vitalis, the balance of physical health and strength. (overcome)
  - Dominatus, the quiet strength of superiority through understatement and strategic restraint
 - embrace paradox, accept that multiple things are true, that I can change opinions. woe to those who deem me a hypocrite then. woe to those that are mad that Im not a fucking saint.

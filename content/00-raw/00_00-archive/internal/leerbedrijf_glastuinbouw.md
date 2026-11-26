@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: Leerbedrijf glastuinbouw
+aliases:
+  - Leerbedrijf glastuinbouw
+created: 2026-04-11
+modified: 2026-11-26
+unlisted: false
 tags:
   - hovenier
 publish: false
-modified: 2026-09-30
 id: knuo08ixsbkcmz224anrzz943ypa62
-created: 2026-04-11
 category: school
-aliases:
-  - Leerbedrijf glastuinbouw
 ---
 
 # Leerbedrijf glastuinbouw

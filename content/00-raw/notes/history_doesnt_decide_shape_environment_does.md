@@ -1,16 +1,16 @@
 ---
-unlisted: false
-type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
 title: history/ancestry Doesnt decide shape, environment does
-tags: []
-publish: true
-modified: 2026-10-18
-id: tpd367akcr0hj4md4qx0tflvq6tnxq
-description: ancestry doesnt decide shape, environment does
-created: 2026-09-16
 aliases:
   - history doesnt decide shape, environment does
   - History doesnt decide shape environment does
+created: 2026-09-16
+modified: 2026-11-26
+unlisted: false
+type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
+tags: []
+publish: true
+id: tpd367akcr0hj4md4qx0tflvq6tnxq
+description: ancestry doesnt decide shape, environment does
 ---
 
 # history/ancestry Doesnt decide shape, environment does
@@ -39,7 +39,6 @@ Voor nu bevat dit alleen biologische dingen. Sociale dingen moeten nog toegevoeg
 >
 > ![260](<../../static_files/Pasted image 20260916102230.webp>)
 > ![262](<../../static_files/Pasted image 20260916102241.webp>)
-
 
 ## Divergent evolution and adaptive radiation
 

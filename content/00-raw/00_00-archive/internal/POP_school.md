@@ -1,15 +1,15 @@
 ---
-unlisted: false
 title: POP school
+aliases:
+  - POP school
+created: 2025-05-21
+modified: 2026-11-26
+unlisted: false
 tags:
   - sintlucas
 publish: false
-modified: 2026-09-30
 id: ixyh53a84p9wcy6azoy6h1ll3ubr3r
-created: 2025-05-21
 category: school
-aliases:
-  - POP school
 ---
 
 # POP school

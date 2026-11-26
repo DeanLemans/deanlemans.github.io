@@ -1,19 +1,19 @@
 ---
-unlisted: "true"
 title: WEBMASTER@ A manifesto for everyone
+aliases:
+  - WEBMASTER@ a manifesto for everyone
+created: 2026-10-25
+modified: 2026-11-26
+unlisted: "true"
 tags:
   - clippings
 source: https://brennan.day/webmaster-a-manifesto-for-everyone/
 published: 2026-08-17
 publish: "true"
-modified: 2026-10-25
 id: ib1umbg8wum0lgpqkcgcs1khj5lkya
 description: "I'm reclaiming the title of 'webmaster' as the multidisciplinary creator who designs, develops, writes, and advocates for their own corner of the web and w…"
-created: 2026-10-25
 author:
   - Brennan Kenneth Brown
-aliases:
-  - WEBMASTER@ a manifesto for everyone
 ---
 
 > [!danger] NOT MINE

@@ -1,16 +1,16 @@
 ---
+title: Pomodoro technique
+aliases:
+  - Pomodoro technique
+created: 2026-03-17
+modified: 2026-11-26
 unlisted: false
 type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
-title: Pomodoro technique
 tags:
   - note-taking
 publish: true
-modified: 2026-11-18
 id: 43is08xgzw6m10pclz1hr5q4gwbzjn
 description: pomodoro technique
-created: 2026-03-17
-aliases:
-  - Pomodoro technique
 ---
 
 # Pomodoro technique

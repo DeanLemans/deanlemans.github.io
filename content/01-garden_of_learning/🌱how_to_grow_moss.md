@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: How To Grow Moss
-tags:
-  - research
-  - green
-publish: true
-modified: 2026-11-18
-id: l25chnmqzqbi3kmk0p4z7dng2dzdcf
-description: "how to grow moss"
-created: 2026-03-15
 aliases:
   - how To Grow Moss
   - creating_mossarium
   - Creating mossarium
+created: 2026-03-15
+modified: 2026-11-26
+unlisted: false
+tags:
+  - research
+  - green
+publish: true
+id: l25chnmqzqbi3kmk0p4z7dng2dzdcf
+description: "how to grow moss"
 ---
 
 # How To Grow Moss

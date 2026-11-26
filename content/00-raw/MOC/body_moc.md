@@ -1,17 +1,17 @@
 ---
-unlisted: false
-type: MOC
 title: Body MOC
-tags: []
-publish: true
-modified: 2026-11-16
-id: r9qmpxsvmy182f2wt614j9vhwfmos3
-description: "body stuff i research: skincare, supplements, sleep, hair, training"
-created: 2026-07-07
-category: body
 aliases:
   - Body moc
   - Body meta
+created: 2026-07-07
+modified: 2026-11-26
+unlisted: false
+type: MOC
+tags: []
+publish: true
+id: r9qmpxsvmy182f2wt614j9vhwfmos3
+description: "body stuff i research: skincare, supplements, sleep, hair, training"
+category: body
 ---
 
 > [!NOTE]- Alternative titles
@@ -35,20 +35,19 @@ skincare:
 
 ---
 
-[Improving quality off hair](<../01-garden_of_learning/🌱improving_quality_off_hair.md>)
+[Improving quality off hair](<../../01-garden_of_learning/🌱improving_quality_off_hair.md>)
 
 [Wetshaving](../Wetshaving.md)
 
-[My suplement stack](<../01-garden_of_learning/🌿my_suplement_stack.md>)
+[My suplement stack](<../../01-garden_of_learning/🌿my_suplement_stack.md>)
 
 [Workout research](<../Workout research.md>)
 
 [Longlivity](../Longlivity.md)
 
-[Improving my sleep](<../01-garden_of_learning/🌿improving_my_sleep.md>)
+[Improving my sleep](<../../01-garden_of_learning/🌿improving_my_sleep.md>)
 
-![body_stuff](<./MOC/body_stuff.base>)
-[body_stuff](<./MOC/body_stuff.base>)
+![body_stuff](<./body_stuff.base>)
 
 ## References
 
@@ -57,8 +56,8 @@ skincare:
 
 ## Related
 
-- [Testament](<../testament.md>)
-- [PKM brainstorm](<./notes/PKM_brainstorm.md>)
+- [Testament](<../../testament.md>)
+- [PKM brainstorm](<../notes/PKM_brainstorm.md>)
 - [Commonplacebook](../commonplacebook.md)
 - [mind stuff?](<./mind_stuff?.md>)
-- [Mind moc](<./MOC/mind_moc.md>)
+- [Mind moc](<./mind_moc.md>)

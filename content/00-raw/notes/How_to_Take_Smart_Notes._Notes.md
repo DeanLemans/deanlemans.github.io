@@ -1,16 +1,16 @@
 ---
+title: How to Take Smart Notes. my notes
+aliases:
+  - How to Take Smart Notes. Notes
+created: 2026-07-09
+modified: 2026-11-26
 unlisted: false
 type:
-title: How to Take Smart Notes. my notes
 tags:
   - note-taking
 publish: true
-modified: 2026-10-01
 id: xuur6ozcm5b2lxhsztpnpym2wlrcyb
 description: "my notes on how to take smart notes, system > willpower"
-created: 2026-07-09
-aliases:
-  - How to Take Smart Notes. Notes
 ---
 
 # How to Take Smart Notes. my notes
@@ -87,7 +87,7 @@ When it comes to writing, everything, from research to proofreading, is closely 
 
 ---
 
-He not only stressed that he never forced himself to do something he didnt feel like, he even said: "I only do what is easy. I only write when I immediately know how to do it. If I falter for a moment, I put the matter aside and do something else." (Luhmann et al., 1987, 154f.)3
+He not only stressed that he never forced himself to do something he didn't feel like, he even said: "I only do what is easy. I only write when I immediately know how to do it. If I falter for a moment, I put the matter aside and do something else." (Luhmann et al., 1987, 154f.)3
 
 > what the fuck, how? How did he know where to pick up from next? Or did he just start a new project or work on another one.
 
@@ -131,7 +131,7 @@ Whenever he read something, he would write the bibliographic information on one 
 He usually wrote his notes with an eye towards already existing notes in the slip-box. And while the notes on the literature were brief, he wrote them with great care, not much different from his style in the final manuscript: in full sentences and with explicit references to the literature from which he drew his material. More often than not, a new note would directly follow up on another note and would become part of a longer chain of notes. He then would add references to notes somewhere else in the slipbox, some of which were nearby, others in completely different areas and contexts. Some were directly related and read more like comments, others contained not-so-obvious connections. Rarely would a note stay in isolation.
 
 > oh well, guess not. What am I missing from understanding? Explicit references? A separate note folder? Want? Like saved articles I can reference?
-> I dont think thats quite if though.
+> I dont think that's quite if though.
 
 ---
 
@@ -165,7 +165,7 @@ The trick is that he did not organise his notes by topic, but in the rather abst
 
 The last element in his file system was an index, from which he would refer to one or two notes that would serve as a kind of entry point into a line of thought or topic. Notes with a sorted collection of links are, of course, good entry points.
 
-> liken what Im trying with [Body meta](<../body_moc.md>)? (tracks has links to all my notes todo with the body: wetshaving, longlivity, suplement stack, sleep optimization, and nopoo/shampoo projects)
+> liken what Im trying with [Body meta](<../MOC/body_moc.md>)? (tracks has links to all my notes todo with the body: wetshaving, longlivity, suplement stack, sleep optimization, and nopoo/shampoo projects)
 
 ---
 
@@ -199,7 +199,7 @@ Thinking, reading, learning, understanding and generating ideas is the main work
 
 4. Now add your new permanent notes to the slip-box by: a) Filing each one behind one or more related notes (with a program, you can put one note "behind" multiple notes; if you use pen and paper like Luhmann, you have to decide where it fits best and add manual links to the other notes). Look to which note the new one directly relates or, if it does not relate directly to any other note yet, just file it behind the last one. b) Adding links to related notes. c) Making sure you will be able to find this note later by either linking to it from your index or by making a link to it on a note that you use as an entry point to a discussion or topic and is itself linked to the index.
 
-> so just a MOC/index folder. like [Body meta](<../body_moc.md>)
+> so just a MOC/index folder. like [Body meta](<../MOC/body_moc.md>)
 
 ---
 
@@ -271,7 +271,7 @@ Working as if nothing else counts than writing does not mean spending more time 
 
 Having a clear, tangible purpose when you attend a lecture, discussion or seminar will make you more engaged and sharpen your focus. You will not waste your time with the attempt to figure out what you "should" learn. Rather, you will try to learn as efficiently as possible so you can quickly get to the point where actual open questions arise, as these are the only questions worth writing about.
 
-> focus on learning efficiently, not if it is what you should learn? I that in school they usually push a bunch of tangibally unrelated bullshit in the lessons. and I just refused to learn that. if I just focus on learning despite of that, would that work? I know the author didnt really account the rise of ai and the dumbing down of schools.
+> focus on learning efficiently, not if it is what you should learn? I that in school they usually push a bunch of tangibally unrelated bullshit in the lessons. and I just refused to learn that. if I just focus on learning despite of that, would that work? I know the author didn't really account the rise of ai and the dumbing down of schools.
 
 ---
 
@@ -300,7 +300,7 @@ In the old system, the question is: Under which topic do I store this note? In t
 
 2. Permanent notes, which will never be thrown away and contain the necessary information in a permanently understandable way. They are always stored in the same way in the same place, either as literature notes in the reference system or written as if for print, in the slip-box.
 
-> didnt they just say that lituartue are separate from permanent notes?
+> didn't they just say that lituartue are separate from permanent notes?
 
 ---
 
@@ -333,9 +333,9 @@ The second typical mistake is to collect notes only related to specific projects
 
 ---
 
-That might even apply to reading, if you want to focus on a text without interrupting your reading flow. Then you might want to just underline sentences or write short comments in the margins. It is important to understand, though, that underlining sentences or writing comments in the margins are also just fleeting notes and do nothing to elaborate on a text. They will very soon become completely useless – unless you do something with them. If you already know that you will not go back to them, dont take these kind of notes in the first place. Take proper notes instead. Fleeting notes are only useful if you review them within a day or so and turn them into proper notes you can use later. Fleeting literature notes can make sense if you need an extra step to understand or grasp an idea, but they will not help you in the later stages of the writing process, as no underlined sentence will ever present itself when you need it in the development of an argument. These kinds of notes are just reminders of a thought, which you havent had the time to elaborate on yet. Permanent notes, on the other hand, are written in a way that can still be understood even when you have forgotten the context they are taken from.
+That might even apply to reading, if you want to focus on a text without interrupting your reading flow. Then you might want to just underline sentences or write short comments in the margins. It is important to understand, though, that underlining sentences or writing comments in the margins are also just fleeting notes and do nothing to elaborate on a text. They will very soon become completely useless – unless you do something with them. If you already know that you will not go back to them, dont take these kind of notes in the first place. Take proper notes instead. Fleeting notes are only useful if you review them within a day or so and turn them into proper notes you can use later. Fleeting literature notes can make sense if you need an extra step to understand or grasp an idea, but they will not help you in the later stages of the writing process, as no underlined sentence will ever present itself when you need it in the development of an argument. These kinds of notes are just reminders of a thought, which you haven't had the time to elaborate on yet. Permanent notes, on the other hand, are written in a way that can still be understood even when you have forgotten the context they are taken from.
 
-> damn, thats almost exactly what Im doing with the notes of this book. tf should I be doing then?
+> damn, that's almost exactly what Im doing with the notes of this book. tf should I be doing then?
 > what are proper notes then? permanent notes?
 
 ---

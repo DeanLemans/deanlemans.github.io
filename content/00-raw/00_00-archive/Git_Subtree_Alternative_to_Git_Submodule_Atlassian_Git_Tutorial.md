@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: "Git Subtree: Alternative to Git Submodule | Atlassian Git Tutorial"
-tags: []
-source: https://www.atlassian.com/git/tutorials/git-subtree
-publish: true
-modified: 2026-11-16
-id: uzp75g2w8r3v7k2rrveopylstml00j
-description: "Git Subtree is an extension to Git that allows you to split up large projects into smaller ones. It's like a virtual repository but more powerful."
-created: 2025-10-07
-author:
-  - "[[Atlassian]]"
 aliases:
   - Git Subtree Alternative to Git Submodule Atlassian Git Tutorial
   - 01KQQV6TVD4G4DS01SXN67YNQM
+created: 2025-10-07
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://www.atlassian.com/git/tutorials/git-subtree
+publish: true
+id: uzp75g2w8r3v7k2rrveopylstml00j
+description: "Git Subtree is an extension to Git that allows you to split up large projects into smaller ones. It's like a virtual repository but more powerful."
+author:
+  - "[[Atlassian]]"
 ---
 
 > [!danger] NOT MINE

@@ -1,18 +1,18 @@
 ---
-unlisted: false
 title: '"Better note-taking" misses the point; what matters is "better thinking"'
-tags: []
-source: https://notes.andymatuschak.org/zAf4oNSV9qB38ncSvYEZGAb
-publish: true
-modified: 2026-11-16
-id: fpmv2e2e55o6a2qoch0hw7p45p0p2d
-description:
-created: 2025-10-24
-author:
-  - "[[Andyʼs working notes]]"
 aliases:
   - Better note-taking” misses the point; what matters is “better thinking”
   - 01KQQV6TT1SEQME3W462MC0ZAZ
+created: 2025-10-24
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://notes.andymatuschak.org/zAf4oNSV9qB38ncSvYEZGAb
+publish: true
+id: fpmv2e2e55o6a2qoch0hw7p45p0p2d
+description:
+author:
+  - "[[Andyʼs working notes]]"
 ---
 
 > [!danger] NOT MINE

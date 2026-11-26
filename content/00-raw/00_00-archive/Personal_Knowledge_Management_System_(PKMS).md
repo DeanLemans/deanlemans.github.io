@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: Personal Knowledge Management System (PKMS)
+aliases:
+  - Personal Knowledge Management System (PKMS)
+created: 2026-05-09
+modified: 2026-11-26
+unlisted: false
 tags: []
 source: https://andresestrella.vercel.app/brain/20-areas/26-productivity/personal-knowledge-management-system-pkms/
 published:
 publish: "true"
-modified: 2026-09-30
 id: nfiap330dt1luqmj9adom7avbvwx84
 description:
-created: 2026-05-09
 author:
-aliases:
-  - Personal Knowledge Management System (PKMS)
 ---
 
 > [!danger] NOT MINE

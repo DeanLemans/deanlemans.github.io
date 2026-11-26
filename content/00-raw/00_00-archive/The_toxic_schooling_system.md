@@ -1,17 +1,17 @@
 ---
-unlisted: false
 title: The Schooling system is shit
-tags: []
-source: https://digdeeper.club/articles/school.xhtml
-publish: false
-modified: 2026-11-16
-id: oo44f93tmedi8dbdtl9mf1vk9gv2ry
-description:
-created: 2025-10-24
-author:
 aliases:
   - The toxic schooling system
   - 01KQQV6TTNT4XNRT5GABBSWNED
+created: 2025-10-24
+modified: 2026-11-26
+unlisted: false
+tags: []
+source: https://digdeeper.club/articles/school.xhtml
+publish: false
+id: oo44f93tmedi8dbdtl9mf1vk9gv2ry
+description:
+author:
 ---
 
 > [!danger] NOT MINE
