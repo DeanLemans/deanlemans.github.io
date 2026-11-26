@@ -1,8 +1,8 @@
 ---
 title: Link as much as possible, circular linking/references are ok
 aliases:
-  - Backlinks stuff
   - Backlinks stuff i need to split eventually
+  - Backlinks stuff
 created: 2026-09-23
 modified: 2026-11-26
 unlisted: true
@@ -25,6 +25,5 @@ by linking your thinking via backlinks, you improve navigation and memory when y
 
 ## Related
 
-- [PKM brainstorm](<./PKM_brainstorm.md>)
 - [My lifesycle of notes](<./my_lifesycle_of_notes.md>)
 - [Vault rules](<../../vault_rules.md>)

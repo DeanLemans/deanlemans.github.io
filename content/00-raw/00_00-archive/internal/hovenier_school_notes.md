@@ -13,7 +13,7 @@ id: 71bfbdvj522a82g391a9cdhb7sbr0x
 category: school
 ---
 
-[Pastebin](../pastebin.md)
+[Pastebin](<./old.md>)
 
 # Hovenier school notes
 

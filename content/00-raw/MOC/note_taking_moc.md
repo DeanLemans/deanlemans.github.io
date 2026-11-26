@@ -22,7 +22,6 @@ part of the [Mind moc](<./mind_moc.md>)
 
 ## How my notes work
 
-- [PKM brainstorm](<../notes/PKM_brainstorm.md>)
 - [My lifesycle of notes](<../notes/my_lifesycle_of_notes.md>)
 - [Atomic permanent zettel](<../notes/atomic_permanent_zettel.md>)
 - [Link as much as possible, circular linking/references are ok](<../notes/link_as_much_as_possible_circular_linking_references_are_ok.md>)

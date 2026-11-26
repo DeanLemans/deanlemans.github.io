@@ -17,7 +17,7 @@ description: "what im doing now"
 [Shed greenhouse](<./01-garden_of_learning/🪴shed_greenhouse.md>)
 
 - See: [01 projects](<./01-garden_of_learning/index.md>)for my current projects
-- See: [school folder](<00-raw/inbox/index 1.md>) for my school work
+- See: [school folder](<./00-raw/MOC/school_moc.md>) for my school work
 
 ---
 

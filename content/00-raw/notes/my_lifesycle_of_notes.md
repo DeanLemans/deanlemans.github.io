@@ -17,7 +17,7 @@ description: "how a note grows in my vault"
 
 # My lifesycle of notes
 
-pkm community has a lot of conflicting terminology, i will try to include all for the relevant context. (see [PKM brainstorm](<./PKM_brainstorm.md>))
+pkm community has a lot of conflicting terminology, i will try to include all for the relevant context.
 
 [zettelkasten](<../00_00-archive/Zettelkasten.md>) and PARA aren't rivals, they answer different questions.
 - zettelkasten = what stage a thought is at
@@ -44,33 +44,57 @@ note only moves (folder or type) when its stage changes.
 	- where it came from if aplicable
 	- like my [smart notes notes](<./How_to_Take_Smart_Notes._Notes.md>) and dream stuff
 - connect = pulling out 1 standalone claim that passes tests and linking it to other notes
-	- the test: decontextualized, [not wikipedia](<./dont_be_wikipedia.md>), [atomic](<./atomic_permanent_zettel.md>)
+	- the test: [fundemental rules for evergreen notes](<./fundemental rules for evergreen notes.md>)
 	- these get [atomic permanent zettel](<./atomic_permanent_zettel.md>) type, all of them in [all_atomic_notes](<../MOC/all_atomic_notes.base>)
 - create = permanent notes put together into smth for other people
 	- a [blog](<./guide_for_future_blog_i_havnt_even_written_yet.md>), a project writeup, a portfolio page, a raport, a book, ETC
 
-## Where stuff lives
+## Definening definitions
 
-PARA kinda maps onto my folders almost exactly.
+what kind of pkm exists
+PARA, GTD, Building a Second Brain, zetelkasten,wittengenstein and ofc endless variations between those
 
-- 00-raw = inbox
-	- capture only, 1 inbox not 2, no separate dump
-	- if smth sits >2 weeks unprocessed its dead or needs to move
-- 00_00-archive = reference
-	- clippings from the internet + internal (old notes i probably will not be touching again)
-	- raw, unedited, smth to mine
-- notes = actual notes, stage is type, not folder
-	- no type = process, book and school notes
-	- fleeting = half thoughts
-	- atomic permanent zettel = only stuff that passed the test
-- MOC = map of content, my index folders
-- 01-garden_of_learning = projects/areas
-	- active stuff, the emojis (🌱🌿🪴✅) already show how grown it is
-- 02-digital_garden = resources
-	- lists for (books, games, manga, sites)
+- "refined" notes
+- atomic notes
+- second brain
+- jhonny decibel method
+- wittengenstein
+- zetelkasten
+	- reference notes
+	- atomic notes
+	- fleeting notes
+	- zettels
+- jhonny decibel
+	- numbers 00.00
+- linking your thinking
+- PARA:
+	- Projects,
+	- Areas,
+	- Resources
+	- Archives
+- ACE:
+	- Atlas
+	- Calendar
+	- Efforts
 
 ## Related
 
 - [How to Take Smart Notes. Notes](<./How_to_Take_Smart_Notes._Notes.md>)
 - [Vault rules](<../../vault_rules.md>)
 - [Note-taking MOC](<../MOC/note_taking_moc.md>)
+
+## References
+
+- [“Better note-taking” misses the point; what matters is “better thinking”](<../00_00-archive/“Better_note-taking”_misses_the_point;_what_matters_is_“better_thinking”.md>)
+- [Evergreen notes](<../00_00-archive/Evergreen_notes.md>)
+- [Ideas for my note-taking workflow ¶](<../00_00-archive/Ideas_for_my_note-taking_workflow_¶.md>)
+- [My Zettelkasten workflow from start to finish](<../00_00-archive/My_Zettelkasten_workflow_from_start_to_finish.md>)
+- [Zettelkasten](<../00_00-archive/Zettelkasten.md>)
+- [About This Website](<../00_00-archive/About_This_Website.md>)
+- [Introduction to the Zettelkasten Method • Zettelkasten Method](<../00_00-archive/Introduction_to_the_Zettelkasten_Method_•_Zettelkasten_Method.md>)
+- [Building a Second Brain The Definitive Introductory Guide](<../00_00-archive/Building_a_Second_Brain_The_Definitive_Introductory_Guide.md>)
+- [Personal Knowledge Management System (PKMS)](<../00_00-archive/Personal_Knowledge_Management_System_(PKMS).md>)
+- [Note Taking & Obsidian](<../00_00-archive/Note_Taking_&_Obsidian.md>)
+- [The Ultimate Folder System: A quixotic journey to ACE - Knowledge management - Obsidian Forum](https://forum.obsidian.md/t/the-ultimate-folder-system-a-quixotic-journey-to-ace/63483)
+- [Quantum OS](https://quantumgardener.info/notes/quantum-os)
+- [Watch This to Finally Understand The Zettelkasten Method in Obsidian - YouTube](https://www.youtube.com/watch?v=wvAZ9-hmWQU&t=1226s)

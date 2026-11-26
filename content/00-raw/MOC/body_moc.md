@@ -57,7 +57,5 @@ skincare:
 ## Related
 
 - [Testament](<../../testament.md>)
-- [PKM brainstorm](<../notes/PKM_brainstorm.md>)
-- [Commonplacebook](../commonplacebook.md)
-- [mind stuff?](<./mind_stuff?.md>)
+- [Commonplacebook](<../quotes.md>)
 - [Mind moc](<./mind_moc.md>)

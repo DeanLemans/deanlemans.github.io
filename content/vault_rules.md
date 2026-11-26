@@ -33,8 +33,6 @@ description: vault rules, sorting system, naming rules, creating rules
 
 # To integrate
 
----
-
 ## 1. Creation System
 
 (adapted [from the Princes work ethic](https://youtu.be/ECGcTM_gk4s))
@@ -45,8 +43,6 @@ description: vault rules, sorting system, naming rules, creating rules
 - vault mentality (record everything, store it)
 - design workflows that remain useful and understandable decades from now
 
----
-
 ## 2. Format and Compatibility
 
 - Always use open formats (pandoc?)
@@ -54,23 +50,19 @@ description: vault rules, sorting system, naming rules, creating rules
 - Maintain forward-compatible formats to avoid vendor lock-in
 - Keep metadata in human-readable form
 
----
-
 ## 3. System Philosophy
 
 - System should be self-reinforcing/defending
 - Minimize unneeded maintenance; vault should maintain itself wherever possible
 - Structure for scalability: multiple projects, multiple contributors, long-term reference
 
----
-
 ## 4. Reviews and Automation
 
 - Schedule monthly and yearly reviews for both content and structure
 - [ ] Automate repetitive tasks;
-  - [ ] spellcheck
-  - [ ] tag or category validation
-  - [ ] unresolved link notifications
+	- [ ] spellcheck
+	- [ ] tag or category validation
+	- [ ] unresolved link notifications
 - [ ] Include script to check for broken links and missing metadata
 - enjoy the doing, dont make it a burden
 
@@ -84,26 +76,43 @@ description: vault rules, sorting system, naming rules, creating rules
 - Opportunity for maintenance;
 	- style, metadata, internal links, and other shit
 
----
-
 ## 5. Structure and Publishing Rules
 
 **Publishing rules;**
-  - `publish: true` -> accessible in site
+	- `publish: true` -> accessible in site
 
 **Folder Structure**
-- [`00-raw`](<./00-raw/index.md>)
-	- **Raw Folder (hidden)** unprofessional stuff, work folder, experiments
-	- [`00-raw/00_00-archive`](<./00-raw/00_00-archive/index.md>) **Reference Folder** external content (essays, articles, wiki pages)
-- [`01-garden_of_learning`](<./01-garden_of_learning/index.md>)
-- [`02-digital_garden`](<./02-digital_garden/index.md>)
-- `03-blog`
-- `static_files`
-	- **Admin Folder** images, audio, template, PDFs, etc.
-- Always use underscores `_` for spaces in filenames
-- Include index.md in each folder for context and information.
 
----
+PARA kinda maps onto my folders almost exactly.
+
+- [00-raw](<./00-raw/index.md>)
+	- Raw Folder (hidden) unprofessional stuff, work folder, experiments
+	- 00-raw = my work folder
+	- [00-raw/00_00-archive](<./00-raw/00_00-archive/index.md>) Reference Folder (essays, articles, wiki pages)
+		- 00_00-archive = reference
+		- clippings from the internet + internal (old notes i probably will not be touching again)
+		- raw, unedited, smth to mine
+		- [00-raw/00_00-archive/internal](<./00-raw/00_00-archive/internal/index.md>)
+			- personal archived notes
+			- dump for things i probb dont need anymore
+	- [00-raw/notes](<./00-raw/notes/index.md>)
+		- notes = actual notes, stage is type, not folders
+		- no type = process, book and school notes
+		- fleeting = half thoughts
+		- atomic permanent zettel = only stuff that passed the test
+	- [00-raw/MOC](<./00-raw/MOC/index.md>)
+		- MOC = map of content, my index folders
+		- a moc is a map of content, is a navigation folder that links to notes of that type.
+- [01-garden_of_learning](<./01-garden_of_learning/index.md>)
+	- 01-garden_of_learning = projects/areas
+	- active stuff, the emojis (🌱🌿🪴✅) already show how grown it is
+- [02-digital_garden](<./02-digital_garden/index.md>)
+	- 02-digital_garden = resources
+	- lists for (books, games, manga, sites)
+- `static_files`
+	- Admin Folder images, audio, template, PDFs, etc.
+- Always use underscores `_` for spaces in filenames
+- Include index.md in each folder for context and information. (its the folder note)
 
 ## 6. Vault Philosophy
 
@@ -112,8 +121,6 @@ description: vault rules, sorting system, naming rules, creating rules
 - Public site contains polished work; [00-raw](<./00-raw/index.md>) contains drafts and experimental notes
 - Aligns with [file over app](https://stephango.com/file-over-app) and [Manifesto - Preserving Content on the Web](<./00-raw/00_00-archive/This_Page_is_Designed_to_Last_A_Manifesto_for_Preserving_Content_on_the_Web.md>).
 - Use consistent naming and metadata for search-ability and discoverability. (proper YAML data, good tags, etc)
-
----
 
 # 7. Folder Structure / Sorting System
 
@@ -126,27 +133,21 @@ description: vault rules, sorting system, naming rules, creating rules
 - written in markdown and sometimes embedded html. (html mostly for foldable stuff)
 - Heavy use of internal links for interconnectivity (I dont really do this) [Link as much as possible, circular linking/references are ok](<./00-raw/notes/link_as_much_as_possible_circular_linking_references_are_ok.md>)
 
----
-
 ### 7.2 Links and Metadata
 
 - Use [Web Clipper](https://stephango.com/obsidian-web-clipper) for importing webpages.
 - Include date created, date modified, title for all notes
 - `modified: {{date}}` to track edits
 - end of note footers, always `##`, only these two:
-  - `## Related` → links to my own notes
-  - `## References` → outside sources, urls, and archive/clippings
-  - not "see also", "sources", "inspiration" etc.
+	- `## Related` → links to my own notes
+	- `## References` → outside sources, urls, and archive/clippings
+	- not "see also", "sources", "inspiration" etc.
 - comments next to a link explain why its linked, not what the note is
-  - what a note is goes in its title/description
-
----
+	- what a note is goes in its title/description
 
 ## 8. Publishing to Web
 
-- see; [Colophon](<./colophon.md>)
-
----
+see; [Colophon](<./colophon.md>)
 
 ## 9. Fallback stuff
 
@@ -154,8 +155,6 @@ description: vault rules, sorting system, naming rules, creating rules
 - [ ] Local + external USB backup via BORG BACKUP
 - [ ] Local USB backup via BORG BACKUP
 - [ ] Include versioning and 256-hash to confirm vault integrity to future-proof against edits, deletions, or censoring.
-
----
 
 ## 10. Writing Style
 
@@ -176,13 +175,10 @@ description: vault rules, sorting system, naming rules, creating rules
 - link in sentences
 - content matters more than how it looks (see [Colophon](<./colophon.md>))
 
----
-
 ## Related
 
 - [Note-taking MOC](<./00-raw/MOC/note_taking_moc.md>)
 - [My lifesycle of notes](<./00-raw/notes/my_lifesycle_of_notes.md>)
-- [PKM brainstorm](<./00-raw/notes/PKM_brainstorm.md>)
 - [Atomic permanent zettel](<./00-raw/notes/atomic_permanent_zettel.md>)
 - [Dont be wikipedia](<./00-raw/notes/dont_be_wikipedia.md>)
 - [Dont be a hoarder](<./00-raw/notes/dont_be_a_hoarder-archivist_fallacy-collectors_fallacy.md>)

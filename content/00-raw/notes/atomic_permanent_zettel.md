@@ -14,9 +14,14 @@ description: "what a permanent zettel is in my vault"
 
 # atomic\_permanent\_zettel Type note
 
-zettel/notes/permanent/atomic notes
+zettel/notes/permanent/atomic/evergreen all refer to the same thing
 
-when something is this type of note, doesnt mean its the final form, the final form would be evergreen
+when something is this type of note, doesnt mean its the final form.
+
+it must comply with these rules
+[fundemental rules for evergreen notes](<./fundemental rules for evergreen notes.md>)
+
+it prone to change and updates and such
 
 [My lifesycle of notes](<./my_lifesycle_of_notes.md>)
 [Vault rules](<../../vault_rules.md>)

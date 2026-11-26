@@ -36,4 +36,3 @@ reduce the amount of choices you have to make to get smth done? for a goal? more
 ## Related
 
 - [Body moc](<./body_moc.md>)
-- [Mind stuff?](<../mind_stuff?.md>)
