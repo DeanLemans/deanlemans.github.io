@@ -3,7 +3,7 @@ title: In motion but not in action
 aliases:
   - in motion but not in action
 created: 2026-11-26
-modified: 2026-11-26
+modified: 2026-11-27
 unlisted: false
 type: growing note
 tags: []
@@ -21,7 +21,7 @@ One of my bigger problems, to be honest.
 Still procrastinating with writhing this down instead of doing homework.
 This = writhing my thoughts down.
 
-The idea of self insight must be lessend, i must actually change, praticiality/ego
+The idea of self insight must be lessend, i must actually change, praticiality/ego; [knowledge is worth the efficiency with which you can use it](<./knowledge_is_worth_the_efficiency_with_which_you_can_use_it.md>)
 
 i was motion without action, now i am better(then before)
 

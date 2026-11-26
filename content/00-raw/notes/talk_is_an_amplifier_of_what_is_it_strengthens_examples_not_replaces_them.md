@@ -3,7 +3,7 @@ title: Talk is an amplifier of what is, it strengthens examples, not replaces th
 aliases:
   - talk is an amplifier of what is it strengthens examples not replaces them
 created: 2026-11-26
-modified: 2026-11-26
+modified: 2026-11-27
 unlisted: false
 type: growing note
 tags: []
@@ -13,7 +13,7 @@ id: ppss4isju0gm5nmisc1zmalbptbcp6
 
 # Talk is an amplifier of what is, it strengthens examples, not replaces them
 
-He should follow his own advice and lead by example, i copy (subcosiously) what he does, not what he says. Word are cheap, talk has no direct value, it is an amplifier of what is, it strengthens examples. Not replaces them.
+He should follow his own advice and lead by example ([wisdom is the judgment about when and how to apply knowledge](<./wisdom_is_the_judgment_about_when_and_how_to_apply_knowledge.md>)), i copy (subcosiously) what he does, not what he says. Word are cheap, talk has no direct value, it is an amplifier of what is, it strengthens examples. Not replaces them.
 
 - [ ] i critisize people in my mind of how they can improven. When i dont even havr those things myself. **Change.**
 

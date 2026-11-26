@@ -3,7 +3,7 @@ title: Just capturing information misses the point
 aliases:
   - just capturing information misses the point
 created: 2026-11-26
-modified: 2026-11-26
+modified: 2026-11-27
 unlisted: false
 type: growing note
 tags:
@@ -18,7 +18,7 @@ id: 5xp6tyguuxrrusmf0nrqud6lqzuvu2
 
 sometimes I need to think in order to reflect and learn, forgoing that and only writing permanent notes forgoes that.
 ...
-expanding on that, my note taking system should be for creating a system of thinking? At least learning, just capturing information misses the point, I would say.
+expanding on that, my note taking system should be for creating a system of thinking? At least learning, just capturing information misses the point, I would say, since [knowledge is worth the efficiency with which you can use it](<./knowledge_is_worth_the_efficiency_with_which_you_can_use_it.md>).
 
 Now that doesnt mean I must forging capturing information or the creation of permanent notes.
 

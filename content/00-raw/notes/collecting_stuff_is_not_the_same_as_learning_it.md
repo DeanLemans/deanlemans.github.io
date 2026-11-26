@@ -5,7 +5,7 @@ aliases:
   - dont be a hoarder. archavist fallacy. Collectors Fallacy
   - Dont be a hoarder-archivist fallacy-collectors fallacy
 created: 2026-07-17
-modified: 2026-11-26
+modified: 2026-11-27
 unlisted: false
 type: growing note
 tags:
