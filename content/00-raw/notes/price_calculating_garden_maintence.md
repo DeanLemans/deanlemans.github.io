@@ -47,6 +47,6 @@ later on i can always sytemize it more
 2026-09-30
 so now im asking 15 euro per hour, and for simple gardens i will just ask a variable/set amount.
 
-### See also
+## Related
 
 - [IT stuff](<./IT_stuff.md>)

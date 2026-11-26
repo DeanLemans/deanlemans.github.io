@@ -50,12 +50,12 @@ skincare:
 ![body_stuff](<./MOC/body_stuff.base>)
 [body_stuff](<./MOC/body_stuff.base>)
 
-# Sources
+## References
 
 - [Bryan Johnsons Protocol        – Blueprint Bryan Johnson](https://blueprint.bryanjohnson.com/blogs/news/bryan-johnsons-protocol)
 - [VitaminDWiki – Vitamin D research, studies and health effects](https://vitamindwiki.com/)
 
-### See also
+## Related
 
 - [Testament](<../testament.md>)
 - [PKM brainstorm](<./notes/PKM_brainstorm.md>)

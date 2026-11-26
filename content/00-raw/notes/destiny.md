@@ -25,7 +25,7 @@ Destiny the the endgoal of fat, fate is the road we walk.
 
 the belief that everything is predestined by [Fate](Fate.md).
 
-### See also
+## Related
 
 - [Ubermensch overcoming of self](<./ubermensch_overcoming_of_self.md>)
 - [the meaning of life](<./the_meaning_of_life_according_to_exestentialism_is_too_create_your_own_meaning.md>)

@@ -23,7 +23,7 @@ aliases:
 
 [Terrarium bug box - YouTube](https://www.youtube.com/shorts/riLKyTojIho)
 
-### See also
+## Related
 
 - [Plant terrarium project](<../../01-garden_of_learning/🌱plant_terrarium_project.md>)
 - [How to grow moss](<../../01-garden_of_learning/🌱how_to_grow_moss.md>)

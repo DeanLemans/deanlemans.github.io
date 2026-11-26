@@ -34,7 +34,7 @@ Teach
 	Teachers as mentors, not just empty of repeaters
 	Multi disciplinary teaching
 
-Inspiration/sources
+## References
 
 (problem, below sacrifice systematic growth and uniformity in and focus more on autonomy, this will not be adopted by governments)
 

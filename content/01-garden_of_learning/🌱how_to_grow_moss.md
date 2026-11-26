@@ -24,7 +24,7 @@ then just spread it on [good substrate](<../00-raw/notes/general_substrate_mix.m
 
 [Mossariums How To Guide](<../00-raw/00_00-archive/Mossariums_How_To_Guide.md>)
 
-### See also
+## Related
 
 - [Plant terrarium project](<./🌱plant_terrarium_project.md>)
 - [Shed greenhouse](<./🪴shed_greenhouse.md>)

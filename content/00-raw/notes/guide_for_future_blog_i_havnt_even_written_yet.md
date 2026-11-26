@@ -23,7 +23,7 @@ aliases:
 - [ ] Add live/personal updates to blog post and keep projects more factual
 - [ ] Make separate blog page for live updates instead of in project ⏬
 
-### See also
+## Related
 
 - [Vault rules](<../../vault_rules.md>)
 - [FUTURE](<../FUTURE.md>)

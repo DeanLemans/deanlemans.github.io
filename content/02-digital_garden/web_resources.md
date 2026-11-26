@@ -151,7 +151,7 @@ cool projects or articles or services i like and sometimes use/make use of
 > [!info]
 > for games see my [Game List](<./game_list.md>)
 
-### references/inspiration
+## References
 
 - [freemediaheckyeah](https://fmhy.net/)
 - [Resources](https://sadgrl.online/resources/)

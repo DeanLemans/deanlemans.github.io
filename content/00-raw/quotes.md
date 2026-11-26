@@ -481,7 +481,7 @@ The notion that behavior can be separated into mutually exclusive components, su
 >
 > The Great Beast of a distant land has approved of your judgment and has granted you Authority over its remains! Weep, for it was the last of its kind. Rejoice, for all things must end so others may start anew.
 
-## References/Inspiration
+## References
 
 [A Brief Guide to Keeping a Commonplace Book – Notebook of Ghosts](<https://notebookofghosts.com/2018/02/25/a-brief-guide-to-keeping-a-commonplace-book/>
 [How to Start a Commonplace Book — Mirandas Notebook](https://mirandasnotebook.com/blog/how-to-start-a-commonplace-book)

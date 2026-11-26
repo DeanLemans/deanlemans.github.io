@@ -23,7 +23,7 @@ An emergency fund is like a amount of money set aside in case of:
 
 And is should only draw from it when necary, this is the opposite of a [checking amount]
 
-# RELATED
+## Related
 
 [Building a emergency fund](<./building_a_emergency_fund.md>)
 

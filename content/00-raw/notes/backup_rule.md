@@ -18,6 +18,6 @@ aliases:
 - **two different types of media for storage**: Store data in two distinct forms of media, such as local storage, cloud, disk and tape. Diversity helps protect against failure of a single media type.
 - **Keep at least one copy off-site:** To further ensure data safety, add a geographic and network separation. Whether its a public cloud, a remote data center, or an air-gapped vault, the goal is to isolate backup data from any single point of failure or breach within the environment.
 
-### See also
+## Related
 
 - [Vault rules](<../../vault_rules.md>)

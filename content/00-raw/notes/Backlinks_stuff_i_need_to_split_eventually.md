@@ -21,7 +21,7 @@ by linking your thinking via backlinks, you improve navigation and memory when y
 
 <https://quantumgardener.info/notes/backlink>
 
-### See also
+## Related
 
 - [PKM brainstorm](<./PKM_brainstorm.md>)
 - [My lifesycle of notes](<./my_lifesycle_of_notes.md>)

@@ -147,7 +147,7 @@ alias_sugestion: Cool Personal sites
 - [wiki.c2.com](https://wiki.c2.com/)
 - [ssp.sh](https://www.ssp.sh/brain/digital-garden/)
 
-## inspirations/references
+## References
 
 [About blogrolls](https://opml.org/blogroll.opml)
 [Cool other websites \| Eilleens e-Notebook](https://quartz.eilleeenz.com/Cool-other-websites)

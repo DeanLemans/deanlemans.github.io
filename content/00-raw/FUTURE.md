@@ -157,7 +157,7 @@ hori hori
 - [ ] hamster cms
 - [x] melons guide to homepage ✅ 2026-09-28
 
-# Related
+## Related
 
 [Trajectory](<./00_00-archive/internal/trajectory.md>)
 [Now](<../now.md>)

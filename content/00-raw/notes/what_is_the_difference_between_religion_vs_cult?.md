@@ -19,6 +19,6 @@ Belief is a tool that must be used, lest externals decides its use for you.
 
 what is belief? what is religion?
 
-### See also
+## Related
 
 - [the meaning of life](<./the_meaning_of_life_according_to_exestentialism_is_too_create_your_own_meaning.md>)

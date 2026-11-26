@@ -133,6 +133,10 @@ aliases:
 - Use [Web Clipper](https://stephango.com/obsidian-web-clipper) for importing webpages.
 - Include date created, date modified, title for all notes
 - `modified: {{date}}` to track edits
+- end of note footers, always `##`, only these two:
+  - `## Related` → links to my own notes
+  - `## References` → outside sources, urls, and archive/clippings
+  - not "see also", "sources", "inspiration" etc.
 
 ---
 
@@ -172,7 +176,7 @@ aliases:
 
 ---
 
-### See also
+## Related
 
 - [Note-taking MOC](<./00-raw/MOC/note_taking_moc.md>)
 - [My lifesycle of notes](<./00-raw/notes/my_lifesycle_of_notes.md>)

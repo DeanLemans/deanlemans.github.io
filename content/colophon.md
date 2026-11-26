@@ -29,7 +29,7 @@ aliases:
 
 see [vault rules](<./vault_rules.md>) for exact details, this page is just a brief statement containing information about the publication of the site and content
 
-## inspiration/references
+## References
 
 [Colophon : Garden of Learning by Juhis](https://notes.hamatti.org/about/colophon)
 [Colophon](https://quantumgardener.info/notes/colophon)

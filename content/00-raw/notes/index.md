@@ -16,7 +16,7 @@ see the MOC
 
 ![moc_collector](<../MOC/moc_collector.base>)
 
-### See also
+## Related
 
 - [School moc](<../school_moc.md>)
 - [Body moc](<../body_moc.md>)

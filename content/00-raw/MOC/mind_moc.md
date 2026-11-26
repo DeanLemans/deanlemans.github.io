@@ -33,7 +33,7 @@ reduce the amount of choices you have to make to get smth done? for a goal? more
 - [Note taking moc](<./note_taking_moc.md>) how i take and connect notes
 - [Philosophy moc](<./philosophy_moc.md>) how i see life, thinking and myself
 
-### See also
+## Related
 
 - [Body moc](<../body_moc.md>)
 - [Mind stuff?](<../mind_stuff?.md>)

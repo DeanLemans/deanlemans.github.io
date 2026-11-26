@@ -20,7 +20,7 @@ It improves the efficiency of understanding the book
 
 - learned [A Mind For Numbers](<../../A Mind For Numbers.md>)
 
-### See also
+## Related
 
 - [Pomodoro technique](<./pomodoro_technique.md>)
 - [Mind MOC](<../MOC/mind_moc.md>)

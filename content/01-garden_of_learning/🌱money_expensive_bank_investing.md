@@ -65,7 +65,7 @@ investing vs pension
 dont let money stay still.
 money must move? at least saving your money in the bank is not worth it anymore, even with a locked? funds? inflation is just to high
 
-## Inspiration / references
+## References
 
 [The Psychology of Money](https://www.librarything.com/work/25251668)
 [aarnphm| Expenses](https://aarnphm.xyz/thoughts/Expenses)

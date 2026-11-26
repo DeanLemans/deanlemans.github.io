@@ -29,7 +29,7 @@ springtails
 
 [General substrate mix](<../00-raw/notes/general_substrate_mix.md>)
 
-### See also
+## Related
 
 - [How to grow moss](<./🌱how_to_grow_moss.md>)
 - [Shed greenhouse](<./🪴shed_greenhouse.md>)

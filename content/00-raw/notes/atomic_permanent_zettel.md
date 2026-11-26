@@ -24,7 +24,7 @@ when something is this type of note, doesnt mean its the final form, the final f
 ![all_atomic_notes](<../MOC/all_atomic_notes.base>)
 [all_atomic_notes](<../MOC/all_atomic_notes.base>)
 
-### References
+## References
 
 [Evergreen notes](https://notes.andymatuschak.org/z5E5QawiXCMbtNtupvxeoEX)
 [The Complete Guide to Atomic Note-Taking • Zettelkasten Method](https://zettelkasten.de/atomicity/guide/)

@@ -31,7 +31,7 @@ this is the true site/side of my site, the normal portion is filtered for normal
 
 ![1098](<../static_files/Pasted image 20260919233940.webp>)
 
-### See also
+## Related
 
 - [notes](<./notes/index.md>)
 - [School moc](<./school_moc.md>)

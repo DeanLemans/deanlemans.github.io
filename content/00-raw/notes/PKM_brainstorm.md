@@ -98,7 +98,7 @@ root of my 00-raw/hidden folder is my inbox folder, but what about the dump fold
 
 ---
 
-## Inspiration
+## References
 
 - [“Better note-taking” misses the point; what matters is “better thinking”](<../00_00-archive/“Better_note-taking”_misses_the_point;_what_matters_is_“better_thinking”.md>)
 - [Evergreen notes](<../00_00-archive/Evergreen_notes.md>)

@@ -70,7 +70,7 @@ Hostes on multiple free domains? As said above. Also every domain is updated per
 
 If trying to preserve/archive this site, preserve the Markdown first. (In the /content folder of the sourcecode for the site)
 
-#### references/inspiration
+## References
 
 [testament ⁂ starbreaker.org](<./00-raw/00_00-archive/testament_⁂_starbreaker.org.md>)
 [when i die](<./00-raw/00_00-archive/when_i_die.md>)

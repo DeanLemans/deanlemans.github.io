@@ -21,7 +21,7 @@ after those minutes i can then take a break of 5 (or more) minutes. (kinda depen
 
 useful as a learning technique
 
-### See also
+## Related
 
 - [Picture walk](<./picture_walk.md>)
 - [Discipline](<./discipline.md>)
