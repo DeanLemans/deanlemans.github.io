@@ -5,6 +5,7 @@ aliases:
 created: 2026-09-23
 modified: 2026-11-26
 unlisted: false
+type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
 tags:
   - philosophy
 publish: false
@@ -15,3 +16,8 @@ description: "yes i act childish on purpose"
 # On: childishness
 
 ik weet dat ik mij soms/vaak kinderachtig gedraag maar dat doe ik express, ik vind dat dingen niet meer doen die je als kind/jonger well deed een hoop onzin en zie da als je eigen kind beetje verwrugen/vermoorden.
+
+## Related
+
+- [Ubermensch overcoming of self](<./ubermensch_overcoming_of_self.md>)
+- [the meaning of life](<./the_meaning_of_life_according_to_exestentialism_is_too_create_your_own_meaning.md>)

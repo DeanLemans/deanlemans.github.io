@@ -5,7 +5,7 @@ aliases:
 created: 2026-03-27
 modified: 2026-11-26
 unlisted: false
-type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
+type:
 tags: []
 publish: true
 id: ac441mljrkwc908z62iq1d4y8dd9sc

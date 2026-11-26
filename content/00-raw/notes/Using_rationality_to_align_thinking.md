@@ -5,6 +5,7 @@ aliases:
 created: 2026-07-13
 modified: 2026-11-26
 unlisted: true
+type: fleeting
 tags:
   - philosophy
 publish: true

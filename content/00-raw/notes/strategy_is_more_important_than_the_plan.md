@@ -36,5 +36,5 @@ Came from [How to Take Smart Notes. Notes](<./How_to_Take_Smart_Notes._Notes.md>
 
 ## Related
 
-- [discipline](<./discipline.md>)
+- [Discipline is the long term version of motivation](<./discipline_is_the_long_term_version_of_motivation.md>)
 - [pomodoro_technique](<./pomodoro_technique.md>)

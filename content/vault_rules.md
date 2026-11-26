@@ -124,7 +124,7 @@ description: vault rules, sorting system, naming rules, creating rules
 - [ ] Migrate external content locally or at least link it
 - [ ] when linking an external thing, use an archived version
 - written in markdown and sometimes embedded html. (html mostly for foldable stuff)
-- Heavy use of internal links for interconnectivity (I dont really do this) [Backlinks stuff](<./00-raw/notes/Backlinks_stuff_i_need_to_split_eventually.md>)
+- Heavy use of internal links for interconnectivity (I dont really do this) [Link as much as possible, circular linking/references are ok](<./00-raw/notes/link_as_much_as_possible_circular_linking_references_are_ok.md>)
 
 ---
 

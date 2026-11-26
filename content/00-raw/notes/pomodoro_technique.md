@@ -5,7 +5,7 @@ aliases:
 created: 2026-03-17
 modified: 2026-11-26
 unlisted: false
-type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
+type:
 tags:
   - note-taking
 publish: true
@@ -24,5 +24,5 @@ useful as a learning technique
 ## Related
 
 - [Picture walk](<./picture_walk.md>)
-- [Discipline](<./discipline.md>)
+- [Discipline is the long term version of motivation](<./discipline_is_the_long_term_version_of_motivation.md>)
 - [Mind MOC](<../MOC/mind_moc.md>)

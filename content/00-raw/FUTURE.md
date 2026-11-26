@@ -162,7 +162,7 @@ hori hori
 [Trajectory](<./00_00-archive/internal/trajectory.md>)
 [Now](<../now.md>)
 [Guide for future blog](<./notes/guide_for_future_blog_i_havnt_even_written_yet.md>)
-[Backlinks stuff](<./notes/Backlinks_stuff_i_need_to_split_eventually.md>)
+[Link as much as possible, circular linking/references are ok](<./notes/link_as_much_as_possible_circular_linking_references_are_ok.md>)
 
 ### List with all todo things autograbbed from all my notes
 

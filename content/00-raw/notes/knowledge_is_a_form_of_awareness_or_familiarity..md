@@ -5,7 +5,7 @@ aliases:
 created: 2026-09-28
 modified: 2026-11-26
 unlisted: true
-type: "[Atomic permanent zettel](<./atomic_permanent_zettel.md>)"
+type: fleeting
 tags:
   - philosophy
 publish: true

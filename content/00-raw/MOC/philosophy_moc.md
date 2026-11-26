@@ -26,6 +26,7 @@ child of [Mind moc](<./mind_moc.md>)
 - [The meaning of life according to exestentialism](<../notes/the_meaning_of_life_according_to_exestentialism_is_too_create_your_own_meaning.md>)
 - [Destiny](<../notes/destiny.md>)
 - [Ubermensch overcoming of self](<../notes/ubermensch_overcoming_of_self.md>)
+- [Belief is a tool that must be used, lest externals decides its use for you](<../notes/belief_is_a_tool_that_must_be_used_lest_externals_decides_its_use_for_you.md>)
 - [What is the difference between religion vs cult?](<../notes/what_is_the_difference_between_religion_vs_cult?.md>)
 
 ## How i think
@@ -38,7 +39,7 @@ child of [Mind moc](<./mind_moc.md>)
 
 ## Me
 
-- [Discipline](<../notes/discipline.md>)
+- [Discipline is the long term version of motivation](<../notes/discipline_is_the_long_term_version_of_motivation.md>)
 - [On childishness](<../notes/on_childishness.md>)
 - [A manifesto for power](<../a_manifesto_for_power.md>)
 

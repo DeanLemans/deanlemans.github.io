@@ -5,6 +5,7 @@ aliases:
 created: 2026-07-10
 modified: 2026-11-26
 unlisted: true
+type: fleeting
 tags: []
 publish: true
 id: 0yxistix74o7bsdgp2zv4tp6lu3qec

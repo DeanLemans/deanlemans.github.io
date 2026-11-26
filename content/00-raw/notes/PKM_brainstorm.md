@@ -6,6 +6,7 @@ aliases:
 created: 2026-05-02
 modified: 2026-11-26
 unlisted: true
+type: fleeting
 tags:
   - note-taking
 publish: true
