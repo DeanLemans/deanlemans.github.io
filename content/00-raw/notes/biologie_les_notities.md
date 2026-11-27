@@ -5,13 +5,13 @@ aliases:
   - biologie les notities
   - 01M2MGMVKJ5F1BF8AM149QD6FS
 created: 2026-09-16
-modified: 2026-11-26
+modified: 2026-11-27
 unlisted: false
 tags:
   - toegepaste_biologie
 publish: true
 id: t937fxwo4owk4pghp5vhilvn60n8ym
-description: "mijn notities van de toegepaste biologie lessen"
+description: mijn notities van de biologie lessen
 category: school
 ---
 
@@ -23,14 +23,68 @@ category: school
 > - [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>)
 > - [Geen enkele soort kan domineren, waardoor er ruimte blijft voor veel soorten](<./geen_enkele_soort_kan_domineren_waardoor_er_ruimte_blijft_voor_veel_soorten.md>)
 
-> [!NOTE] vraag les
+> [!NOTE] vraagen om te stellen
 > - welke tijdperiode zitten we?
 > - waarom is carboon "360 - 280 miljoen" ? en niet gewoon 300 of iets?
 > - waarom/hoezo hebben wij ijsperken
+> - wat is humus
+> - wat is leemgrond?
+> - hoe maak je een bodemprofiel?
+
+> [!NOTE] todo
+> - betere manier om deze notities te noteren
+> 	- perhaps elke sectie een andere notitie maken en aan elkaar linken via `![note]` ?
+> 	- tekeningen in het document
+> 	- subsectie numbering geven voor duidelijkhuid
+> - [ ] successie
+> - [ ] pioniersoorten
+> - [ ] climaxvegetatie
+> - [x] [mega note on scientific method](<./mega_note_on_scientific_method.md>) (should format / improve that so that i can create like my own template i can use for future research papers?)- [ ] KOOP HERBARIUM BOEK, STAAT IN TABS
 
 ## Geologie = studie van de aarde
 
 > docenten: Daan
+
+# RAW NOTES to integrate
+
+alle bodem is grond, maar grond is geen bodem
+
+tussen water, lucht, en organische stof, welke heeft het meeste belang/invloed tot hittestreg?(abiotisch)
+- water, want dat trekt het meeste hitte weg weg
+
+grond:
+- los materiaaaal aan het aardoppervlak
+- geen (ontwikkelt) structuur
+
+bodem
+- grond onder:
+	- water
+	- lucht
+	- plantwortel
+	- bodemleven
+- vormt leefomgeving voor en organismen
+
+gezonde bodem =
+- voldoende lucht + water
+- organische stof en humus
+	- humus is vaak de bovenste laag van verteerde materaalen(bladeren enzo)
+- veel bodemleven
+- goede bodemstructuur
+
+biologische molucuulen zijn groten dan chemische molucules
+
+|                                  | korrel | groote | houdt water vast? | houdt voedingstoffen vast? | doorlatendheid | bronnen                                                                                                                                                                                                |
+| -------------------------------- | ------ | ------ | ----------------- | -------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|                                  | zand   | 150 µm | slecht            | slecht                     | veel           | [Zand - Wikipedia](https://nl.wikipedia.org/wiki/Zand#Korrelgrootte)                                                                                                                                   |
+| **alles van tablel is ongeveer** | silt   | 60 µm  | gemiddeld         | gemiddeld                  | gemiddeld      | [Zand - Wikipedia](https://nl.wikipedia.org/wiki/Zand#Korrelgrootte) [Welke grondsoort houdt veel water vast? Klei versus leem vergeleken.](https://www.fnb.tech/nl/welke-grond-veel-water-vasthoudt/) |
+|                                  | klei   | 2 µm   | veel              | veel                       | slecht         | [Korrelgrootte (sediment) - Wikipedia](https://nl.wikipedia.org/wiki/Korrelgrootte_(sediment))                                                                                                         |
+
+waarom groeit plant meestal beter op leemgrond dan op puur zand of zware klei?
+- leemgrond zitten meestal al gewoon platenresten bij
+- pure dingen van 1 ding(alleen zand/klei) is niet goed voor planten, leemgrond is meestal een mix van platen
+
+**mineralen**
+**organische stof**
 
 ### Era, period en poche
 
@@ -50,7 +104,7 @@ meeste fosielen van mamoeten komen uit de noordzee
 - nederland(en bijna heel europa) lag onder water of waren eilanden algepigio?
 - dode weekdiertjes > kalkskeletjes > vorming van de mergel in limburg
 
-**kwartair (pleistoceen)**
+**kwartair (pleistoceen)**;
 - 2.5 miljoen - 11,7 duizend jaar geleden
 - laage zeespiegel door het ijs
 - vorming van huidige nederlandse landschap(door bijvoorbeeld: water, ijs, wind, ETC)
@@ -66,7 +120,11 @@ vorming fosiele brandstoffen (process van miljoenen jaaren)
 
 ### Erosie
 
+zwerfstenen zijn 1 voorbeeld van consequentie erosie (to expand)
+
 ### Sedimentatie
+
+to expand
 
 ## Biodiversiteit
 
@@ -92,9 +150,9 @@ Er zijn 1500 soorten planten in Engeland en het regenwoud zit met 900 verschille
 **Hyperdiversiteit**
 - Betekent eigenlijk gewoon super/hyper biodiversiteit, geen echte term in de biologie
 - Factoren:
-  - Bodem
-  - Geen extremen
-  - IJstijd (omdat het planten meeneemt)
+	- Bodem
+	- Geen extremen
+	- IJstijd (omdat het planten meeneemt)
 
 ### Biodiversiteit en economie
 
@@ -122,7 +180,9 @@ Biodiversiteit is goed voor de economie. Een biodivers bos of gebied met veel so
 
 > [!info] Referenties: [Evolution - Wikipedia](https://en.wikipedia.org/wiki/Evolution)
 
-Klimaat is het weer over een period van 30 jaar. Flora en fauna moeten zich aanpassen om niet uit te sterven in een veranderend klimaat (een andere optie is migreren naar een ander gebied). Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
+Klimaat is het weer over een period van 30 jaar.
+Flora en fauna moeten zich aanpassen om niet uit te sterven in een veranderend klimaat (andere optie is migreren naar een ander gebied).
+Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 
 ### Mechanismen van evolutie
 
@@ -133,27 +193,32 @@ Klimaat is het weer over een period van 30 jaar. Flora en fauna moeten zich aanp
 > - [Insular biogeography - Wikipedia](https://en.wikipedia.org/wiki/Insular_biogeography)
 
 [Selectiedruk - Wikipedia](https://en.wikipedia.org/wiki/Evolutionary_pressure)
-- Een omgevingsfactor (klimaat, roofdieren, voedsel) die bepaalt welke individuen overleven en zich voortplanten
-- Als het klimaat (snel) verandert, is er druk op flora en fauna om zich aan te passen. Anders sterven ze uit
-- Individuen met een eigenschap die goed past bij de omgeving overleven vaker en geven die eigenschap door. Zo past de soort zich over generaties aan
-- Voorbeeld: de berkenspanner (een nachtvlinder). In Engeland werden boomstammen zwart van de industriële vervuiling. Donkere vlinders vielen daar minder op voor vogels, dus er kwamen steeds meer donkere vlinders
+- Een omgevingsfactor (klimaat, roofdieren, voedsel, ETC?) die bepaalt welke individuen overleven en zich voortplanten
+- Als het klimaat (snel) verandert, is er druk op flora / fauna om zich aan te passen. Anders sterven ze uit
+- Individuen met een eigenschap die goed past bij omgeving overleven vaker en geven die eigenschap door. Zo past de soort zich over generaties aan.
+- Voorbeeld:
+	- berkenspanner (een nachtvlinder). In Engeland werden boomstammen zwart van industriële vervuiling.
+	- Donkere vlinders vielen daardoor minder op voor vogels, dus kwamen er meer donkere vlinders.
 
 [Genenstroom - Wikipedia](https://nl.wikipedia.org/wiki/Gene_flow)
-- De uitwisseling van genen tussen 2 of meer (meestal naburige) populaties, doordat individuen migreren en zich voortplanten
-- Zorgt voor meer genetische variatie binnen een populatie, en maakt populaties meer op elkaar gelijkend
-- Voorbeeld: een vogelpopulatie vliegt naar de andere kant, komt in contact met een andere populatie en ze paren. Zo komen nieuwe genen in beide populaties
-- Voorbeeld bij planten: stuifmeel of zaden die door wind of dieren naar een andere populatie worden gebracht
+- De uitwisseling van genen tussen 2 of meer (meestal naburige) populaties, doordat individuen migreren en zich voortplanten.
+- Zorgt voor meer genetische variatie binnen 1 populatie, en maakt populaties meer op elkaar gelijkend.
+- Voorbeeld:
+	- vogelpopulatie vliegt naar de andere kant, komt in contact met een andere populatie en ze paren. Zo komen nieuwe genen in beide populaties
+	- planten: stuifmeel of zaden die door wind of dieren naar een andere populatie worden gebracht
 
- [Mutatie - Wikipedia](https://en.wikipedia.org/wiki/Mutation)
+[Mutatie - Wikipedia](https://en.wikipedia.org/wiki/Mutation)
 - Plotselinge verandering van DNA
-- Het is meestal neutraal, maar kan uiteindelijk positiefer of nagatiefer uitvallen (antibiotica theorie/paradox)
-- Voorbeeld: de kleur van de vacht kan veranderen bij katten (ook bij andere dieren, maar dat is niet altijd een mutatie)
+- Is meestal neutraal, maar kan uiteindelijk positiefer of nagatiefer uitvallen (antibiotica theorie/paradox)
+- Voorbeeld:
+	- kleur van de vacht kan veranderen bij katten (ook bij andere dieren, maar dat is niet altijd een mutatie)
 
 [Eilandtheorie - Wikipedia](https://en.wikipedia.org/wiki/Insular_biogeography)
-- Studie naar het verband tussen biodiversiteit op geïsoleerde stukken land (bijvoorbeeld een eiland)
+- Studie naar verband tussen biodiversiteit op geïsoleerde stukken land (bijvoorbeeld een eiland)
 - hoe groter het eiland en hoe dichter bij het vasteland, hoe meer soorten.
-- Voorbeeld: Madagascar was al voor de dinos een apart eiland, dus ongeveer 90% van de soorten bestaat niet op een andere plek
-- Probleem: Nederland bouwt zijn eigen land, wat zorgt voor versnippering/splitsing
+- Voorbeeld:
+	- Madagascar was al voor dinos een apart eiland, dus ongeveer 90% van de soorten bestaan niet op een andere plek.
+- Probleem: Nederland bouwt zijn eigen land, wat zorgt voor versnippering/splitsing.
 
 > [!example]- Related images
 >
@@ -174,7 +239,7 @@ Klimaat is het weer over een period van 30 jaar. Flora en fauna moeten zich aanp
 
 [Co-evolutie - Wikipedia](https://en.wikipedia.org/wiki/Coevolution)
 - 2 of meer soorten oefenen selectiedruk op elkaar uit
-- Een verandering bij de ene soort zorgt voor een verandering bij de andere soort
+- Verandering bij de ene soort zorgt voor een verandering bij de andere soort
 - Moet concurrentie zijn, want door concurentie(bedoel ik: predatie, parasitisme en mutualisme) gaan sommige flora en fauna samenwerken
 
 [Divergente evolutie - Wikipedia](https://en.wikipedia.org/wiki/Divergent_evolution)
@@ -234,7 +299,6 @@ Klimaat is het weer over een period van 30 jaar. Flora en fauna moeten zich aanp
   - Bacteriën
 
 **Autotroof en heterotroof**
-
 Een organisme is autotroof als het zijn eigen voedsel maakt. Heterotroof is alles wat niet autotroof is.
 
 - Voorbeelden van autotrofen:
@@ -265,7 +329,7 @@ Noord-Hollandse duingebied
 	1. het is mogelijk dat mensen gaan minder fabrieken maken omdat het water al natuurlijk gefilterd wordt
 	2. het duin staat onder minder risico van verandering omdat het teruglevert aan de mens
 
-het zand filtert het water, en zorgt voor beter water, en bespaart geld
+Zand filtert het water, en zorgt voor beter water, en bespaart geld
 
 ## Water en oceanen
 
@@ -277,7 +341,11 @@ het zand filtert het water, en zorgt voor beter water, en bespaart geld
 
 > [!info] Referenties: [Waterkringloop - Wikipedia](https://nl.wikipedia.org/wiki/Waterkringloop)
 
-Als je 1 deel van een water-ecosysteem weghaalt, moet het opgevangen worden door iets anders. Bijvoorbeeld: 1/4 water, organisch stof, water en minerale delen. Als 1 van die delen wegvalt, ben je kinda fucked en moet je hopen dat de rest van de delen het opvangt.
+Als je 1 deel van een water-ecosysteem weghaalt, moet het opgevangen worden door iets anders.
+Bijvoorbeeld:
+	- 1/4 water, organisch stof, water en minerale delen. Als 1 van die delen wegvalt, ben je kinda fucked en moet je hopen dat de rest van de delen het opvangt.
+
+---
 
 - Water is H2O en een vloeistof
 - Water is een levensmiddel
@@ -291,9 +359,10 @@ Als je 1 deel van een water-ecosysteem weghaalt, moet het opgevangen worden door
 
 > [!info] Referenties: [Ocean - Wikipedia](https://en.wikipedia.org/wiki/Ocean)
 
-71% van de aarde is water, en het grootste gedeelte daarvan is oceaan. De overige 29% is land. We weten minder van onze oceaan dan van de maan. De zee is minder diep dan de oceaan.
+71% van de aarde is water, en het grootste gedeelte daarvan is oceaan.
+De overige 29% is land. We weten minder van onze oceaan dan van de maan. Zee is minder diep dan de oceaan.
 
-**Zoutgehalte en zuurgraad**
+**Zoutgehalte / zuurgraad**
 - Zoutgehalte van zee en oceaan is gemiddeld 35 gram per liter (5 theelepels?)
 - De gemiddelde zuurgraad van de oceanen was 8,2 gedaald naar 8,1 wegens oceaanverzuring
 
@@ -345,16 +414,16 @@ Als je 1 deel van een water-ecosysteem weghaalt, moet het opgevangen worden door
 [Zuurgraad (pH)](https://nl.wikipedia.org/wiki/PH)
 - Een van de dingen waar de Kaderrichtlijn Water (KRW) naar kijkt
 - De pH-schaal loopt van 0 tot 14, 7 is neutraal water
-  - Onder 7 is zuur: veel H⁺ (waterstofionen)
-  - Boven 7 is basisch: veel OH⁻ (hydroxide-ionen)
+	- Onder 7 is zuur: veel H⁺ (waterstofionen)
+	- Boven 7 is basisch: veel OH⁻ (hydroxide-ionen)
 - pOH is hetzelfde als pH, maar dan voor OH⁻. pH + pOH = 14
-- Een pH van 6,5 tot 8 is normaal
-- Planten nemen voedingsstoffen op uit de bodem. Ze stoten daarbij H⁺ uit, waardoor de grond rond de wortels licht zuur wordt en voedingsstoffen makkelijker loskomen
-- Positieve ionen zoals K⁺ worden uitgewisseld tegen H⁺ en zo opgenomen
+- pH van 6,5 tot 8 is normaal
+- Planten nemen voedingsstoffen op uit de bodem. Ze stoten daarbij H⁺ uit, waardoor de grond rond de wortels licht zuur wordt en voedingsstoffen makkelijker loskomen.
+- Positieve ionen zoals K⁺ worden uitgewisseld tegen H⁺ en zo opgenomen.
 
 [Voedingsstoffen - Wikipedia](https://nl.wikipedia.org/wiki/Voedingsstof)
 - Macro: nitraat (NO₃⁻), fosfaat (PO₄³⁻) en kalium (K⁺) (de N, P en K op kunstmestzakken)
-- Micros: voedingsstoffen die de plant maar in kleine hoeveelheden nodig heeft, zoals ijzer en zinc (waarom exact, nog even terugzoeken)
+- Micros: voedingsstoffen die de plant maar in kleine hoeveelheden nodig heeft, zoals ijzer en zinc (waarom exact, moet nog terugzoeken)
 - Opgeloste zuurstof (O₂) is geen voedingsstof, maar well belangrijk voor de waterkwaliteit
 - Door stikstof groeien brandnetels, bramen en distels (stikstofminnende planten)
 
@@ -387,8 +456,8 @@ Zand wordt onder andere aangevoerd door de zee. Zonder planten, meestal soorten 
 **Duinbos**
 - Hoge biodiversiteit
 - Veel soorten die goed tegen een zanderige en droge omgeving kunnen
-  - Zomereik
-  - Els
+	- Zomereik
+	- Els
 
 ### Estuaria, kwelders en slikken
 
@@ -401,19 +470,19 @@ Zand wordt onder andere aangevoerd door de zee. Zonder planten, meestal soorten 
 - Zoet rivierwater en zout zeewater botsen hier op elkaar
 - De menging van zoet en zout water noemen we brak water
 - Voorbeeld: 10-doornig stekelbaarsje
-  - Kan tegen zoet en zout water
-  - Transformeert zijn lichaamsfuncties om zoet of zout water aan te kunnen
+	  - Kan tegen zoet en zout water
+	  - Transformeert zijn lichaamsfuncties om zoet of zout water aan te kunnen
 
 **Kwelders**
 - Ook well schorren of zoutmoeras
 - Veel pioniersoorten
 - Hoge biodiversiteit
 - Vogelparadijs?
-  - Kluut (Recurvirostra avosetta)
-  - Tureluur (Tringa totanus)
+	- Kluut (Recurvirostra avosetta)
+	- Tureluur (Tringa totanus)
 - Veel zouttolerante planten (kruiden, grassen en soms struiken?)
-  - Puccinellia maritima (gewoon kweldergras)
-  - Limonium vulgare (lamsoor)
+	- Puccinellia maritima (gewoon kweldergras)
+	- Limonium vulgare (lamsoor)
 
 **Slikken**
 - Veel ongewervelden
@@ -425,7 +494,7 @@ Zand wordt onder andere aangevoerd door de zee. Zonder planten, meestal soorten 
 > - [Bos - Wikipedia](https://nl.wikipedia.org/wiki/Bos)
 > - [Vogelbescherming Nederland](https://www.vogelbescherming.nl/)
 
-loofbossen zijn door own aangeplant, wij hebben geen oerbos. groot gedeelte van Nederlandse bossen bestaat uit loofbomen. bijna geen inheemse soorten in Nederland worden rood in de herfst
+loofbossen zijn door owns aangeplant, wij hebben geen oerbos. groot gedeelte van Nederlandse bossen bestaat uit loofbomen. bijna geen inheemse soorten in Nederland worden rood in de herfst
 
 **Vogels:** [Zwarte specht \| Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/zwarte-specht) zijn vaak te bevinden in oude bossen; bron voor vogels:[Samen voor vogels en natuur \| Vogelbescherming](https://www.vogelbescherming.nl/)
 
@@ -450,9 +519,9 @@ Herbivoren zijn in 3 groepen te verdelen, op basis van wat ze eten.
 **Grazers**
 - Eten vooral gras en grasachtige planten
 - Voorbeelden:
-  - Steenbok
-  - Rund
-  - Paard
+	- Steenbok
+	- Rund
+	- Paard
 
 ### Natuurtypes
 
@@ -460,7 +529,8 @@ Herbivoren zijn in 3 groepen te verdelen, op basis van wat ze eten.
 
 een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 
-[Natuurtype: Kamgrasland \| Ecopedia](https://www.ecopedia.be/natuurtypes/natuurtype-kamgrasland) herkenbaar aan: grasland van kamgras en waar dieren grazen, niet super nat
+[Natuurtype: Kamgrasland \| Ecopedia](https://www.ecopedia.be/natuurtypes/natuurtype-kamgrasland) herkenbaar aan:
+- grasland van kamgras en waar dieren grazen, niet super nat
 
 [Natuurtype: Berken-Elzenbos met Zomereik \| Ecopedia](https://www.ecopedia.be/natuurtypes/natuurtype-berken-elzenbos-met-zomereik) herkenbaar aan: vochtig bos met berken, elzen en zomereiken op zure zand of zandleembodem(tf is zandleembodem)
 
@@ -480,33 +550,33 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 - in nederland; Grasland is het begin van de successie en het einde van de successie is bos
 - Open biotopen met vooral gras en grasachtige planten
 - Biotopen van grasland:
-  - Blauwgrasland
-  - Uiterwaarden
-  - Kalkgrasland
-  - Beemden
+	- Blauwgrasland
+	- Uiterwaarden
+	- Kalkgrasland
+	- Beemden
 
 **Blauwgrasland**
 - Drassige hooilanden
 - Voedselarm
 - Komt vaak voor in beekdalen en laagvenen
 - Fauna:
-  - Phengaris teleius
-  - Phengaris alcon
-  - Alauda arvensis
-  - Emberiza schoeniclus
+	- Phengaris teleius
+	- Phengaris alcon
+	- Alauda arvensis
+	- Emberiza schoeniclus
 - Flora:
-  - Holcus mollis
-  - Carex nigra
-  - Sanguisorba officinalis
-  - Gentiana pneumonanthe
+	- Holcus mollis
+	- Carex nigra
+	- Sanguisorba officinalis
+	- Gentiana pneumonanthe
 
 **Uiterwaarden**
 - Fauna (weidevogels en piscivoren):
-  - Grutto (Limosa limosa)
-  - Visarend (Pandion haliaetus)
+	- Grutto (Limosa limosa)
+	- Visarend (Pandion haliaetus)
 - Flora (zaden worden verspreid door stromend water):
-  - Lange ereprijs (Veronica longifolia)
-  - Kruisdistel (Eryngium campestre)
+	- Lange ereprijs (Veronica longifolia)
+	- Kruisdistel (Eryngium campestre)
 
 **Kalkgrasland**
 - Diep grondwater
@@ -514,12 +584,12 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 - Op kalkrijk gesteente
 - Groeit op hellingen gericht naar het zuiden
 - Flora:
-  - Bergdravik
-  - Kalkwalstro (Galium pumilum)
-  - Grote muggenorchis (Gymnadenia conopsea)
+	- Bergdravik
+	- Kalkwalstro (Galium pumilum)
+	- Grote muggenorchis (Gymnadenia conopsea)
 - Fauna:
-  - Microtus arvalis
-  - Cricetus cricetus
+	- Microtus arvalis
+	- Cricetus cricetus
 
 **Beemden**
 - Graslandpercelen in beekdalen
@@ -549,8 +619,8 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 **Natuurlijke graslanden**
 - Meestal alleen bij tropische en subtropische gebieden (steppen en savanne)
 - Natuurlijk ontstaan door:
-  - Droogte (te weinig regenval en te hoge verdamping)
-  - Rivierdalen (overstromingen en ijsvorming zijn niet goed voor boomgroei)
+	- Droogte (te weinig regenval en te hoge verdamping)
+	- Rivierdalen (overstromingen en ijsvorming zijn niet goed voor boomgroei)
 
 ### Opdracht beemden
 
@@ -589,30 +659,30 @@ grassen
 - Wordt niet op een natuurlijke manier gevormd
 - Voedselarme omgeving
 - Beheer:
-  - Begrazen (meestal door schapen of geiten?)
-  - Branden
-  - Afplaggen (toplaag eraf halen)
-  - Tijdelijk akkeren
+	- Begrazen (meestal door schapen of geiten?)
+	- Branden
+	- Afplaggen (toplaag eraf halen)
+	- Tijdelijk akkeren
 
 **Droge heide**
 - Kleine stukken heide komen natuurlijk voor op hoge zandgronden, maar niet zoals het nu is (grote plakken met alleen maar heide)
 - Flora:
-  - Calluna vulgaris
-  - Juniperus communis
-  - Festuca ovina
-  - Deschampsia flexuosa
+	- Calluna vulgaris
+	- Juniperus communis
+	- Festuca ovina
+	- Deschampsia flexuosa
 
 **Vochtige tot natte heide**
 - Korstmos: mix tussen mos en schimmel
 - Biodiversiteit hoger dan droge heide
 - Fauna:
-  - Lissotriton vulgaris
-  - Rana arvalis
+	- Lissotriton vulgaris
+	- Rana arvalis
 - Flora:
-  - Erica tetralix
-  - Myrica gale
-  - Drosera rotundifolia
-  - Molinia caerulea
+	- Erica tetralix
+	- Myrica gale
+	- Drosera rotundifolia
+	- Molinia caerulea
 
 [Roeland planten herkennen](<./roeland_planten_herkennen.md>)
 
@@ -656,10 +726,10 @@ grassen
 - Kan jeukpoeder van maken
 - Meestal 5 kroonbladeren
 - Voorbeelden:
-  - Amerikaans krentenboompje
-  - Eenstijlige meidoorn
-  - Gewone vogelkers
-  - Zoenbottels
+	- Amerikaans krentenboompje
+	- Eenstijlige meidoorn
+	- Gewone vogelkers
+	- Zoenbottels
 
 **Kruisbloemen**
 - Bloemkool
@@ -667,7 +737,7 @@ grassen
 
 **Lipbloemen**
 - Witte dovenetel
-  - Vierkante holle stengels
+	- Vierkante holle stengels
 
 **Composieten**
 - Lintbloem
@@ -702,13 +772,5 @@ grassen
 - [Home \| Ecopedia](https://www.ecopedia.be/) for ecobegrip
 - [Home - Vlinderstichting](https://vlinderstichting.nl/) voor vlinders en insecten
 - [Samen voor vogels en natuur \| Vogelbescherming](https://www.vogelbescherming.nl/) voor vogels
-- waarneming.nl
-
-## TODO/VRAGEN
-
-- [x] KOOP HERBARIUM BOEK, STAAT IN TABS ✅ 2026-11-20
-	- (dit ik nog extra onderzoeken)
-- [ ] successie
-- [ ] pioniersoorten
-- [ ] climaxvegetatie
-- [ ] [mega note on scientific method](<./mega_note_on_scientific_method.md>)
+- <https://waarneming.nl/> (ook voor begrip ofzo)
+- [Welkom \| DINOloket](https://www.dinoloket.nl/) (voor bodemprofiel)
