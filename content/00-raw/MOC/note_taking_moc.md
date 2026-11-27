@@ -3,7 +3,7 @@ title: Note-taking MOC
 aliases:
   - Note taking moc
 created: 2026-11-16
-modified: 2026-11-26
+modified: 2026-11-27
 unlisted: false
 type: MOC
 tags: []
@@ -42,4 +42,7 @@ part of the [Mind moc](<./mind_moc.md>)
 
 ---
 
+[note_taking_unsorted](<./note_taking_unsorted.base>)
+
 ![note_taking_unsorted](<./note_taking_unsorted.base>)
+

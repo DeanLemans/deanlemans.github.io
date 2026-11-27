@@ -4,3 +4,7 @@ views:
     filters:
       and:
         - type == "fleeting"
+    order:
+      - file.name
+      - created
+      - modified

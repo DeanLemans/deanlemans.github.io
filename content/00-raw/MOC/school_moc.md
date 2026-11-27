@@ -3,7 +3,7 @@ title: School MOC
 aliases:
   - School moc
 created: 2026-07-07
-modified: 2026-11-26
+modified: 2026-11-27
 unlisted: false
 type: MOC
 tags:
@@ -31,6 +31,8 @@ file that links to all my relevant school notes
 How? Idk bro, just talk to people I guess, but dont be overbearing.
 
 ---
+
+[toegepaste_biologie_notes](<./toegepaste_biologie_notes.base>)
 
 ![toegepaste_biologie_notes](<./toegepaste_biologie_notes.base>)
 

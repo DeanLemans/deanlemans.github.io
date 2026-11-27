@@ -6,14 +6,10 @@ views:
     name: Table
     filters:
       and:
-        - category == "school"
-        - '!file.tags.contains("hovenier")'
-        - '!file.tags.contains("sintlucas")'
+        - file.tags != ["toegepaste_biologie"]
     order:
       - title
-      - file.name
       - description
       - created
       - modified
       - id
-      - file.backlinks

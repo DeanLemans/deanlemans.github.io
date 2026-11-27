@@ -4,7 +4,7 @@ aliases:
   - Body moc
   - Body meta
 created: 2026-07-07
-modified: 2026-11-26
+modified: 2026-11-27
 unlisted: false
 type: MOC
 tags: []
@@ -46,6 +46,8 @@ skincare:
 [Longlivity](../Longlivity.md)
 
 [Improving my sleep](<../../01-garden_of_learning/🌿improving_my_sleep.md>)
+
+[body_notes](<./body_notes.base>)
 
 ![body_notes](<./body_notes.base>)
 

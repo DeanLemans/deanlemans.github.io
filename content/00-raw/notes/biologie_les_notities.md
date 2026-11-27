@@ -45,47 +45,6 @@ category: school
 
 > docenten: Daan
 
-# RAW NOTES to integrate
-
-alle bodem is grond, maar grond is geen bodem
-
-tussen water, lucht, en organische stof, welke heeft het meeste belang/invloed tot hittestreg?(abiotisch)
-- water, want dat trekt het meeste hitte weg weg
-
-grond:
-- los materiaaaal aan het aardoppervlak
-- geen (ontwikkelt) structuur
-
-bodem
-- grond onder:
-	- water
-	- lucht
-	- plantwortel
-	- bodemleven
-- vormt leefomgeving voor en organismen
-
-gezonde bodem =
-- voldoende lucht + water
-- organische stof en humus
-	- humus is vaak de bovenste laag van verteerde materaalen(bladeren enzo)
-- veel bodemleven
-- goede bodemstructuur
-
-biologische molucuulen zijn groten dan chemische molucules
-
-|                                  | korrel | groote | houdt water vast? | houdt voedingstoffen vast? | doorlatendheid | bronnen                                                                                                                                                                                                |
-| -------------------------------- | ------ | ------ | ----------------- | -------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|                                  | zand   | 150 µm | slecht            | slecht                     | veel           | [Zand - Wikipedia](https://nl.wikipedia.org/wiki/Zand#Korrelgrootte)                                                                                                                                   |
-| **alles van tablel is ongeveer** | silt   | 60 µm  | gemiddeld         | gemiddeld                  | gemiddeld      | [Zand - Wikipedia](https://nl.wikipedia.org/wiki/Zand#Korrelgrootte) [Welke grondsoort houdt veel water vast? Klei versus leem vergeleken.](https://www.fnb.tech/nl/welke-grond-veel-water-vasthoudt/) |
-|                                  | klei   | 2 µm   | veel              | veel                       | slecht         | [Korrelgrootte (sediment) - Wikipedia](https://nl.wikipedia.org/wiki/Korrelgrootte_(sediment))                                                                                                         |
-
-waarom groeit plant meestal beter op leemgrond dan op puur zand of zware klei?
-- leemgrond zitten meestal al gewoon platenresten bij
-- pure dingen van 1 ding(alleen zand/klei) is niet goed voor planten, leemgrond is meestal een mix van platen
-
-**mineralen**
-**organische stof**
-
 ### Era, period en poche
 
 geologie tijdschaal;
@@ -125,6 +84,47 @@ zwerfstenen zijn 1 voorbeeld van consequentie erosie (to expand)
 ### Sedimentatie
 
 to expand
+
+### Grond en bodem
+
+alle bodem is grond, maar grond is geen bodem
+
+tussen water, lucht, en organische stof, welke heeft het meeste belang/invloed tot hittestreg?(abiotisch)
+- water, want dat trekt het meeste hitte weg weg
+
+**Grond**
+- los materiaaaal aan het aardoppervlak
+- geen (ontwikkelt) structuur
+
+**Bodem**
+- grond onder:
+	- water
+	- lucht
+	- plantwortel
+	- bodemleven
+- vormt leefomgeving voor en organismen
+
+**Gezonde bodem**
+- voldoende lucht + water
+- organische stof en humus
+	- humus is vaak de bovenste laag van verteerde materaalen(bladeren enzo)
+- veel bodemleven
+- goede bodemstructuur
+
+biologische molucuulen zijn groten dan chemische molucules
+
+|                                  | korrel | groote | houdt water vast? | houdt voedingstoffen vast? | doorlatendheid | bronnen                                                                                                                                                                                                |
+| -------------------------------- | ------ | ------ | ----------------- | -------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|                                  | zand   | 150 µm | slecht            | slecht                     | veel           | [Zand - Wikipedia](https://nl.wikipedia.org/wiki/Zand#Korrelgrootte)                                                                                                                                   |
+| **alles van tablel is ongeveer** | silt   | 60 µm  | gemiddeld         | gemiddeld                  | gemiddeld      | [Zand - Wikipedia](https://nl.wikipedia.org/wiki/Zand#Korrelgrootte) [Welke grondsoort houdt veel water vast? Klei versus leem vergeleken.](https://www.fnb.tech/nl/welke-grond-veel-water-vasthoudt/) |
+|                                  | klei   | 2 µm   | veel              | veel                       | slecht         | [Korrelgrootte (sediment) - Wikipedia](https://nl.wikipedia.org/wiki/Korrelgrootte_(sediment))                                                                                                         |
+
+waarom groeit plant meestal beter op leemgrond dan op puur zand of zware klei?
+- leemgrond zitten meestal al gewoon platenresten bij
+- pure dingen van 1 ding(alleen zand/klei) is niet goed voor planten, leemgrond is meestal een mix van platen
+
+**mineralen**
+**organische stof**
 
 ## Biodiversiteit
 

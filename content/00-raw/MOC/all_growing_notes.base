@@ -4,6 +4,10 @@ views:
     filters:
       and:
         - type == "growing note"
+    order:
+      - file.name
+      - created
+      - modified
     sort:
       - property: file.name
         direction: ASC

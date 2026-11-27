@@ -4,7 +4,7 @@ aliases:
   - Philosophy moc
   - Philosophy meta
 created: 2026-11-16
-modified: 2026-11-26
+modified: 2026-11-27
 unlisted: false
 type: MOC
 tags: []
@@ -49,4 +49,5 @@ child of [Mind moc](<./mind_moc.md>)
 
 ---
 
+[philosophy_unsorted](<./philosophy_unsorted.base>)
 ![philosophy_unsorted](<./philosophy_unsorted.base>)
