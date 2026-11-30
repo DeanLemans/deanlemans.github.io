@@ -669,7 +669,8 @@
         "beter",
         "als",
         "foto",
-        "TODO"
+        "TODO",
+        "ons"
       ],
       "skip-words-with-multiple-capitals": true,
       "extra-auto-correct-files": []

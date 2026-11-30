@@ -3,10 +3,9 @@ title: General Substrate Mix
 aliases:
   - General substrate mix
 created: 2026-03-27
-modified: 2026-11-26
+modified: 2026-11-30
 unlisted: false
-type:
-tags: []
+type: fleeting
 publish: true
 id: ac441mljrkwc908z62iq1d4y8dd9sc
 description: general substrate mix for terrariums and plants

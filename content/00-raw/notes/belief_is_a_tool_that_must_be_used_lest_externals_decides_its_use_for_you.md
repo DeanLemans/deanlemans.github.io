@@ -3,7 +3,7 @@ title: Belief is a tool that must be used, lest externals decides its use for yo
 aliases:
   - Belief is a tool that must be used, lest externals decides its use for you
 created: 2026-09-28
-modified: 2026-11-27
+modified: 2026-11-30
 unlisted: false
 type: growing note
 tags:

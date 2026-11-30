@@ -3,8 +3,8 @@ title: Discipline is the long term version of motivation
 aliases:
   - Discipline
 created: 2026-03-17
-modified: 2026-11-27
-unlisted: false
+modified: 2026-11-30
+unlisted: true
 type: growing note
 tags:
   - philosophy

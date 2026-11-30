@@ -4,8 +4,8 @@ aliases:
   - "On: childishness"
   - On childishness
 created: 2026-09-23
-modified: 2026-11-26
-unlisted: false
+modified: 2026-11-30
+unlisted: true
 type: growing note
 tags:
   - philosophy

@@ -3,8 +3,8 @@ title: If i turn my hobby into work, i will not enjoy it anymore
 aliases:
   - if i turn my hobby into work i will not enjoy it anymore
 created: 2026-11-26
-modified: 2026-11-26
-unlisted: false
+modified: 2026-11-30
+unlisted: true
 type: growing note
 tags: []
 publish: true

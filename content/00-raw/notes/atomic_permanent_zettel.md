@@ -1,19 +1,19 @@
 ---
-title: atomic_permanent_zettel Type note
+title: Atomic Permanent Zettel Growing Type note
 aliases:
-  - Atomic permanent zettel
   - Growing note
+  - Atomic permanent zettel
 created: 2026-09-28
-modified: 2026-11-26
+modified: 2026-11-30
 unlisted: false
 tags:
   - note-taking
 publish: true
 id: t2v2xwewkflxjstnvk643vuz456d7u
-description: "what a permanent zettel is in my vault"
+description: what a permanent zettel is in my vault
 ---
 
-# atomic\_permanent\_zettel Type note
+# Atomic Permanent Zettel Growing Type note
 
 zettel/notes/permanent/atomic/evergreen all refer to the same thing
 

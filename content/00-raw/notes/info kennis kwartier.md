@@ -1,11 +1,11 @@
 ---
 title: info/onderzoek Kennis kwartier
 created: 2026-11-18
-modified: 2026-11-26
+modified: 2026-11-30
 unlisted:
 tags:
   - toegepaste_biologie
-publish:
+publish: true
 id: v90uag20ypu649mmby8ue5bygpm0au
 category: school
 ---

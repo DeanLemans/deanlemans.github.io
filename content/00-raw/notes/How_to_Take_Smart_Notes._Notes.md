@@ -3,7 +3,7 @@ title: How to Take Smart Notes. my notes
 aliases:
   - How to Take Smart Notes. Notes
 created: 2026-07-09
-modified: 2026-11-26
+modified: 2026-11-30
 unlisted: false
 type:
 tags:
@@ -14,8 +14,7 @@ description: "my notes on how to take smart notes, system > willpower"
 ---
 
 # How to Take Smart Notes. my notes
-
-One Simple Technique to Boost Writing, Learning and Thinking
+> giant source note on the book `How to Take Smart Notes` and 
 
 2 edition, 2022
 

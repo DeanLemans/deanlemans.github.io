@@ -3,13 +3,13 @@ title: A Manifesto for Power
 aliases:
   - a manifesto for power
 created: 2024-05-09
-modified: 2026-11-26
+modified: 2026-11-30
 unlisted: true
 tags:
   - philosophy
 publish: true
 id: 4t4ec0sf4sn9vhe1htp054cxqcyv23
-draft: true
+draft: false
 description: No Gods, No Masters, No Idols
 ---
 

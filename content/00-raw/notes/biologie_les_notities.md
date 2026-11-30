@@ -5,7 +5,7 @@ aliases:
   - biologie les notities
   - 01M2MGMVKJ5F1BF8AM149QD6FS
 created: 2026-09-16
-modified: 2026-11-27
+modified: 2026-11-30
 unlisted: false
 tags:
   - toegepaste_biologie
@@ -288,23 +288,23 @@ Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 - Vreten andere organismen
 - Dieren
 - Indeling:
-  - Omnivoren
-  - Herbivoren
-  - Carnivoren
+	- Omnivoren
+	- Herbivoren
+	- Carnivoren
 
 **Reducenten/recyclers**
 - Zorgen dat voedingsstoffen weer beschikbaar komen in het ecosysteem
 - Voorbeelden:
-  - Schimmels
-  - Bacteriën
+	- Schimmels
+	- Bacteriën
 
 **Autotroof en heterotroof**
 Een organisme is autotroof als het zijn eigen voedsel maakt. Heterotroof is alles wat niet autotroof is.
 
 - Voorbeelden van autotrofen:
-  - Planten
-  - Bacteriën (cyanobacteriën, het grootste gedeelte hiervan maakt de zuurstof)
-  - Rooden bruinwieren
+	- Planten
+	- Bacteriën (cyanobacteriën, het grootste gedeelte hiervan maakt de zuurstof)
+	- Rooden bruinwieren
 
 [Schimmels](https://en.wikipedia.org/wiki/Fungus)
 - Fungi/mushrooms are more related to animals than plants
@@ -443,7 +443,8 @@ De overige 29% is land. We weten minder van onze oceaan dan van de maan. Zee is 
 
 > [!info] Referenties: [Duin - Wikipedia](https://nl.wikipedia.org/wiki/Duin)
 
-Zand wordt onder andere aangevoerd door de zee. Zonder planten, meestal soorten gras, gaan de duinen lopen. De planten houden het zand namelijk tegen.
+Zand wordt onder andere aangevoerd door de zee. Zonder planten, (meestal soorten gras) gaan de duinen lopen.
+De planten houden het zand namelijk tegen, anders verplaatsen de duinen, en dat willen wij als mens niet. ookal is dit een natuurlijk process, (het conflict tussen menselijke aanpassing en natuurlijke beweginging, waar het eigelijk op komt = mensen zijn natuurlijk natuur, maar doordat de mensenlijke aanpassing zo breed en diep is, kunnen de andere natuurlijke proccen?flora/fauna? zich niet goed aanpassen en verzwakken en kans dat ze uitsterver is grooter. dit probeeren sommige mense (meestal met intresse naar groene, maar kunnen ook mensen zijn met lang termijn/egoische intress) probeeren dat te veranderen, nederland is daar heel idealistsich in. dit komt terug op duinen, want het is natuurlijk dat ze zich verplaatsen, maar mensen willen dit niet door dit wat ik net heb uitgeled, maar de redens die gegeven worden zijn infrastructuur, land, vervoer, ETC)
 
 **Pioniersoorten/planten van duinen**
 - Ammophila arenaria (helmgras)
@@ -451,7 +452,7 @@ Zand wordt onder andere aangevoerd door de zee. Zonder planten, meestal soorten 
 
 **Tegengaan van duinverplaatsing**
 - Om de duinwind en verplaatsing tegen te gaan plaatsen wij (Nederland) basaltstenen, beton en graniet
-- Dit nieuwe gebied zorgt ervoor dat er planten groeien die goed tegen zout kunnen
+- dit zorgt voor kwelders/slikken? en Dit nieuwe gebied zorgt ervoor dat er planten groeien die goed tegen zout kunnen
 
 **Duinbos**
 - Hoge biodiversiteit
@@ -494,7 +495,7 @@ Zand wordt onder andere aangevoerd door de zee. Zonder planten, meestal soorten 
 > - [Bos - Wikipedia](https://nl.wikipedia.org/wiki/Bos)
 > - [Vogelbescherming Nederland](https://www.vogelbescherming.nl/)
 
-loofbossen zijn door owns aangeplant, wij hebben geen oerbos. groot gedeelte van Nederlandse bossen bestaat uit loofbomen. bijna geen inheemse soorten in Nederland worden rood in de herfst
+loofbossen zijn door ons aangeplant, wij hebben geen oerbos. groot gedeelte van Nederlandse bossen bestaat uit loofbomen. bijna geen inheemse soorten in Nederland worden rood in de herfst
 
 **Vogels:** [Zwarte specht \| Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/zwarte-specht) zijn vaak te bevinden in oude bossen; bron voor vogels:[Samen voor vogels en natuur \| Vogelbescherming](https://www.vogelbescherming.nl/)
 
@@ -502,7 +503,7 @@ loofbossen zijn door owns aangeplant, wij hebben geen oerbos. groot gedeelte van
 
 > [!info] Referenties: [Herbivoor - Wikipedia](https://nl.wikipedia.org/wiki/Herbivoor)
 
-Herbivoren zijn in 3 groepen te verdelen, op basis van wat ze eten.
+Herbivoren zijn in 3 groepen te verdelen, op basis van wat ze eten:
 
 **Browsers**
 - Eten vooral bladeren, twijgen en knoppen van bomen en struiken
@@ -547,7 +548,7 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 
 **Algemeen**
 - Meestal pioniersoorten
-- in nederland; Grasland is het begin van de successie en het einde van de successie is bos
+- nederland; Grasland is begin van de successie en einde van de successie is bos.
 - Open biotopen met vooral gras en grasachtige planten
 - Biotopen van grasland:
 	- Blauwgrasland
@@ -634,17 +635,17 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 
 vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij iedere soort een weetje
 
-grassen
+grassen:
 - [Veldbeemdgras \| Ecopedia](https://www.ecopedia.be/planten/veldbeemdgras)
 	- het is vorst en droogte bestendig
 - [Rood zwenkgras \| Ecopedia](https://www.ecopedia.be/planten/rood-zwenkgras)
 	- goed bestand tegen maaien en beweiding(groeit snel terug?), maar kan niet goed tegen zware bemesting
- insecten
+ insecten:
 -  [Bandheidelibel - Vlinderstichting](https://vlinderstichting.nl/libel/bandheidelibel/)
 	- als larve is de kleur van de huid donkerbruin
 - [Grote keizerlibel - Vlinderstichting](https://vlinderstichting.nl/libel/grote-keizerlibel/)
 	- deze libel komt in heel Nederland voor
- vogels
+ vogels:
  -  [Kievit \| Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kievit)
 	 - super mooie fucking kuif
 - [Tureluur \| Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/tureluur)
@@ -747,8 +748,10 @@ grassen
 - Gewone vlier
 - Bloeiwijze is meest herkenbaar
 
-**Anjer fammilie**
+**Anjer familie**
 - De 5 is heilig
+	- 5 kelkbladen
+	- 5 kroonbladen
 - Koekoeksbloem
 
 ### Herbarium opdracht/howto
@@ -772,5 +775,5 @@ grassen
 - [Home \| Ecopedia](https://www.ecopedia.be/) for ecobegrip
 - [Home - Vlinderstichting](https://vlinderstichting.nl/) voor vlinders en insecten
 - [Samen voor vogels en natuur \| Vogelbescherming](https://www.vogelbescherming.nl/) voor vogels
-- <https://waarneming.nl/> (ook voor begrip ofzo)
+- <https://waarneming.nl/> fill in why this source
 - [Welkom \| DINOloket](https://www.dinoloket.nl/) (voor bodemprofiel)

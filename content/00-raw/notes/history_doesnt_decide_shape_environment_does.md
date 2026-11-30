@@ -4,7 +4,7 @@ aliases:
   - history doesnt decide shape, environment does
   - History doesnt decide shape environment does
 created: 2026-09-16
-modified: 2026-11-26
+modified: 2026-11-30
 unlisted: false
 type: growing note
 tags: []
@@ -15,7 +15,7 @@ description: ancestry doesnt decide shape, environment does
 
 # history/ancestry Doesnt decide shape, environment does
 
-Voor nu bevat dit alleen biologische dingen. Sociale dingen moeten nog toegevoegd worden aan dit hogere concept.
+Voor nu bevat dit alleen biologische dingen. Sociale dingen moeten nog toegevoegd worden aan dit (hogere?) concept.
 
 **Convergente evolutie**
 - Niet-verwante soorten ontwikkelen vergelijkbare kenmerken
