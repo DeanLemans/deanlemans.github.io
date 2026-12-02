@@ -68,6 +68,9 @@
       },
       "slides-extended": {
         "startupType": "instant"
+      },
+      "obsidian-front-matter-title-plugin": {
+        "startupType": "instant"
       }
     }
   },
