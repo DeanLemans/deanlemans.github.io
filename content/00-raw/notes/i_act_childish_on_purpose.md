@@ -1,10 +1,10 @@
 ---
 title: I act childish on purpose
 aliases:
-  - "On: childishness"
   - On childishness
+  - "On: childishness"
 created: 2026-09-23
-modified: 2026-11-30
+modified: 2026-12-03
 unlisted: true
 type: growing note
 tags:
@@ -16,7 +16,8 @@ description: yes i act childish on purpose
 
 # I act childish on purpose
 
-ik weet dat ik mij soms/vaak kinderachtig gedraag maar dat doe ik express, ik vind dat dingen niet meer doen die je als kind/jonger well deed een hoop onzin en zie da als je eigen kind beetje verwrugen/vermoorden.
+ik weet dat ik mij soms/vaak kinderachtig gedraag maar dat doe ik express,
+ik vind dat dingen niet meer doen die je als kind/jonger well deed een hoop onzin en zie da als je eigen kind beetje verwrugen/vermoorden.
 
 ## Related
 

@@ -3,7 +3,7 @@ title: Knowledge is worth the efficiency with which you can use it
 aliases:
   - Knowledge is worth the efficiency with which you can use it
 created: 2026-09-28
-modified: 2026-11-27
+modified: 2026-12-03
 unlisted: false
 type: growing note
 tags:
@@ -16,7 +16,9 @@ description: "Knowing it and using it (fast) are not the same thing."
 # Knowledge is worth the efficiency with which you can use it
 
 Knowing it and using it (fast) are not the same thing.
-Someone who has read everything but cannot apply it under pressure knows less than someone who has fewer facts and uses them well. By this measure knowledge is something you do, not something you hold. this is ofc only true situationally and not generally. there is power in both, there are tradeoffs in both.
+Someone who has read everything but cannot apply it under pressure knows less than someone who has fewer facts and uses them well.
+By this measure knowledge is something you do, not something you hold.
+this is ofc only true situationally and not generally. there is power in both, there are tradeoffs in both.
 
 ## Related
 

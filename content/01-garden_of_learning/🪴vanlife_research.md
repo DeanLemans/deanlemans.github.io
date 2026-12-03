@@ -4,7 +4,7 @@ aliases:
   - Vanlife research
   - Deans Vanlife Research
 created: 2026-03-17
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags:
   - vanlife
@@ -59,6 +59,7 @@ Have a specific timeframe for work hours, and detail them, hours outside of that
 This has the benefit of tax reducal during work, and it not being a pure work van.
 
 - To avoid serious issues, keep detailed records/docs/notes of everything (distance driven, how long worked?, ETC)
+- not issue now as now only small testing van
 
 Add a few subtle(?) personal touches to the outside of the van to reduce suspicion,
 im not sure if i have to mark my van that it belongs to me,

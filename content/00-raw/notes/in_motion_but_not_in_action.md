@@ -3,7 +3,7 @@ title: In motion but not in action
 aliases:
   - in motion but not in action
 created: 2026-11-26
-modified: 2026-11-30
+modified: 2026-12-03
 unlisted: true
 type: growing note
 tags: []
@@ -15,7 +15,6 @@ id: h0sk7a69ihxaupdtop57zmmx6iu52x
 
 **action is needed**
 
-I am in motion but not in action.
 One of my bigger problems, to be honest.
 
 Still procrastinating with writhing this down instead of doing homework. writing it down isn't doing it, [execution matters more then the plan itself](<./execution_matters_more_then_the_plan_itself.md>).

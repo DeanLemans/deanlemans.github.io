@@ -1,9 +1,10 @@
 ---
-title: The absolute minimum of what you should put into a emergency fund is 10% of all income
+title: Absolute minimum of what you should put into a emergency fund is 10% of all income
 aliases:
+  - the_absolute_minimum_of_what_you_should_put_into_a_emergency_fund_is_10_percent_of_all_income
   - Building a emergency fund
 created: 2026-07-05
-modified: 2026-11-27
+modified: 2026-12-03
 unlisted: false
 type: growing note
 tags: []
@@ -12,7 +13,7 @@ id: u71rmdn8nduh9o75xmjxwee97nioiw
 description: the practical brother of emergency fund
 ---
 
-# The absolute minimum of what you should put into a emergency fund is 10% of all income
+# Absolute minimum of what you should put into a emergency fund is 10% of all income
 
 The practical brother of [Emergency fund](<./emergency_fund.md>)
 

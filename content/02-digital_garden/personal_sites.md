@@ -1,5 +1,5 @@
 ---
-title: Cool Personal sites
+title: 02 Cool Personal sites
 aliases:
   - Personal sites
   - external_sites
@@ -8,12 +8,12 @@ aliases:
   - blogroll
   - 01KQQV6TQVF7DAXWWYPE5HPQ7K
 created: 2026-03-17
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags: []
 publish: true
 id: 6i16to3endkm2xocypk5zo7o6a8u0v
-description: "cool personal sites i found"
+description: cool personal sites i found
 alias_sugestion: Cool Personal sites
 ---
 

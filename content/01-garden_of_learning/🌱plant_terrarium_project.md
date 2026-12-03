@@ -5,7 +5,7 @@ aliases:
   - Creating Plant terrarium
   - create_plant_terrarium
 created: 2026-03-12
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags:
   - research
@@ -18,10 +18,10 @@ description: "building a plant terrarium"
 # Creating Plant terrarium
 
 **what needed?**
-container
-plants
-substrate
-springtails
+- container
+- plants
+- substrate
+- springtails
 
 ---
 

@@ -6,7 +6,7 @@ aliases:
   - web Point and Click
   - My First Javascript Game
 created: 2025-09-25
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags:
   - gamedev
@@ -23,7 +23,7 @@ description: first game made in JavaScript
 
 ```
 > This is my JavaScript game so I'm quite proud of what I accomplished
-> I don't plan to continue making games with JavaScript
+> I dont plan to continue making games with JavaScript
 ```
 
 > Its a small game with a grand total of 1 level.

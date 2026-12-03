@@ -3,7 +3,7 @@ title: Imrpove browser experience
 aliases:
   - Improving my browser experience
 created: 2026-04-30
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags:
   - research
@@ -13,6 +13,8 @@ description: "making my browser (floorp) better"
 ---
 
 # Imrpove browser experience
+
+- [ ] there was a site that also had something like this, but i cant find it anymore.
 
 The browser:
 use a fork or use betterfox(or similar)

@@ -4,7 +4,7 @@ aliases:
   - Backlinks stuff i need to split eventually
   - Backlinks stuff
 created: 2026-09-23
-modified: 2026-11-27
+modified: 2026-12-03
 unlisted: false
 type: fleeting
 tags:
@@ -18,6 +18,7 @@ description: why linking notes with backlinks helps navigation and memory
 
 Link as much as possible, circular linking/references are ok.
 by linking your thinking via backlinks, you improve navigation and memory when you add relevant links to notes.
+
 it provides extra navigation points that will ultimately make you come back to certain notes faster if you hadnt done that.
 
 ## Related

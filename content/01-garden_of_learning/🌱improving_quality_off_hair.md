@@ -3,7 +3,7 @@ title: Hair stuff
 aliases:
   - Improving quality off hair
 created: 2026-04-30
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags:
   - research
@@ -15,11 +15,15 @@ category: body
 
 # Hair stuff
 
-vet ding spull(reuzel), lichte shampoo, plant shampoo, plant based conditioner
+- vet ding spull(reuzel)
+- lichte shampoo
+- plant shampoo
+- plant based conditioner
 
 ## brushe(s)
 
 use a boar bristle brush bc it has benefits
+wooden brushed? i have fineish hair so probb not
 
 ## Better Shampoo
 

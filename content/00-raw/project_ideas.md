@@ -3,7 +3,7 @@ title: Project ideas
 aliases:
   - Project ideas
 created: 2026-07-17
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags: []
 publish: true
@@ -195,3 +195,36 @@ Opel C24NE, 2.4L gas 4-cylinder. Iron block, iron head. Ultra-basic design equal
 Mercedes OM314, old-school 3.8L industrial diesel. 4-cylinder, gear-driven cam, no turbo. Tiny footprint, giant heart.
 
 This list sticks to fully cast-iron engines only. There are plenty of other legendary "million-mile" motors out there with aluminum heads (but those aren't really meant to last a million miles).
+
+---
+
+# Terminal emulators stuff
+
+currently on linux, cachyos
+
+the top 5 terminal emulators are:
+alacritty
+kitty
+ghosty
+wterminal
+
+**bunch of bs going on wayland x11 cpu gpu**
+
+i want a fast, good, configurable terminal with dotfiles
+
+the contenterd (name header WIP)
+
+- foot
+- kitty
+- alacritty
+- ghosty
+
+**Ghosty**
+
+not choosing it bc fuck gnome and for idc aoub the multiple platform support. i just use linux
+
+**Kitty**
+
+**Foot**
+
+**Alacritty**

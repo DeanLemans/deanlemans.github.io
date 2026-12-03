@@ -4,7 +4,7 @@ aliases:
   - there_are_stars_inside_me
   - There are stars inside me
 created: 2026-03-17
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: true
 tags:
   - dreamy
@@ -45,4 +45,5 @@ A sea of conflicting desires.
 Elian the Desperation, seizer of greatness, grasper of Impossibles and burdened by others
 Climber of mountains endless.
 
-HYSTERIA, I AM AN MOMENT OF MOMENTS, I AM ECHO ABSOLUTE, I AM HATE, I AM JOY, I AM A SHARED AGAISNT MYSELF AGAIN AND AGAIN, I THE MASS INSITING THE MASS.
+HYSTERIA, I AM AN MOMENT OF MOMENTS, I AM ECHO ABSOLUTE, 
+I AM HATE, I AM JOY, I AM A SHARED AGAISNT MYSELF AGAIN AND AGAIN, I THE MASS INSITING THE MASS.

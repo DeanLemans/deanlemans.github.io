@@ -4,7 +4,7 @@ aliases:
   - history doesnt decide shape, environment does
   - History doesnt decide shape environment does
 created: 2026-09-16
-modified: 2026-11-30
+modified: 2026-12-03
 unlisted: false
 type: growing note
 tags: []
@@ -15,7 +15,8 @@ description: ancestry doesnt decide shape, environment does
 
 # history/ancestry Doesnt decide shape, environment does
 
-Voor nu bevat dit alleen biologische dingen. Sociale dingen moeten nog toegevoegd worden aan dit (hogere?) concept.
+Voor nu bevat dit alleen biologische dingen.
+Sociale dingen moeten nog toegevoegd worden aan dit (hogere?) concept.
 
 **Convergente evolutie**
 - Niet-verwante soorten ontwikkelen vergelijkbare kenmerken
@@ -42,7 +43,7 @@ Voor nu bevat dit alleen biologische dingen. Sociale dingen moeten nog toegevoeg
 
 ## Divergent evolution and adaptive radiation
 
-The mirror cases, from [biologie_les_notities](<./biologie_les_notities.md>):
+The mirror cases
 
 - Divergente evolutie: soorten ontwikkelen verschillende kenmerken. Dit gebeurt doordat ze zich aanpassen aan verschillende leefomstandigheden
 - Adaptieve radiatie: een soort splitst zich in meerdere soorten. Die specialiseren zich in hun eigen niche

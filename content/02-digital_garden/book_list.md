@@ -1,17 +1,17 @@
 ---
-title: Deans Book Library
+title: 02 Deans Book Library
 aliases:
   - Book list
   - Book LIbrary!
   - Deans Book Library
 created: 2024-10-08
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags: []
 publish: true
 id: fdgterezgdiic4aooro2kyjv3bb87x
 description: Library of Dean
-alias_sugestion: "Deans Book Library"
+alias_sugestion: Deans Book Library
 ---
 
 # Deans Book Library

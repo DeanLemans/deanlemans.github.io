@@ -3,7 +3,7 @@ title: On a better education
 aliases:
   - On a better education
 created: 2026-02-02
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags:
   - research
@@ -14,7 +14,7 @@ description: education problem research
 
 # On a better education
 
-(according to me)
+> (according to me)
 
 ## Introduction
 
@@ -33,6 +33,10 @@ Teach
 	 practical knowledge (how things function in the real world functions)
 	Teachers as mentors, not just empty of repeaters
 	Multi disciplinary teaching
+
+## problems/warnings
+
+- for small /local /private its possible, but for large scale school(regular government school, MBO VMBO and such) it dificulet to scale and filter
 
 ## References
 

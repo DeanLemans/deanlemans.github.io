@@ -3,7 +3,7 @@ title: Constraints force creativity
 aliases:
   - Constraints force creativity
 created: 2026-11-26
-modified: 2026-11-27
+modified: 2026-12-03
 unlisted: false
 type: growing note
 tags:
@@ -15,7 +15,8 @@ id: valcjhyuhj4nck5qk57ts845lzby14
 # Constraints force creativity
 
 within contrains you are forced to think with constraints and make you consider alternative aprouches and such.
-it makes your(funily) think outside the box of restrictions, precicly bc you are in the box/rescriction that you must limit and drive yourself. your must ultimetly begin to see that restriction as adversity, and to overcome adversity is to improve
+it makes your(funily) think outside the box of restrictions, precicly bc you are in the box/rescriction that you must limit and drive yourself.
+your must ultimetly begin to see that restriction as adversity, and to overcome adversity is to improve
 
 ## Related
 

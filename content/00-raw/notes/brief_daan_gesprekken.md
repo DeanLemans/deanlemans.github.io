@@ -3,11 +3,11 @@ title: Brief Daan LOB / informatie gesprekken
 aliases:
   - brief daan gesprekken
 created: 2026-09-04
-modified: 2026-11-30
+modified: 2026-12-03
 unlisted: true
 tags:
   - toegepaste_biologie
-publish: false
+publish: true
 id: f3x3wn0gn2fcbwwq9itqkarh4sd47n
 description: brief en notities voor de lob gesprekken met daan
 category: school

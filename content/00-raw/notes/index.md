@@ -1,7 +1,7 @@
 ---
 title: Notes folder
 created: 2026-04-10
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags: []
 publish: true
@@ -10,9 +10,9 @@ id: 970uuyliwedxm45weplayoa4n0vcp4
 
 # Notes folder
 
-contains notes and thoughs and insights of mine of mine,
+contains notes and thoughs and insights of mine
 
-see the MOC
+use the [MOC / atlas](<../MOC/index.md>) for navigation
 
 ![all_mocs](<../MOC/all_mocs.base>)
 

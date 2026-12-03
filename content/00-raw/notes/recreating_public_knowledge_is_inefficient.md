@@ -4,7 +4,7 @@ aliases:
   - Dont be wikipedia
   - dont be wikipedia
 created: 2026-05-17
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 type: growing note
 tags:
@@ -16,18 +16,21 @@ description: write your own thinking, dont copy wikipedia
 
 # Recreating public knowledge is inefficient
 
-> [!tip] Dont be Wikipedia
-> In a PKM, its easy to end up duplicating public knowledge that already exists elsewhere or is otherwise widely known.
->
-> **Example**
-> - A water bottle is made of water and a container.
->
-> There is little value in recreating that information. The value comes from adding your own thoughts, connections, tasks, or links to a concept.
->
-> **Example**
-> - Dont just create a note for a book or movie. Include a short review, key takeaways, insights, or how it connects to other notes. A note that adds almost nothing beyond publicly available information is usually not worth keeping.
->
-> Recreating public knowledge is inefficient. Spend that time capturing original thinking, decisions, observations, and relationships instead.
+> [!tip] TLDR: Dont be Wikipedia
+
+In a PKM, its easy to end up duplicating public knowledge that already exists elsewhere or is otherwise widely known.
+
+**Example**
+- A water bottle is made of water and a container.
+
+There is little value in recreating that information. The value comes from adding your own thoughts, connections, tasks, or links to a concept.
+
+**Example**
+- Dont just create a note for a book or movie. Include a short review, key takeaways, insights, or how it connects to other notes. A note that adds almost nothing beyond publicly available information is usually not worth keeping.
+
+Recreating public knowledge is inefficient.
+Spend that time capturing original thinking, decisions, observations, and relationships instead.
+or create notes with your own take
 
 ## Related
 

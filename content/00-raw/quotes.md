@@ -3,7 +3,7 @@ title: Quotes
 aliases:
   - quotes
 created: 2026-02-02
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags:
   - dreamy
@@ -156,13 +156,13 @@ knife the way the busy man showed her, and then she pushes as hard as she can. T
 > The nature of this freedom is symbolized in an image used by the early Buddhists: flowing water. Sometimes the flow from the past is so strong that little can be done except to stand fast, but there are also times when the flow is gentle enough to be diverted in almost any direction.
 > So, instead of promoting resigned powerlessness, the early Buddhist notion of karma focused on the liberating potential of what the mind is doing with every moment. Who you are — what you come from — is not anywhere near as important as the minds motives for what it is doing right now.
 
-> Step 1—Crawl inside the machine.
+> Step 1 - Crawl inside the machine.
 >
-> Step 2—The screws go tight all around.
+> Step 2 - The screws go tight all around.
 >
-> Step 3—Cross my heart and hope to die.
+> Step 3 - Cross my heart and hope to die.
 >
-> Step 4—Stick a needle in your eye.
+> Step 4 - Stick a needle in your eye.
 
 > Can you dream of eternity?
 > Can you imagine it?

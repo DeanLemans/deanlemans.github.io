@@ -4,7 +4,7 @@ aliases:
   - sleep_optimization
   - Improving my sleep
 created: 2026-03-21
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags:
   - research
@@ -51,3 +51,5 @@ so 2 main concern, i travel/move houses 1 time a week and stay 1 week in that ho
 - dream journal
 
 ### Implementation
+
+- idk bruv, should probb start with a morning ritual

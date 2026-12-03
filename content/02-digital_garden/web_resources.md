@@ -7,12 +7,12 @@ aliases:
   - Cool Web Resources
   - bookmarks
 created: 2025-10-10
-modified: 2026-11-26
+modified: 2026-12-03
 unlisted: false
 tags: []
 publish: true
 id: ixtta46gfjm11lefqgbgh3qzzm4mxt
-description: "random web stuff worth keeping"
+description: random web stuff worth keeping
 alias_sugestion: My Bookmarks
 ---
 
