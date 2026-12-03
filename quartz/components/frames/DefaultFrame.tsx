@@ -1,5 +1,6 @@
 import { PageFrame, PageFrameProps } from "./types"
 import HeaderConstructor from "../Header"
+import { Microformats } from "./Microformats"
 
 const Header = HeaderConstructor()
 
@@ -42,7 +43,9 @@ export const DefaultFrame: PageFrame = {
               ))}
             </div>
           </div>
-          <Content {...componentData} />
+          <Microformats componentData={componentData}>
+            <Content {...componentData} />
+          </Microformats>
           <hr />
           <div class="page-footer">
             {afterBody.map((BodyComponent) => (

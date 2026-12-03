@@ -6,7 +6,7 @@ views:
     name: Table
     filters:
       and:
-        - file.tags != ["toegepaste_biologie"]
+        - file.hasTag("toegepaste_biologie")
     order:
       - title
       - description

@@ -48,7 +48,7 @@ configuration:
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#b3aa0288"
   links:
-    markdownLinkResolution: relative
+    markdownLinkResolution: shortest
     lazyLoad: false
     prettyLinks: true
     openLinksInNewTab: true
@@ -57,6 +57,8 @@ configuration:
   contentIndex:
     enableSiteMap: true
     enableRSS: true
+    rssLimit: 25
+    rssFullHtml: true
     includeEmptyFiles: false
 plugins:
   - source: "@quartz-community/created-modified-date"
@@ -74,7 +76,7 @@ plugins:
       theme:
         light: github-light
         dark: github-dark
-      keepBackground: false
+      keepBackground: true
     order: 20
   - source: "@quartz-community/github-flavored-markdown"
     enabled: true
@@ -84,9 +86,14 @@ plugins:
     options:
       enableInHtmlEmbed: false
       enableCheckbox: true
+      strictLineBreaks: true
+      foldHeadings: true
+      foldLists: true
     order: 40
   - source: "@quartz-community/table-of-contents"
     enabled: true
+    options:
+      maxDepth: 4
     order: 50
     layout:
       position: right
@@ -103,9 +110,6 @@ plugins:
   - source: "@quartz-community/roam"
     enabled: false
     order: 92
-  - source: "@quartz-community/quartz-fonts"
-    enabled: true
-    order: 90
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/alias-redirects"
@@ -120,8 +124,12 @@ plugins:
     enabled: true
   - source: "@quartz-community/folder-page"
     enabled: true
+    options:
+      showFolderCount: false
   - source: "@quartz-community/tag-page"
     enabled: true
+    options:
+      numPages: 25
   - source: "@quartz-community/explorer"
     enabled: true
     options:
@@ -131,19 +139,25 @@ plugins:
       priority: 50
   - source: "@quartz-community/graph"
     enabled: true
+    options:
+      localGraph:
+        depth: 2
+        showTags: false
+        focusOnHover: true
+      globalGraph:
+        showTags: false
     layout:
       position: afterBody
       priority: 10
   - source: "@quartz-community/search"
     enabled: true
     layout:
-      position: left
+      position: footer
       priority: 20
-      group: toolbar
-      groupOptions:
-        grow: true
   - source: "@quartz-community/backlinks"
     enabled: true
+    options:
+      hideWhenEmpty: false
     layout:
       position: right
       priority: 50
@@ -154,6 +168,8 @@ plugins:
       priority: 10
   - source: "@quartz-community/content-meta"
     enabled: true
+    options:
+      showReadingTime: false
     layout:
       position: beforeBody
       priority: 20
@@ -192,6 +208,7 @@ plugins:
         Analytics: https://cloud.umami.is/share/cQibaMjOX3vvklQG
         RSS: index.xml
         SiteMap: sitemap.xml
+        Constellation: /graph
     layout:
       position: footer
       priority: 50
@@ -206,7 +223,7 @@ plugins:
   - source: "@quartz-community/bases-page"
     enabled: true
     options:
-      linkResolution: relative
+      linkResolution: shortest
     order: 50
   - source: "@quartz-community/note-properties"
     enabled: true
@@ -222,7 +239,7 @@ plugins:
         - id
       excludedProperties: []
       hidePropertiesView: false
-      quartz-properties-collapse: true
+      collapsed: true
     order: 5
     layout:
       position: beforeBody
@@ -232,6 +249,13 @@ plugins:
     enabled: true
     options: {}
     order: 45
+  - source: github:GoBeromsu/quartz-graph-landing
+    enabled: true
+    options:
+      indexSource: contentIndex
+      music:
+        vinylFx: false
+    order: 55
 layout:
   groups:
     toolbar:
