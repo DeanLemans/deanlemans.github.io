@@ -74,7 +74,7 @@ only strangers on clearnet (minecraft friends, normal web visitors) need a machi
 - shepherd, no [systemd](https://beta.devuan.org/os/init-freedom)
 - nonguix bc i care about it working, not gnu idealism.
 	- structure is also architecturally better then nix.
-	- ?xanmod kernel + firmware + intel microcode?
+	- kernel + firmware + intel microcode
 
 guix if it can install it properly. if not, whatever is most practical (build/binary/pipx/script) + install steps (server only `.chezmoiscripts`) + config in dotfiles ∴ reinstall = `config.scm` + `chezmoi apply`. reproducible is nice, dont force it.
 
@@ -98,9 +98,9 @@ prebuilt binaries look for `/lib/ld-linux...`, guix doesnt have it. best first:
 ### Server base
 
 - [ ] guix system + nonguix:`config.scm` + `channels.scm`
-- [ ] linux-xanmod + linux-firmware + intel-microcode: kernel, firmware, cpu fixes
+- [ ] linux + linux-firmware + intel-microcode: kernel, firmware, cpu fixes
 	- all from nonguix, prebuilt
-	- xanmod closest to cachyos-kernel
+	- linux-xanmod superseded by `linux` in nonguix
 - [ ] grub-efi: bootloader
 - [ ] shepherd: services
 - [ ] mcron: scheduled jobs
@@ -332,7 +332,15 @@ sudo guix time-machine -C guix/channels.scm -- system reconfigure guix/server/co
 chezmoi apply
 ```
 
+update = new pin from nonguix cuirass, latest guix + nonguix combo its ci evaluated ∴ less compiling from source bc ci is behind. doesnt promise every package has a binary:
+
+```sh
+curl -sL 'https://cuirass.nonguix.org/eval/latest/channels.scm?spec=nonguix' > guix/channels.scm
+git diff guix/channels.scm
+```
+
 - time-machine = pinned channels in 1 step, no separate `guix pull`
+- `guix weather <package>` before reconfigure, shows what has substitutes
 - chezmoi stays for dotfiles, main pc is still cachyos. guix home maybe later
 - separation of concerns, packages grouped by job
 - took: nftables deny by default, sysctl hardening, zram, text login, benchmarks, lynis score, quick start/apply, `/tmp` mount options, cpu governor
