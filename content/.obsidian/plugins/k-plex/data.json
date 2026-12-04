@@ -449,11 +449,11 @@
     "00-raw/notes/history_doesnt_decide_shape_environment_does.md",
     "../../A Mind For Numbers",
     "00-raw/notes/picture_walk.md",
-    "00-raw/00_00-archive/Zettelkasten.md",
     "./00_00-clippings/Wittgenstein",
     "00-raw/notes/backup_rule.md",
     "00-raw/notes/atomic_permanent_zettel.md",
-    "folder:00-raw"
+    "folder:00-raw",
+    "00-raw/00_00-archive/Zettelkasten.md"
   ],
   "allowOntologySuggester": true,
   "ontologySuggesterParentTrigger": "::p",
@@ -502,7 +502,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "00-raw/notes/atomic_permanent_zettel.md",
+  "lastActivePath": "00-raw/00_00-archive/Zettelkasten.md",
   "pinnedNodes": [],
   "periodicPinSettings": {
     "day": {

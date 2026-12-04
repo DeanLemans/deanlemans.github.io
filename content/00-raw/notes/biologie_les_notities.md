@@ -5,7 +5,7 @@ aliases:
   - biologie les notities
   - 01M2MGMVKJ5F1BF8AM149QD6FS
 created: 2026-09-16
-modified: 2026-11-30
+modified: 2026-12-04
 unlisted: false
 tags:
   - toegepaste_biologie
@@ -27,9 +27,11 @@ category: school
 > - welke tijdperiode zitten we?
 > - waarom is carboon "360 - 280 miljoen" ? en niet gewoon 300 of iets?
 > - waarom/hoezo hebben wij ijsperken
-> - wat is humus
+> - wat is humus? (bovenlaag grond/vertering)
 > - wat is leemgrond?
 > - hoe maak je een bodemprofiel?
+> - wat is verschil tussen soort en familie
+> - hoe leer ik intuitsie? (mensen leren dat af in de huidige maatschapij)
 
 > [!NOTE] todo
 > - betere manier om deze notities te noteren
@@ -39,7 +41,86 @@ category: school
 > - [ ] successie
 > - [ ] pioniersoorten
 > - [ ] climaxvegetatie
-> - [x] [mega note on scientific method](<./mega_note_on_scientific_method.md>) (should format / improve that so that i can create like my own template i can use for future research papers?)- [ ] KOOP HERBARIUM BOEK, STAAT IN TABS
+> - [x] [mega note on scientific method](<./mega_note_on_scientific_method.md>) (should format / improve that so that i can create like my own template i can use for future research papers?)
+> - [x] KOOP HERBARIUM BOEK, STAAT IN TABS
+
+# Raw notes
+
+### Bodemleven
+
+> docent daan
+
+- micro bacterien tot schimmels tot wormen tot duizendpoten
+- zorgen voor actief bodem voor de grond(wat de basis is van alles)
+
+micro, meso en macrofauna
+- micro = < 0,2mm
+- meso = 0,2 - 2mm
+- macro = > 2mm
+
+functie bodemleven
+- breeknt biologische dingen af tot voedingstoff
+- kringloop/ecosysteem(fundament van veel, het is de bodem)
+- lucht in de boden, ze maken gangen en porien, waardom water en lucht in de bodem komt
+- gezond en becruchbare bodem
+
+thohgt: wat zou gebeuren als bodemleven verdwijnt uit het niks(het is het fundamnet)
+- we gaan allemaal dood
+- de cyclus gaat kapot
+
+wat is er belangrijker
+- water
+- bodem(leven)
+	- volgens mij bodem, want leven komt orgineel uit het water, dus daar kan als alles uitsterft (over miljoenen jaren) weer leven uitkomen
+	- maar andersom kan ook, sommige soorten zijn ook tuurlijk weer het water ingetrokken(walvis enzo)
+
+alles wat natuurlijk is op aarde is een cyclus
+zonder chaos geen niuewe creatie
+actie en reactie
+
+opruimdiensten
+- dode flora en fauna, komen op de bodem terecht
+- (VVUL IN MET DE POWERPOINT UIT ITSLEARNING)
+
+voedingstoffen
+- afgebroken flora en fauna word omgezet in voedingstoffen (schijt poep en die shit)
+- planten nemen weer op via wortels
+- dieren planten voegen weer opnieuwe organisch materiaal toe
+- CYSLUS, LOOP
+
+gezonde boden
+- mollen zin een groote bijdragers hieraan
+	- ge kan mollen eten maar zou niet sneller smaken, het valt buiten het palet van mensen.
+- wormen graven gangen in bodem
+- wortels kunnen makelijker groeien dor
+- losse bodem is goed voor bodem voor flora en fauna
+
+orgaan van jocobsen
+- licht gerelateerd aan kleur proefen, kleuren ruiken enzovoorts
+
+materaale lijn voor vissen
+
+meeste grondleven is niet verder tot grondwater
+
+bodemmonster nemen
+- hoe neem je bodemmonster voor onderzoek naar bodemleven?
+	- je schept de grond in
+	- op zijn minst 3 keer meten, lieft keerx 9 nog
+	- geen voedsel geven zodat het leven lijkt, past de bron/meting aan met wat ze orgineel 
+	- vooronderzoek
+- welke materiaalen heb je nodig?
+	- grondboor?
+	- liquid nitrogen
+	- meerde monsterpotjes
+	- schep?
+	- zeef
+	- emmer
+	- microscoop
+	- graafmachine
+- hoe zou je het bodemleven onderzoken
+	- flashfreeze met liqued nitrogen zodat je kan vastelen hoe het was op dat punt?
+	- meetingen
+	- voorzichtig zijn anders verstoor je teveel
 
 ## Geologie = studie van de aarde
 
