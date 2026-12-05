@@ -44,7 +44,87 @@ category: school
 > - [x] [mega note on scientific method](<./mega_note_on_scientific_method.md>) (should format / improve that so that i can create like my own template i can use for future research papers?)
 > - [x] KOOP HERBARIUM BOEK, STAAT IN TABS
 
-# Raw notes
+## Geologie = studie van de aarde
+
+> docenten: Daan
+
+### Era, period en poche
+
+geologie tijdschaal;
+![228](<../../static_files/file-20261120103618565.png>)
+
+we zitten nog steeds in ijsperk/tijd
+meeste fosielen van mamoeten komen uit de noordzee
+
+**carboon**;
+- tussen 360 - 280 miljoen jaar geleden
+- moerassen
+- hoge zuurstof
+
+**krijt**;
+- 145 - 66 miljoen jaar geleden
+- nederland(en bijna heel europa) lag onder water of waren eilanden algepigio?
+- dode weekdiertjes > kalkskeletjes > vorming van de mergel in limburg
+
+**kwartair (pleistoceen)**;
+- 2.5 miljoen - 11,7 duizend jaar geleden
+- laage zeespiegel door het ijs
+- vorming van huidige nederlandse landschap(door bijvoorbeeld: water, ijs, wind, ETC)
+
+### Vorming fosiele brandstoffen
+
+vorming fosiele brandstoffen (process van miljoenen jaaren)
+1. plantmateriaal sterft
+2. veen vorming (irisch gold related?)
+3. bruinkool
+4. steenkool
+5. diamanten
+
+### Erosie
+
+zwerfstenen zijn 1 voorbeeld van consequentie erosie (to expand)
+
+### Sedimentatie
+
+to expand
+
+### Grond en bodem
+
+alle bodem is grond, maar grond is geen bodem
+
+tussen water, lucht, en organische stof, welke heeft het meeste belang/invloed tot hittestreg?(abiotisch)
+- water, want dat trekt het meeste hitte weg
+
+**Grond**
+- los materiaaaal aan het aardoppervlak
+- geen (ontwikkelt) structuur
+	- water
+	- lucht
+	- plantwortel
+	- bodemleven
+- vormt leefomgeving voor en organismen
+
+**Gezonde bodem**
+- voldoende lucht + water
+- organische stof en humus
+	- humus is vaak de bovenste laag van verteerde materaalen(bladeren enzo)
+- veel bodemleven
+- goede bodemstructuur
+
+biologische molucuulen zijn groten dan chemische molucules
+
+|                                  | korrel | groote | houdt water vast? | houdt voedingstoffen vast? | doorlatendheid | bronnen                                                                                                                                                                                                |
+| -------------------------------- | ------ | ------ | ----------------- | -------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|                                  | zand   | 150 µm | slecht            | slecht                     | veel           | [Zand - Wikipedia](https://nl.wikipedia.org/wiki/Zand#Korrelgrootte)                                                                                                                                   |
+| **alles van tablel is ongeveer** | silt   | 60 µm  | gemiddeld         | gemiddeld                  | gemiddeld      | [Zand - Wikipedia](https://nl.wikipedia.org/wiki/Zand#Korrelgrootte) [Welke grondsoort houdt veel water vast? Klei versus leem vergeleken.](https://www.fnb.tech/nl/welke-grond-veel-water-vasthoudt/) |
+|                                  | klei   | 2 µm   | veel              | veel                       | slecht         | [Korrelgrootte (sediment) - Wikipedia](https://nl.wikipedia.org/wiki/Korrelgrootte_(sediment))                                                                                                         |
+
+waarom groeit plant meestal beter op leemgrond dan op puur zand of zware klei?
+- leemgrond zitten meestal al gewoon platenresten bij
+- pure dingen van 1 ding(alleen zand/klei) is niet goed voor planten, leemgrond is meestal een mix van platen
+
+**mineralen**
+**organische stof**
 
 ### Bodemleven
 
@@ -106,7 +186,7 @@ bodemmonster nemen
 - hoe neem je bodemmonster voor onderzoek naar bodemleven?
 	- je schept de grond in
 	- op zijn minst 3 keer meten, lieft keerx 9 nog
-	- geen voedsel geven zodat het leven lijkt, past de bron/meting aan met wat ze orgineel 
+	- geen voedsel geven zodat het leven lijkt, past de bron/meting aan met wat ze orgineel
 	- vooronderzoek
 - welke materiaalen heb je nodig?
 	- grondboor?
@@ -122,91 +202,6 @@ bodemmonster nemen
 	- meetingen
 	- voorzichtig zijn anders verstoor je teveel
 
-## Geologie = studie van de aarde
-
-> docenten: Daan
-
-### Era, period en poche
-
-geologie tijdschaal;
-![228](<../../static_files/file-20261120103618565.png>)
-
-we zitten nog steeds in ijsperk/tijd
-meeste fosielen van mamoeten komen uit de noordzee
-
-**carboon**;
-- tussen 360 - 280 miljoen jaar geleden
-- moerassen
-- hoge zuurstof
-
-**krijt**;
-- 145 - 66 miljoen jaar geleden
-- nederland(en bijna heel europa) lag onder water of waren eilanden algepigio?
-- dode weekdiertjes > kalkskeletjes > vorming van de mergel in limburg
-
-**kwartair (pleistoceen)**;
-- 2.5 miljoen - 11,7 duizend jaar geleden
-- laage zeespiegel door het ijs
-- vorming van huidige nederlandse landschap(door bijvoorbeeld: water, ijs, wind, ETC)
-
-### Vorming fosiele brandstoffen
-
-vorming fosiele brandstoffen (process van miljoenen jaaren)
-1. plantmateriaal sterft
-2. veen vorming (irisch gold related?)
-3. bruinkool
-4. steenkool
-5. diamanten
-
-### Erosie
-
-zwerfstenen zijn 1 voorbeeld van consequentie erosie (to expand)
-
-### Sedimentatie
-
-to expand
-
-### Grond en bodem
-
-alle bodem is grond, maar grond is geen bodem
-
-tussen water, lucht, en organische stof, welke heeft het meeste belang/invloed tot hittestreg?(abiotisch)
-- water, want dat trekt het meeste hitte weg weg
-
-**Grond**
-- los materiaaaal aan het aardoppervlak
-- geen (ontwikkelt) structuur
-
-**Bodem**
-- grond onder:
-	- water
-	- lucht
-	- plantwortel
-	- bodemleven
-- vormt leefomgeving voor en organismen
-
-**Gezonde bodem**
-- voldoende lucht + water
-- organische stof en humus
-	- humus is vaak de bovenste laag van verteerde materaalen(bladeren enzo)
-- veel bodemleven
-- goede bodemstructuur
-
-biologische molucuulen zijn groten dan chemische molucules
-
-|                                  | korrel | groote | houdt water vast? | houdt voedingstoffen vast? | doorlatendheid | bronnen                                                                                                                                                                                                |
-| -------------------------------- | ------ | ------ | ----------------- | -------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|                                  | zand   | 150 µm | slecht            | slecht                     | veel           | [Zand - Wikipedia](https://nl.wikipedia.org/wiki/Zand#Korrelgrootte)                                                                                                                                   |
-| **alles van tablel is ongeveer** | silt   | 60 µm  | gemiddeld         | gemiddeld                  | gemiddeld      | [Zand - Wikipedia](https://nl.wikipedia.org/wiki/Zand#Korrelgrootte) [Welke grondsoort houdt veel water vast? Klei versus leem vergeleken.](https://www.fnb.tech/nl/welke-grond-veel-water-vasthoudt/) |
-|                                  | klei   | 2 µm   | veel              | veel                       | slecht         | [Korrelgrootte (sediment) - Wikipedia](https://nl.wikipedia.org/wiki/Korrelgrootte_(sediment))                                                                                                         |
-
-waarom groeit plant meestal beter op leemgrond dan op puur zand of zware klei?
-- leemgrond zitten meestal al gewoon platenresten bij
-- pure dingen van 1 ding(alleen zand/klei) is niet goed voor planten, leemgrond is meestal een mix van platen
-
-**mineralen**
-**organische stof**
-
 ## Biodiversiteit
 
 > [!info] Referenties: [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
@@ -215,7 +210,7 @@ waarom groeit plant meestal beter op leemgrond dan op puur zand of zware klei?
 
 > [!info] Referenties: [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
 
-Biodiversiteit is de variatie van populatie hoeveel flora en fauna. (moved to standalone note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)) Nederland heeft een gematigd zeeklimaat.
+Biodiversiteit is de variatie van populatie hoeveel flora en fauna. (moved to note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)) Nederland heeft een gematigd zeeklimaat.
 
 ### Factoren die biodiversiteit beïnvloeden
 
@@ -226,7 +221,7 @@ Er zijn 1500 soorten planten in Engeland en het regenwoud zit met 900 verschille
 - Voedselarme gebieden hebben meestal een hogere biodiversiteit
 - Hoe meer voedselarm, is meestal hoeveel meer diversiteit er is (niet alleen groene biodiversiteit)
 - 60% van de biodiversiteit komt van/door/in de bodem
-- (moved to standalone note [Geen enkele soort kan domineren, waardoor er ruimte blijft voor veel soorten](<./geen_enkele_soort_kan_domineren_waardoor_er_ruimte_blijft_voor_veel_soorten.md>))
+- (moved to note [Geen enkele soort kan domineren, waardoor er ruimte blijft voor veel soorten](<./geen_enkele_soort_kan_domineren_waardoor_er_ruimte_blijft_voor_veel_soorten.md>))
 
 **Hyperdiversiteit**
 - Betekent eigenlijk gewoon super/hyper biodiversiteit, geen echte term in de biologie
@@ -241,13 +236,14 @@ Er zijn 1500 soorten planten in Engeland en het regenwoud zit met 900 verschille
 > - [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
 > - [Ecosystem service - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem_service)
 
-Biodiversiteit is goed voor de economie. Een biodivers bos of gebied met veel soorten groeit sneller dan een monocultuur bos of gebied.
+Biodiversiteit is goed voor de economie.
+Een biodivers bos / gebied met veel soorten groeit sneller dan een monocultuur bos of gebied.
 
 **Waarom het sneller groeit**
-- (moved to standalone note [Geen enkele soort kan domineren, waardoor er ruimte blijft voor veel soorten](<./geen_enkele_soort_kan_domineren_waardoor_er_ruimte_blijft_voor_veel_soorten.md>))
+- (moved to note [Geen enkele soort kan domineren, waardoor er ruimte blijft voor veel soorten](<./geen_enkele_soort_kan_domineren_waardoor_er_ruimte_blijft_voor_veel_soorten.md>))
 
 **Gevolgen voor de economie**
-- Economie gaat omhoog doordat er bijvoorbeeld meer hout gekapt kan worden, omdat bomen sneller groeien door de biodiversiteit
+- Economie gaat omhoog doordat er bijvoorbeeld meer hout gekapt kan worden, omdat bomen sneller groeien door de biodiversiteit. en ook dat bomen weer terug groeien op datzelfde gebied
 - Een gebied met veel organismen in het water zorgt ervoor dat het sneller schoon wordt
 
 > [!NOTE]- biodiversiteit mini kringloop
@@ -316,18 +312,18 @@ Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 > - [Convergent evolution - Wikipedia](https://en.wikipedia.org/wiki/Convergent_evolution)
 
 [Adaptieve radiatie - Wikipedia](https://en.wikipedia.org/wiki/Adaptive_radiation)
-- (moved to standalone note [history doesnt decide shape, environment does](<./history_doesnt_decide_shape_environment_does.md>))
+- (moved to note [history doesnt decide shape, environment does](<./history_doesnt_decide_shape_environment_does.md>))
 
 [Co-evolutie - Wikipedia](https://en.wikipedia.org/wiki/Coevolution)
-- 2 of meer soorten oefenen selectiedruk op elkaar uit
+- 2 of meer soorten doen selectiedruk op elkaar uit
 - Verandering bij de ene soort zorgt voor een verandering bij de andere soort
 - Moet concurrentie zijn, want door concurentie(bedoel ik: predatie, parasitisme en mutualisme) gaan sommige flora en fauna samenwerken
 
 [Divergente evolutie - Wikipedia](https://en.wikipedia.org/wiki/Divergent_evolution)
-- (moved to standalone note [history doesnt decide shape, environment does](<./history_doesnt_decide_shape_environment_does.md>))
+- (moved to note [history doesnt decide shape, environment does](<./history_doesnt_decide_shape_environment_does.md>))
 
 [Convergente evolutie - Wikipedia](https://en.wikipedia.org/wiki/Convergent_evolution)
-- (moved to standalone note [history doesnt decide shape, environment does](<./history_doesnt_decide_shape_environment_does.md>))
+- (moved to note [history doesnt decide shape, environment does](<./history_doesnt_decide_shape_environment_does.md>))
 
 ## Ecosystemen en ecosysteemdiensten
 
@@ -345,7 +341,7 @@ Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 	- Dus niet de biotische dingen
 
 **Ecosysteem**
-- (moved to standalone note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>))
+- (moved to note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>))
 - Organismen en hun omgeving wisselen stoffen en energie uit
 - Een ecosysteem is de functionele eenheid binnen een gebied van natuur
 
@@ -379,7 +375,7 @@ Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 	- Schimmels
 	- Bacteriën
 
-**Autotroof en heterotroof**
+**Autotroof + heterotroof**
 Een organisme is autotroof als het zijn eigen voedsel maakt. Heterotroof is alles wat niet autotroof is.
 
 - Voorbeelden van autotrofen:
@@ -392,11 +388,13 @@ Een organisme is autotroof als het zijn eigen voedsel maakt. Heterotroof is alle
 - Underground system of fungi boost other plant growth, [Mycelium - Wikipedia](https://en.wikipedia.org/wiki/Mycelium) network
 - Fungi cant produce their own food, they are mostly reducenten or symbiote to the root of plants (mycorrhiza-schimmels)
 
-### Natuurbeheer en ecosysteemdiensten
+### Natuurbeheer + ecosysteemdiensten
 
 > [!info] Referenties: [Ecosystem service - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem_service)
 
-**Natuurbeheer:** natuur bijhouden; (rest moved to standalone note [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>))
+**Natuurbeheer:** natuur bijhouden; (oved to note [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>))
+
+opdracht
 
 Noord-Hollandse duingebied
 
@@ -410,7 +408,7 @@ Noord-Hollandse duingebied
 	1. het is mogelijk dat mensen gaan minder fabrieken maken omdat het water al natuurlijk gefilterd wordt
 	2. het duin staat onder minder risico van verandering omdat het teruglevert aan de mens
 
-Zand filtert het water, en zorgt voor beter water, en bespaart geld
+Zand filtert het water, + zorgt voor beter water, en bespaart geld
 
 ## Water en oceanen
 
@@ -688,7 +686,7 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 - West-Europa is meestal alleen maar cultuurgraslanden
 - 78% van Nederland is grasland?
 - Meeste graslanden worden gebruikt voor agrarische doelen (koeien en nog meer, idk specifiek)
-- (moved to standalone note [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>))
+- (moved to note [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>))
 
 **Voorbeelden van beheer**
 - Maaien
@@ -699,12 +697,12 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 - Watermanagement (bevloeien en ontwateren)
 
 **Natuurlijke graslanden**
-- Meestal alleen bij tropische en subtropische gebieden (steppen en savanne)
+- Meestal alleen bij tropische + subtropische gebieden (steppen en savanne)
 - Natuurlijk ontstaan door:
 	- Droogte (te weinig regenval en te hoge verdamping)
 	- Rivierdalen (overstromingen en ijsvorming zijn niet goed voor boomgroei)
 
-### Opdracht beemden
+### Beemden
 
 > [!info]- Referenties
 > - [Veldbeemdgras - Ecopedia](https://www.ecopedia.be/planten/veldbeemdgras)
@@ -714,19 +712,21 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 > - [Kievit - Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kievit)
 > - [Tureluur - Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/tureluur)
 
-vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij iedere soort een weetje
+vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij iedere soort een weetje;
 
-grassen:
+**Grassen;**
 - [Veldbeemdgras \| Ecopedia](https://www.ecopedia.be/planten/veldbeemdgras)
 	- het is vorst en droogte bestendig
 - [Rood zwenkgras \| Ecopedia](https://www.ecopedia.be/planten/rood-zwenkgras)
 	- goed bestand tegen maaien en beweiding(groeit snel terug?), maar kan niet goed tegen zware bemesting
- insecten:
+
+ **insecten:**
 -  [Bandheidelibel - Vlinderstichting](https://vlinderstichting.nl/libel/bandheidelibel/)
 	- als larve is de kleur van de huid donkerbruin
 - [Grote keizerlibel - Vlinderstichting](https://vlinderstichting.nl/libel/grote-keizerlibel/)
 	- deze libel komt in heel Nederland voor
- vogels:
+
+ **vogels:**
  -  [Kievit \| Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kievit)
 	 - super mooie fucking kuif
 - [Tureluur \| Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/tureluur)
@@ -736,31 +736,33 @@ grassen:
 
 > [!info] Referenties: [Droge heide (natuurdoeltype) - Wikipedia](https://nl.wikipedia.org/wiki/Droge_heide_(natuurdoeltype))
 
-**Ontstaan en beheer**
-- Ontstaan aan het eind van de middeleeuwen door het kappen van het bos en overbeweiding
-- Wordt niet op een natuurlijke manier gevormd
+**Ontstaan + beheer**
+
+- Ontstaan aan het einde van de middeleeuwen door het kappen van het bos en overbeweiding
+- Wordt niet op een natuurlijke manier gevormd(tenzij je de mensheid wilt meetellen als een stuk van de natuur, maar sommige will ons zien als drbuiten?)
 - Voedselarme omgeving
 - Beheer:
-	- Begrazen (meestal door schapen of geiten?)
+	- Begrazen (meestal door schapen of geiten)
 	- Branden
 	- Afplaggen (toplaag eraf halen)
 	- Tijdelijk akkeren
 
 **Droge heide**
-- Kleine stukken heide komen natuurlijk voor op hoge zandgronden, maar niet zoals het nu is (grote plakken met alleen maar heide)
-- Flora:
+- Kleine stukken heide komen natuurlijk voor op hoge zandgronden,
+- maar niet zoals het nu is (grote plakken met alleen maar heide)
+- Flora die mogelijk voorkomen:
 	- Calluna vulgaris
 	- Juniperus communis
 	- Festuca ovina
 	- Deschampsia flexuosa
 
 **Vochtige tot natte heide**
-- Korstmos: mix tussen mos en schimmel
+- Korstmos = mix tussen mos en schimmel
 - Biodiversiteit hoger dan droge heide
-- Fauna:
+- Fauna die mogelijk voorkomen:
 	- Lissotriton vulgaris
 	- Rana arvalis
-- Flora:
+- Flora die mogelijk voorkomen:
 	- Erica tetralix
 	- Myrica gale
 	- Drosera rotundifolia
