@@ -17,6 +17,11 @@ category: school
 
 # De Deanste Deans geweldige notities over Toegepaste Biologie les
 
+> [!NOTE] fundamentals of questioning? simplified
+> - hoe
+> - wat
+> - waarom
+
 > [!NOTE] extracted notes from this source note
 > - [History doesnt decide shape environment does](<./history_doesnt_decide_shape_environment_does.md>)
 > - [Ecosystems compensate for removed components but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)
@@ -41,12 +46,33 @@ category: school
 > 	- tekeningen in het document
 > 	- subsectie numbering geven voor duidelijkhuid
 > - [ ] successie
+> - [ ] sleutelboek leren van planten(da boek ding da ik voor school heb gekocht)
 > - [ ] pioniersoorten
 > - [ ] climaxvegetatie
 > - [x] [mega note on scientific method](<./mega_note_on_scientific_method.md>) (should format / improve that so that i can create like my own template i can use for future research papers?)
 > - [x] KOOP HERBARIUM BOEK, STAAT IN TABS
 
 # Raw notes
+
+
+[some rules that generally apply for projects for teamates and such](<./some rules that generally apply for projects for teamates and such.md>)
+
+stambomen
+- eukarya
+- animalia
+- mannilia
+- primaten
+- mensachtigen
+- homo
+	- homo sapiens supiens
+
+evolutionair verwantschap
+- studie van verschil tussen 2 of meerdere stambomen
+
+morfologie
+- studie van vorm van orginismen
+
+[onderhoud canvas school ding](<../../onderhoud canvas school ding.canvas>)
 
 ecologie
 - onderozken van alles gorne
@@ -121,11 +147,121 @@ flowchart LR
 	end
 ```
 
-## 1. Geologie = studie van de aarde
+## 1. Ecosystemen en ecosysteemdiensten
+
+> [!info] Referenties
+> - [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
+> - [Ecosystem service - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem_service)
+
+### 1.1 Basisbegrippen
+
+> [!info] Referenties: [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
+
+**Biotisch en abiotisch**
+- [Biotisch](https://nl.wikipedia.org/wiki/Biotische_factor): alles wat levend is
+-  [Abiotisch](https://nl.wikipedia.org/wiki/Abiotische_factor): alles wat geen leven heeft, wat niet organisch is
+	- Dus niet de biotische dingen
+
+**Ecosysteem**
+- (moved to note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>))
+- Organismen en hun omgeving wisselen stoffen en energie uit
+- Een ecosysteem is de functionele eenheid binnen een gebied van natuur
+
+ [Eukaryoten](https://en.wikipedia.org/wiki/Eukaryote)
+- organismen met een celkern en organellen
+- meestal meercellig maar soms niet bijvoorbeeld
+	- gist
+	- amoeben
+
+### 1.2 Producenten, consumenten en reducenten
+
+> [!info] Referenties
+> - [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
+> - [Fungus - Wikipedia](https://en.wikipedia.org/wiki/Fungus)
+
+**Producenten**
+- Planten en algen
+- Vormen de basis van de voedselketen
+
+**Consumenten**
+- Vreten andere organismen
+- Dieren
+- Indeling:
+	- Omnivoren
+	- Herbivoren
+	- Carnivoren
+
+**Reducenten/recyclers**
+- Zorgen dat voedingsstoffen weer beschikbaar komen in het ecosysteem
+- Voorbeelden:
+	- Schimmels
+	- Bacteriën
+
+**Autotroof + heterotroof**
+Een organisme is autotroof als het zijn eigen voedsel maakt. Heterotroof is alles wat niet autotroof is.
+
+- Voorbeelden van autotrofen:
+	- Planten
+	- Bacteriën (cyanobacteriën, het grootste gedeelte hiervan maakt de zuurstof)
+	- Rooden bruinwieren
+
+[Schimmels](https://en.wikipedia.org/wiki/Fungus)
+- Fungi/mushrooms are more related to animals than plants
+- Underground system of fungi boost other plant growth, [Mycelium - Wikipedia](https://en.wikipedia.org/wiki/Mycelium) network
+- Fungi cant produce their own food, they are mostly reducenten or symbiote to the root of plants (mycorrhiza-schimmels)
+
+### 1.3 Herbivoren
+
+> [!info] Referenties: [Herbivoor - Wikipedia](https://nl.wikipedia.org/wiki/Herbivoor)
+
+Herbivoren zijn in 3 groepen te verdelen, op basis van wat ze eten:
+
+**Browsers**
+- Eten vooral bladeren, twijgen en knoppen van bomen en struiken
+- Voorbeelden:
+	- Eland
+	- Ree
+
+**Intermediate feeders**
+- Zitten tussen browsers en grazers in; eten zowel gras als blad
+- Wat ze eten verschilt per seizoen
+- Voorbeeld:
+	- Hert
+
+**Grazers**
+- Eten vooral gras en grasachtige planten
+- Voorbeelden:
+	- Steenbok
+	- Rund
+	- Paard
+
+### 1.4 Natuurbeheer + ecosysteemdiensten
+
+> [!info] Referenties: [Ecosystem service - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem_service)
+
+**Natuurbeheer:** natuur bijhouden; (oved to note [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>))
+
+opdracht
+
+Noord-Hollandse duingebied
+
+1. beschrijf hoe het ecosysteem deze dienst levert
+	1. (pompen water uit het IJsselmeer hiernaartoe) zand van de duin filtert het water
+	2. ook recreatie(expand on this)
+2. waarom is deze dienst belangrijk voor de mens
+	1. het is wetenschappelijk bewezen dat in de natuur zijn goed voor de mens is
+	2. beter/gezonder/schoner water is gewoon beter voor de mens
+3. waarom is deze dienst belangrijk voor het milieu
+	1. het is mogelijk dat mensen gaan minder fabrieken maken omdat het water al natuurlijk gefilterd wordt
+	2. het duin staat onder minder risico van verandering omdat het teruglevert aan de mens
+
+Zand filtert het water, + zorgt voor beter water, en bespaart geld
+
+## 2. Geologie = studie van de aarde
 
 > docenten: Daan
 
-### 1.1 Era, period en poche
+### 2.1 Era, period en poche
 
 geologie tijdschaal;
 ![228](<../../static_files/file-20261120103618565.png>)
@@ -148,7 +284,7 @@ meeste fosielen van mamoeten komen uit de noordzee
 - laage zeespiegel door het ijs
 - vorming van huidige nederlandse landschap(door bijvoorbeeld: water, ijs, wind, ETC)
 
-### 1.2 Vorming fosiele brandstoffen
+### 2.2 Vorming fosiele brandstoffen
 
 vorming fosiele brandstoffen (process van miljoenen jaaren)
 1. plantmateriaal sterft
@@ -157,15 +293,15 @@ vorming fosiele brandstoffen (process van miljoenen jaaren)
 4. steenkool
 5. diamanten
 
-### 1.3 Erosie
+### 2.3 Erosie
 
 zwerfstenen zijn 1 voorbeeld van consequentie erosie (to expand)
 
-### 1.4 Sedimentatie
+### 2.4 Sedimentatie
 
 to expand
 
-### 1.5 Grond en bodem
+### 2.5 Grond en bodem
 
 alle bodem is grond, maar grond is geen bodem
 
@@ -203,7 +339,7 @@ waarom groeit plant meestal beter op leemgrond dan op puur zand of zware klei?
 **mineralen**
 **organische stof**
 
-### 1.6 Bodemleven
+### 2.6 Bodemleven
 
 > docent daan
 
@@ -279,17 +415,118 @@ bodemmonster nemen
 	- meetingen
 	- voorzichtig zijn anders verstoor je teveel
 
-## 2. Biodiversiteit
+## 3. Water en oceanen
+
+> [!info] Referenties
+> - [Waterkringloop - Wikipedia](https://nl.wikipedia.org/wiki/Waterkringloop)
+> - [Ocean - Wikipedia](https://en.wikipedia.org/wiki/Ocean)
+
+### 3.1 Waterkringloop
+
+> [!info] Referenties: [Waterkringloop - Wikipedia](https://nl.wikipedia.org/wiki/Waterkringloop)
+
+Als je 1 deel van een water-ecosysteem weghaalt, moet het opgevangen worden door iets anders.
+Bijvoorbeeld:
+	- 1/4 water, organisch stof, water en minerale delen. Als 1 van die delen wegvalt, ben je kinda fucked en moet je hopen dat de rest van de delen het opvangt.
+
+---
+
+- Water is H2O en een vloeistof
+- Water is een levensmiddel
+- Condens
+- H3O is zwaar water?
+
+> [!NOTE] opdracht waterkringloop
+> [water in je leefomgeving](<./water in je leefomgeving.canvas>)
+
+### 3.2 Oceanen en zeeën
+
+> [!info] Referenties: [Ocean - Wikipedia](https://en.wikipedia.org/wiki/Ocean)
+
+71% van de aarde is water, en het grootste gedeelte daarvan is oceaan.
+De overige 29% is land. We weten minder van onze oceaan dan van de maan. Zee is minder diep dan de oceaan.
+
+**Zoutgehalte / zuurgraad**
+- Zoutgehalte van zee en oceaan is gemiddeld 35 gram per liter (5 theelepels?)
+- De gemiddelde zuurgraad van de oceanen was 8,2 gedaald naar 8,1 wegens oceaanverzuring
+
+**Functies**
+- Biodiversiteit: leven begon in de zee
+- Koolstofopslag: net zoals bossen kan de oceaan een hoeveelheid koolstof opslaan
+- Nutriëntencycli: plankton zorgt voor de grootste? productie
+- Economie: vissen vangen en verkopen
+
+**Voorbeelden**
+- Sardinetrek bij Zuid-Afrika: grootste predatorenconcentratie en de grootste migratie vergeleken van biomassa (VGM ter wereld)
+- Mosselen filteren liters water
+
+**Zones van water**
+- Zones of water (sea? is it specific to the sea?)
+- Low tide: kelp forest
+- Mid tide: mosselen
+- High tide: barnacles
+- Splash zone: limpets? tf is da
+
+### 3.3 Getijden, ijs en rivieren
+
+> [!info] Referenties
+> - [Getijde (waterbeweging) - Wikipedia](https://nl.wikipedia.org/wiki/Getijde_(waterbeweging))
+> - [Permafrost - Wikipedia](https://en.wikipedia.org/wiki/Permafrost)
+> - [Rivier - Wikipedia](https://nl.wikipedia.org/wiki/Rivier)
+
+[Eb en vloed(getijde) - Wikipedia](https://nl.wikipedia.org/wiki/Getijde_(waterbeweging))
+- Ontstaat door de aantrekkingskracht van de zon en de maan
+- Staan zon, maan en aarde op 1 lijn, dan krijg je een supervloed/Springtij
+- Kreden: ?
+
+ [Permafrost - Wikipedia](https://en.wikipedia.org/wiki/Permafrost)
+- Vorst die blijft
+- Is nu helaas aan het smelten door de opwarming van de aarde
+- Daarbij komt methaan vrij
+
+**Rivieren**
+- Rivier dingen Nederland: ?
+- Verplaatsen slib (goed voor planten)
+
+### 3.4 Waterkwaliteit: zuurgraad en voedingsstoffen
+
+> [!info] Referenties
+> - [PH - Wikipedia](https://nl.wikipedia.org/wiki/PH)
+> - [Voedingsstof - Wikipedia](https://nl.wikipedia.org/wiki/Voedingsstof)
+> - [Chloor - Wikipedia](https://en.wikipedia.org/wiki/Chlorine)
+
+[Zuurgraad (pH)](https://nl.wikipedia.org/wiki/PH)
+- Een van de dingen waar de Kaderrichtlijn Water (KRW) naar kijkt
+- De pH-schaal loopt van 0 tot 14, 7 is neutraal water
+	- Onder 7 is zuur: veel H⁺ (waterstofionen)
+	- Boven 7 is basisch: veel OH⁻ (hydroxide-ionen)
+- pOH is hetzelfde als pH, maar dan voor OH⁻. pH + pOH = 14
+- pH van 6,5 tot 8 is normaal
+- Planten nemen voedingsstoffen op uit de bodem. Ze stoten daarbij H⁺ uit, waardoor de grond rond de wortels licht zuur wordt en voedingsstoffen makkelijker loskomen.
+- Positieve ionen zoals K⁺ worden uitgewisseld tegen H⁺ en zo opgenomen.
+
+[Voedingsstoffen - Wikipedia](https://nl.wikipedia.org/wiki/Voedingsstof)
+- Macro: nitraat (NO₃⁻), fosfaat (PO₄³⁻) en kalium (K⁺) (de N, P en K op kunstmestzakken)
+- Micros: voedingsstoffen die de plant maar in kleine hoeveelheden nodig heeft, zoals ijzer en zinc (waarom exact, moet nog terugzoeken)
+- Opgeloste zuurstof (O₂) is geen voedingsstof, maar well belangrijk voor de waterkwaliteit
+- Door stikstof groeien brandnetels, bramen en distels (stikstofminnende planten)
+
+[Chloor - Wikipedia](https://en.wikipedia.org/wiki/Chlorine)
+- Cl₂ (in water ook als chloride, Cl⁻)
+- Chloortest: 900 mg/L tot violet (check dit nog in je les)
+- Chloor is in het algemeen slecht voor de natuur
+
+## 4. Biodiversiteit
 
 > [!info] Referenties: [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
 
-### 2.1 Wat is biodiversiteit
+### 4.1 Wat is biodiversiteit
 
 > [!info] Referenties: [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
 
 Biodiversiteit is de variatie van populatie hoeveel flora en fauna. (moved to note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)) Nederland heeft een gematigd zeeklimaat.
 
-### 2.2 Factoren die biodiversiteit beïnvloeden
+### 4.2 Factoren die biodiversiteit beïnvloeden
 
 > [!info] Referenties: [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
 
@@ -307,7 +544,7 @@ Er zijn 1500 soorten planten in Engeland en het regenwoud zit met 900 verschille
 	- Geen extremen
 	- IJstijd (omdat het planten meeneemt)
 
-### 2.3 Biodiversiteit en economie
+### 4.3 Biodiversiteit en economie
 
 > [!info] Referenties
 > - [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
@@ -326,11 +563,11 @@ Een biodivers bos / gebied met veel soorten groeit sneller dan een monocultuur b
 > [!NOTE]- biodiversiteit mini kringloop
 > ![biodiversitiet opdracht](<./biodiversitiet opdracht.canvas>)
 
-## 3. Evolutie
+## 5. Evolutie
 
 > [!info] Referenties: [Evolution - Wikipedia](https://en.wikipedia.org/wiki/Evolution)
 
-### 3.1 Klimaat en aanpassing
+### 5.1 Klimaat en aanpassing
 
 > [!info] Referenties: [Evolution - Wikipedia](https://en.wikipedia.org/wiki/Evolution)
 
@@ -338,7 +575,7 @@ Klimaat is het weer over een period van 30 jaar.
 Flora en fauna moeten zich aanpassen om niet uit te sterven in een veranderend klimaat (andere optie is migreren naar een ander gebied).
 Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 
-### 3.2 Mechanismen van evolutie
+### 5.2 Mechanismen van evolutie
 
 > [!info] Referenties
 > - [Evolutionary pressure - Wikipedia](https://en.wikipedia.org/wiki/Evolutionary_pressure)
@@ -380,7 +617,7 @@ Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 > ![246](<../../static_files/Pasted image 20260916093752.webp>)
 > ![138](<../../static_files/Pasted image 20260916094332.webp>)
 
-### 3.3 Soortvorming en co-evolutie
+### 5.3 Soortvorming en co-evolutie
 
 > [!info] Referenties
 > - [Adaptive radiation - Wikipedia](https://en.wikipedia.org/wiki/Adaptive_radiation)
@@ -401,192 +638,6 @@ Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 
 [Convergente evolutie - Wikipedia](https://en.wikipedia.org/wiki/Convergent_evolution)
 - (moved to note [history doesnt decide shape, environment does](<./history_doesnt_decide_shape_environment_does.md>))
-
-## 4. Ecosystemen en ecosysteemdiensten
-
-> [!info] Referenties
-> - [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
-> - [Ecosystem service - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem_service)
-
-### 4.1 Basisbegrippen
-
-> [!info] Referenties: [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
-
-**Biotisch en abiotisch**
-- [Biotisch](https://nl.wikipedia.org/wiki/Biotische_factor): alles wat levend is
--  [Abiotisch](https://nl.wikipedia.org/wiki/Abiotische_factor): alles wat geen leven heeft, wat niet organisch is
-	- Dus niet de biotische dingen
-
-**Ecosysteem**
-- (moved to note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>))
-- Organismen en hun omgeving wisselen stoffen en energie uit
-- Een ecosysteem is de functionele eenheid binnen een gebied van natuur
-
- [Eukaryoten](https://en.wikipedia.org/wiki/Eukaryote)
-- organismen met een celkern en organellen
-- meestal meercellig maar soms niet bijvoorbeeld
-	- gist
-	- amoeben
-
-### 4.2 Producenten, consumenten en reducenten
-
-> [!info] Referenties
-> - [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
-> - [Fungus - Wikipedia](https://en.wikipedia.org/wiki/Fungus)
-
-**Producenten**
-- Planten en algen
-- Vormen de basis van de voedselketen
-
-**Consumenten**
-- Vreten andere organismen
-- Dieren
-- Indeling:
-	- Omnivoren
-	- Herbivoren
-	- Carnivoren
-
-**Reducenten/recyclers**
-- Zorgen dat voedingsstoffen weer beschikbaar komen in het ecosysteem
-- Voorbeelden:
-	- Schimmels
-	- Bacteriën
-
-**Autotroof + heterotroof**
-Een organisme is autotroof als het zijn eigen voedsel maakt. Heterotroof is alles wat niet autotroof is.
-
-- Voorbeelden van autotrofen:
-	- Planten
-	- Bacteriën (cyanobacteriën, het grootste gedeelte hiervan maakt de zuurstof)
-	- Rooden bruinwieren
-
-[Schimmels](https://en.wikipedia.org/wiki/Fungus)
-- Fungi/mushrooms are more related to animals than plants
-- Underground system of fungi boost other plant growth, [Mycelium - Wikipedia](https://en.wikipedia.org/wiki/Mycelium) network
-- Fungi cant produce their own food, they are mostly reducenten or symbiote to the root of plants (mycorrhiza-schimmels)
-
-### 4.3 Natuurbeheer + ecosysteemdiensten
-
-> [!info] Referenties: [Ecosystem service - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem_service)
-
-**Natuurbeheer:** natuur bijhouden; (oved to note [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>))
-
-opdracht
-
-Noord-Hollandse duingebied
-
-1. beschrijf hoe het ecosysteem deze dienst levert
-	1. (pompen water uit het IJsselmeer hiernaartoe) zand van de duin filtert het water
-	2. ook recreatie(expand on this)
-2. waarom is deze dienst belangrijk voor de mens
-	1. het is wetenschappelijk bewezen dat in de natuur zijn goed voor de mens is
-	2. beter/gezonder/schoner water is gewoon beter voor de mens
-3. waarom is deze dienst belangrijk voor het milieu
-	1. het is mogelijk dat mensen gaan minder fabrieken maken omdat het water al natuurlijk gefilterd wordt
-	2. het duin staat onder minder risico van verandering omdat het teruglevert aan de mens
-
-Zand filtert het water, + zorgt voor beter water, en bespaart geld
-
-## 5. Water en oceanen
-
-> [!info] Referenties
-> - [Waterkringloop - Wikipedia](https://nl.wikipedia.org/wiki/Waterkringloop)
-> - [Ocean - Wikipedia](https://en.wikipedia.org/wiki/Ocean)
-
-### 5.1 Waterkringloop
-
-> [!info] Referenties: [Waterkringloop - Wikipedia](https://nl.wikipedia.org/wiki/Waterkringloop)
-
-Als je 1 deel van een water-ecosysteem weghaalt, moet het opgevangen worden door iets anders.
-Bijvoorbeeld:
-	- 1/4 water, organisch stof, water en minerale delen. Als 1 van die delen wegvalt, ben je kinda fucked en moet je hopen dat de rest van de delen het opvangt.
-
----
-
-- Water is H2O en een vloeistof
-- Water is een levensmiddel
-- Condens
-- H3O is zwaar water?
-
-> [!NOTE] opdracht waterkringloop
-> [water in je leefomgeving](<./water in je leefomgeving.canvas>)
-
-### 5.2 Oceanen en zeeën
-
-> [!info] Referenties: [Ocean - Wikipedia](https://en.wikipedia.org/wiki/Ocean)
-
-71% van de aarde is water, en het grootste gedeelte daarvan is oceaan.
-De overige 29% is land. We weten minder van onze oceaan dan van de maan. Zee is minder diep dan de oceaan.
-
-**Zoutgehalte / zuurgraad**
-- Zoutgehalte van zee en oceaan is gemiddeld 35 gram per liter (5 theelepels?)
-- De gemiddelde zuurgraad van de oceanen was 8,2 gedaald naar 8,1 wegens oceaanverzuring
-
-**Functies**
-- Biodiversiteit: leven begon in de zee
-- Koolstofopslag: net zoals bossen kan de oceaan een hoeveelheid koolstof opslaan
-- Nutriëntencycli: plankton zorgt voor de grootste? productie
-- Economie: vissen vangen en verkopen
-
-**Voorbeelden**
-- Sardinetrek bij Zuid-Afrika: grootste predatorenconcentratie en de grootste migratie vergeleken van biomassa (VGM ter wereld)
-- Mosselen filteren liters water
-
-**Zones van water**
-- Zones of water (sea? is it specific to the sea?)
-- Low tide: kelp forest
-- Mid tide: mosselen
-- High tide: barnacles
-- Splash zone: limpets? tf is da
-
-### 5.3 Getijden, ijs en rivieren
-
-> [!info] Referenties
-> - [Getijde (waterbeweging) - Wikipedia](https://nl.wikipedia.org/wiki/Getijde_(waterbeweging))
-> - [Permafrost - Wikipedia](https://en.wikipedia.org/wiki/Permafrost)
-> - [Rivier - Wikipedia](https://nl.wikipedia.org/wiki/Rivier)
-
-[Eb en vloed(getijde) - Wikipedia](https://nl.wikipedia.org/wiki/Getijde_(waterbeweging))
-- Ontstaat door de aantrekkingskracht van de zon en de maan
-- Staan zon, maan en aarde op 1 lijn, dan krijg je een supervloed/Springtij
-- Kreden: ?
-
- [Permafrost - Wikipedia](https://en.wikipedia.org/wiki/Permafrost)
-- Vorst die blijft
-- Is nu helaas aan het smelten door de opwarming van de aarde
-- Daarbij komt methaan vrij
-
-**Rivieren**
-- Rivier dingen Nederland: ?
-- Verplaatsen slib (goed voor planten)
-
-### 5.4 Waterkwaliteit: zuurgraad en voedingsstoffen
-
-> [!info] Referenties
-> - [PH - Wikipedia](https://nl.wikipedia.org/wiki/PH)
-> - [Voedingsstof - Wikipedia](https://nl.wikipedia.org/wiki/Voedingsstof)
-> - [Chloor - Wikipedia](https://en.wikipedia.org/wiki/Chlorine)
-
-[Zuurgraad (pH)](https://nl.wikipedia.org/wiki/PH)
-- Een van de dingen waar de Kaderrichtlijn Water (KRW) naar kijkt
-- De pH-schaal loopt van 0 tot 14, 7 is neutraal water
-	- Onder 7 is zuur: veel H⁺ (waterstofionen)
-	- Boven 7 is basisch: veel OH⁻ (hydroxide-ionen)
-- pOH is hetzelfde als pH, maar dan voor OH⁻. pH + pOH = 14
-- pH van 6,5 tot 8 is normaal
-- Planten nemen voedingsstoffen op uit de bodem. Ze stoten daarbij H⁺ uit, waardoor de grond rond de wortels licht zuur wordt en voedingsstoffen makkelijker loskomen.
-- Positieve ionen zoals K⁺ worden uitgewisseld tegen H⁺ en zo opgenomen.
-
-[Voedingsstoffen - Wikipedia](https://nl.wikipedia.org/wiki/Voedingsstof)
-- Macro: nitraat (NO₃⁻), fosfaat (PO₄³⁻) en kalium (K⁺) (de N, P en K op kunstmestzakken)
-- Micros: voedingsstoffen die de plant maar in kleine hoeveelheden nodig heeft, zoals ijzer en zinc (waarom exact, moet nog terugzoeken)
-- Opgeloste zuurstof (O₂) is geen voedingsstof, maar well belangrijk voor de waterkwaliteit
-- Door stikstof groeien brandnetels, bramen en distels (stikstofminnende planten)
-
-[Chloor - Wikipedia](https://en.wikipedia.org/wiki/Chlorine)
-- Cl₂ (in water ook als chloride, Cl⁻)
-- Chloortest: 900 mg/L tot violet (check dit nog in je les)
-- Chloor is in het algemeen slecht voor de natuur
 
 ## 6. Kustgebieden
 
@@ -655,32 +706,7 @@ loofbossen zijn door ons aangeplant, wij hebben geen oerbos. groot gedeelte van 
 
 **Vogels:** [Zwarte specht \| Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/zwarte-specht) zijn vaak te bevinden in oude bossen; bron voor vogels:[Samen voor vogels en natuur \| Vogelbescherming](https://www.vogelbescherming.nl/)
 
-### 7.1 Herbivoren
-
-> [!info] Referenties: [Herbivoor - Wikipedia](https://nl.wikipedia.org/wiki/Herbivoor)
-
-Herbivoren zijn in 3 groepen te verdelen, op basis van wat ze eten:
-
-**Browsers**
-- Eten vooral bladeren, twijgen en knoppen van bomen en struiken
-- Voorbeelden:
-	- Eland
-	- Ree
-
-**Intermediate feeders**
-- Zitten tussen browsers en grazers in; eten zowel gras als blad
-- Wat ze eten verschilt per seizoen
-- Voorbeeld:
-	- Hert
-
-**Grazers**
-- Eten vooral gras en grasachtige planten
-- Voorbeelden:
-	- Steenbok
-	- Rund
-	- Paard
-
-### 7.2 Natuurtypes
+### 7.1 Natuurtypes
 
 > [!info] Referenties: [Natuurtype - Ecopedia](https://www.ecopedia.be/encyclopedie/natuurtype)
 
@@ -693,7 +719,7 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 
 [Natuurtype: Elzenbroekbos met Hop en Moerasspirea \| Ecopedia](https://www.ecopedia.be/natuurtypes/natuurtype-elzenbroekbos-met-hop-en-moerasspirea) herkenbaar aan: heel nat bos met zwarte elzen en planten zoals hop en moerasspirea
 
-### 7.3 Grasland
+## 8. Grasland
 
 > [!info]- Referenties:
 > -  [Grasland - Wikipedia](https://nl.wikipedia.org/wiki/Grasland)
@@ -753,7 +779,7 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 - Nat, vaak ook drassig, dus niet goed voor landbouw
 - Zonder onderhoud veel successie
 
-### 7.4 Cultuurgraslanden en natuurlijke graslanden
+### 8.1 Cultuurgraslanden en natuurlijke graslanden
 
 > [!info] Referenties
 > - [Grasland - Wikipedia](https://nl.wikipedia.org/wiki/Grasland)
@@ -779,7 +805,7 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 	- Droogte (te weinig regenval en te hoge verdamping)
 	- Rivierdalen (overstromingen en ijsvorming zijn niet goed voor boomgroei)
 
-### 7.5 Beemden
+### 8.2 Beemden
 
 > [!info]- Referenties
 > - [Veldbeemdgras - Ecopedia](https://www.ecopedia.be/planten/veldbeemdgras)
@@ -809,7 +835,7 @@ vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij ied
 - [Tureluur \| Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/tureluur)
 	- deze bingo bango roept zijn eigen naam
 
-## 8. Heide
+## 9. Heide
 
 > [!info] Referenties: [Droge heide (natuurdoeltype) - Wikipedia](https://nl.wikipedia.org/wiki/Droge_heide_(natuurdoeltype))
 
@@ -845,9 +871,7 @@ vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij ied
 	- Drosera rotundifolia
 	- Molinia caerulea
 
-[Roeland planten herkennen](<./roeland_planten_herkennen.md>)
-
-### 8.1 Plantenfamilies
+## 10. Plantenfamilies
 
 > [!info]- Referenties:
 > -  [Grassenfamilie - Wikipedia](https://nl.wikipedia.org/wiki/Grassenfamilie)
@@ -860,6 +884,8 @@ vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij ied
 > - [Composietenfamilie - Wikipedia](https://nl.wikipedia.org/wiki/Composietenfamilie)
 > - [Schermbloemenfamilie - Wikipedia](https://nl.wikipedia.org/wiki/Schermbloemenfamilie)
 > - [Anjerfamilie - Wikipedia](https://nl.wikipedia.org/wiki/Anjerfamilie)
+
+[Roeland planten herkennen](<./roeland_planten_herkennen.md>)
 
 **Grassen**
 - Pijpenstrootje
@@ -914,7 +940,7 @@ vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij ied
 	- 5 kroonbladen
 - Koekoeksbloem
 
-### 8.2 Herbarium opdracht/howto
+### 10.1 Herbarium opdracht/howto
 
 > [!info] Referenties: [Herbarium - Wikipedia](https://en.wikipedia.org/wiki/Herbarium)
 
@@ -929,7 +955,7 @@ vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij ied
 
 - [ ] juni 2027 moet herbarium af
 
-## 9. Wat zijn goede bronnen?
+## 11. Wat zijn goede bronnen?
 
 - [Wikipedia](https://www.wikipedia.org/) als referencer(niet als bron zelf)
 - [Home \| Ecopedia](https://www.ecopedia.be/) for ecobegrip
