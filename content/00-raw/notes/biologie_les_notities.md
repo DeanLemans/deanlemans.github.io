@@ -5,7 +5,7 @@ aliases:
   - biologie les notities
   - 01M2MGMVKJ5F1BF8AM149QD6FS
 created: 2026-09-16
-modified: 2026-12-04
+modified: 2026-12-08
 unlisted: false
 tags:
   - toegepaste_biologie
@@ -32,6 +32,8 @@ category: school
 > - hoe maak je een bodemprofiel?
 > - wat is verschil tussen soort en familie
 > - hoe leer ik intuitsie? (mensen leren dat af in de huidige maatschapij)
+> - 4 reiken is niet meer?
+> - wat is verschil tussen stambomen, rijken enzo?
 
 > [!NOTE] todo
 > - betere manier om deze notities te noteren
@@ -44,11 +46,86 @@ category: school
 > - [x] [mega note on scientific method](<./mega_note_on_scientific_method.md>) (should format / improve that so that i can create like my own template i can use for future research papers?)
 > - [x] KOOP HERBARIUM BOEK, STAAT IN TABS
 
-## Geologie = studie van de aarde
+# Raw notes
+
+ecologie
+- onderozken van alles gorne
+- hoe het leven samen leeft en hoe het elkaar beinvloed
+
+de aarde/gaia is ongeveer 4600000000 jaar oud(4.6 miljard jaar)
+
+evolutie theorie(darwin?)
+- noem voorbeelden: vis naar land, land naar zee (walrus)
+- veel bewijs dat dit waar is maar kans dat het onjuist is?
+
+succesie
+- climax ecosysteem
+- voorbeeld: kaal ->volgroeid bos
+
+beesten dat bossen tegenhouden
+- never
+- olifanten
+
+symbiotische relaties
+- paratisisme (koekoek)
+- comensalimes
+- mitualisme(anemoonvis, mycorrhiza)
+
+voorbeeld van verbossing? (bodem woord dieper per "stage", hoe "jonger" hoe minder abiotisch)
+1. (oioneerlaag)papaaver, klaver, gras, schimmels
+2. (struik)gras, paardebloem, nep aardbij
+3. (jongen bomen + struiken)druif, framboos
+4. (groote/oude bomen)durian, eik, appelboom
+
+| groen | planten |
+| ----- | ------- |
+| flora | boss    |
+
+```mermaid
+flowchart LR
+	subgraph dier["dierlijke cel"]
+		subgraph dier_membraan[membraan]
+			subgraph dier_cytoplasma[cythoplasma]
+				dier_kern((kern))
+			end
+		end
+	end
+```
+
+```mermaid
+flowchart LR
+	subgraph plant["plant cel"]
+		subgraph plant_celwand[celwand]
+			subgraph plant_celmembraan[celmembraam]
+				subgraph plant_cytoplasma[cytoplamsa]
+					plant_celkern((celkern))
+					plant_plastide((plastide))
+					plant_vacuole((vacuole))
+				end
+			end
+		end
+	end
+```
+
+```mermaid
+flowchart LR
+	subgraph schimmel["schimmel (cel?)"]
+		subgraph schimmel_wand[warnd]
+			subgraph schimmel_celmembraan[celmembraam]
+				subgraph schimmel_cytoplasma[cystoplamsma]
+					schimmel_kern((kern))
+					schimmel_vacuole((vacuote))
+				end
+			end
+		end
+	end
+```
+
+## 1. Geologie = studie van de aarde
 
 > docenten: Daan
 
-### Era, period en poche
+### 1.1 Era, period en poche
 
 geologie tijdschaal;
 ![228](<../../static_files/file-20261120103618565.png>)
@@ -71,7 +148,7 @@ meeste fosielen van mamoeten komen uit de noordzee
 - laage zeespiegel door het ijs
 - vorming van huidige nederlandse landschap(door bijvoorbeeld: water, ijs, wind, ETC)
 
-### Vorming fosiele brandstoffen
+### 1.2 Vorming fosiele brandstoffen
 
 vorming fosiele brandstoffen (process van miljoenen jaaren)
 1. plantmateriaal sterft
@@ -80,15 +157,15 @@ vorming fosiele brandstoffen (process van miljoenen jaaren)
 4. steenkool
 5. diamanten
 
-### Erosie
+### 1.3 Erosie
 
 zwerfstenen zijn 1 voorbeeld van consequentie erosie (to expand)
 
-### Sedimentatie
+### 1.4 Sedimentatie
 
 to expand
 
-### Grond en bodem
+### 1.5 Grond en bodem
 
 alle bodem is grond, maar grond is geen bodem
 
@@ -126,7 +203,7 @@ waarom groeit plant meestal beter op leemgrond dan op puur zand of zware klei?
 **mineralen**
 **organische stof**
 
-### Bodemleven
+### 1.6 Bodemleven
 
 > docent daan
 
@@ -202,17 +279,17 @@ bodemmonster nemen
 	- meetingen
 	- voorzichtig zijn anders verstoor je teveel
 
-## Biodiversiteit
+## 2. Biodiversiteit
 
 > [!info] Referenties: [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
 
-### Wat is biodiversiteit
+### 2.1 Wat is biodiversiteit
 
 > [!info] Referenties: [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
 
 Biodiversiteit is de variatie van populatie hoeveel flora en fauna. (moved to note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)) Nederland heeft een gematigd zeeklimaat.
 
-### Factoren die biodiversiteit beïnvloeden
+### 2.2 Factoren die biodiversiteit beïnvloeden
 
 > [!info] Referenties: [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
 
@@ -230,7 +307,7 @@ Er zijn 1500 soorten planten in Engeland en het regenwoud zit met 900 verschille
 	- Geen extremen
 	- IJstijd (omdat het planten meeneemt)
 
-### Biodiversiteit en economie
+### 2.3 Biodiversiteit en economie
 
 > [!info] Referenties
 > - [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
@@ -249,11 +326,11 @@ Een biodivers bos / gebied met veel soorten groeit sneller dan een monocultuur b
 > [!NOTE]- biodiversiteit mini kringloop
 > ![biodiversitiet opdracht](<./biodiversitiet opdracht.canvas>)
 
-## Evolutie
+## 3. Evolutie
 
 > [!info] Referenties: [Evolution - Wikipedia](https://en.wikipedia.org/wiki/Evolution)
 
-### Klimaat en aanpassing
+### 3.1 Klimaat en aanpassing
 
 > [!info] Referenties: [Evolution - Wikipedia](https://en.wikipedia.org/wiki/Evolution)
 
@@ -261,7 +338,7 @@ Klimaat is het weer over een period van 30 jaar.
 Flora en fauna moeten zich aanpassen om niet uit te sterven in een veranderend klimaat (andere optie is migreren naar een ander gebied).
 Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 
-### Mechanismen van evolutie
+### 3.2 Mechanismen van evolutie
 
 > [!info] Referenties
 > - [Evolutionary pressure - Wikipedia](https://en.wikipedia.org/wiki/Evolutionary_pressure)
@@ -303,7 +380,7 @@ Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 > ![246](<../../static_files/Pasted image 20260916093752.webp>)
 > ![138](<../../static_files/Pasted image 20260916094332.webp>)
 
-### Soortvorming en co-evolutie
+### 3.3 Soortvorming en co-evolutie
 
 > [!info] Referenties
 > - [Adaptive radiation - Wikipedia](https://en.wikipedia.org/wiki/Adaptive_radiation)
@@ -325,13 +402,13 @@ Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 [Convergente evolutie - Wikipedia](https://en.wikipedia.org/wiki/Convergent_evolution)
 - (moved to note [history doesnt decide shape, environment does](<./history_doesnt_decide_shape_environment_does.md>))
 
-## Ecosystemen en ecosysteemdiensten
+## 4. Ecosystemen en ecosysteemdiensten
 
 > [!info] Referenties
 > - [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
 > - [Ecosystem service - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem_service)
 
-### Basisbegrippen
+### 4.1 Basisbegrippen
 
 > [!info] Referenties: [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
 
@@ -351,7 +428,7 @@ Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 	- gist
 	- amoeben
 
-### Producenten, consumenten en reducenten
+### 4.2 Producenten, consumenten en reducenten
 
 > [!info] Referenties
 > - [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
@@ -388,7 +465,7 @@ Een organisme is autotroof als het zijn eigen voedsel maakt. Heterotroof is alle
 - Underground system of fungi boost other plant growth, [Mycelium - Wikipedia](https://en.wikipedia.org/wiki/Mycelium) network
 - Fungi cant produce their own food, they are mostly reducenten or symbiote to the root of plants (mycorrhiza-schimmels)
 
-### Natuurbeheer + ecosysteemdiensten
+### 4.3 Natuurbeheer + ecosysteemdiensten
 
 > [!info] Referenties: [Ecosystem service - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem_service)
 
@@ -410,13 +487,13 @@ Noord-Hollandse duingebied
 
 Zand filtert het water, + zorgt voor beter water, en bespaart geld
 
-## Water en oceanen
+## 5. Water en oceanen
 
 > [!info] Referenties
 > - [Waterkringloop - Wikipedia](https://nl.wikipedia.org/wiki/Waterkringloop)
 > - [Ocean - Wikipedia](https://en.wikipedia.org/wiki/Ocean)
 
-### Waterkringloop
+### 5.1 Waterkringloop
 
 > [!info] Referenties: [Waterkringloop - Wikipedia](https://nl.wikipedia.org/wiki/Waterkringloop)
 
@@ -434,7 +511,7 @@ Bijvoorbeeld:
 > [!NOTE] opdracht waterkringloop
 > [water in je leefomgeving](<./water in je leefomgeving.canvas>)
 
-### Oceanen en zeeën
+### 5.2 Oceanen en zeeën
 
 > [!info] Referenties: [Ocean - Wikipedia](https://en.wikipedia.org/wiki/Ocean)
 
@@ -462,7 +539,7 @@ De overige 29% is land. We weten minder van onze oceaan dan van de maan. Zee is 
 - High tide: barnacles
 - Splash zone: limpets? tf is da
 
-### Getijden, ijs en rivieren
+### 5.3 Getijden, ijs en rivieren
 
 > [!info] Referenties
 > - [Getijde (waterbeweging) - Wikipedia](https://nl.wikipedia.org/wiki/Getijde_(waterbeweging))
@@ -483,7 +560,7 @@ De overige 29% is land. We weten minder van onze oceaan dan van de maan. Zee is 
 - Rivier dingen Nederland: ?
 - Verplaatsen slib (goed voor planten)
 
-### Waterkwaliteit: zuurgraad en voedingsstoffen
+### 5.4 Waterkwaliteit: zuurgraad en voedingsstoffen
 
 > [!info] Referenties
 > - [PH - Wikipedia](https://nl.wikipedia.org/wiki/PH)
@@ -511,14 +588,14 @@ De overige 29% is land. We weten minder van onze oceaan dan van de maan. Zee is 
 - Chloortest: 900 mg/L tot violet (check dit nog in je les)
 - Chloor is in het algemeen slecht voor de natuur
 
-## Kustgebieden
+## 6. Kustgebieden
 
 > [!info] Referenties
 > - [Duin - Wikipedia](https://nl.wikipedia.org/wiki/Duin)
 > - [Estuarium - Wikipedia](https://nl.wikipedia.org/wiki/Estuarium)
 > - [Kwelders - Wikipedia](https://nl.wikipedia.org/wiki/Kwelder)
 
-### Duinen
+### 6.1 Duinen
 
 > [!info] Referenties: [Duin - Wikipedia](https://nl.wikipedia.org/wiki/Duin)
 
@@ -539,7 +616,7 @@ De planten houden het zand namelijk tegen, anders verplaatsen de duinen, en dat 
 	- Zomereik
 	- Els
 
-### Estuaria, kwelders en slikken
+### 6.2 Estuaria, kwelders en slikken
 
 > [!info] Referenties
 > - [Estuarium - Wikipedia](https://nl.wikipedia.org/wiki/Estuarium)
@@ -568,7 +645,7 @@ De planten houden het zand namelijk tegen, anders verplaatsen de duinen, en dat 
 - Veel ongewervelden
 - Zuurstofarm?
 
-## Bossen
+## 7. Bossen
 
 > [!info] Referenties
 > - [Bos - Wikipedia](https://nl.wikipedia.org/wiki/Bos)
@@ -578,7 +655,7 @@ loofbossen zijn door ons aangeplant, wij hebben geen oerbos. groot gedeelte van 
 
 **Vogels:** [Zwarte specht \| Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/zwarte-specht) zijn vaak te bevinden in oude bossen; bron voor vogels:[Samen voor vogels en natuur \| Vogelbescherming](https://www.vogelbescherming.nl/)
 
-### Herbivoren
+### 7.1 Herbivoren
 
 > [!info] Referenties: [Herbivoor - Wikipedia](https://nl.wikipedia.org/wiki/Herbivoor)
 
@@ -603,7 +680,7 @@ Herbivoren zijn in 3 groepen te verdelen, op basis van wat ze eten:
 	- Rund
 	- Paard
 
-### Natuurtypes
+### 7.2 Natuurtypes
 
 > [!info] Referenties: [Natuurtype - Ecopedia](https://www.ecopedia.be/encyclopedie/natuurtype)
 
@@ -616,7 +693,7 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 
 [Natuurtype: Elzenbroekbos met Hop en Moerasspirea \| Ecopedia](https://www.ecopedia.be/natuurtypes/natuurtype-elzenbroekbos-met-hop-en-moerasspirea) herkenbaar aan: heel nat bos met zwarte elzen en planten zoals hop en moerasspirea
 
-### Grasland
+### 7.3 Grasland
 
 > [!info]- Referenties:
 > -  [Grasland - Wikipedia](https://nl.wikipedia.org/wiki/Grasland)
@@ -676,7 +753,7 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 - Nat, vaak ook drassig, dus niet goed voor landbouw
 - Zonder onderhoud veel successie
 
-### Cultuurgraslanden en natuurlijke graslanden
+### 7.4 Cultuurgraslanden en natuurlijke graslanden
 
 > [!info] Referenties
 > - [Grasland - Wikipedia](https://nl.wikipedia.org/wiki/Grasland)
@@ -702,7 +779,7 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 	- Droogte (te weinig regenval en te hoge verdamping)
 	- Rivierdalen (overstromingen en ijsvorming zijn niet goed voor boomgroei)
 
-### Beemden
+### 7.5 Beemden
 
 > [!info]- Referenties
 > - [Veldbeemdgras - Ecopedia](https://www.ecopedia.be/planten/veldbeemdgras)
@@ -732,7 +809,7 @@ vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij ied
 - [Tureluur \| Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/tureluur)
 	- deze bingo bango roept zijn eigen naam
 
-## Heide
+## 8. Heide
 
 > [!info] Referenties: [Droge heide (natuurdoeltype) - Wikipedia](https://nl.wikipedia.org/wiki/Droge_heide_(natuurdoeltype))
 
@@ -770,7 +847,7 @@ vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij ied
 
 [Roeland planten herkennen](<./roeland_planten_herkennen.md>)
 
-### Plantenfamilies
+### 8.1 Plantenfamilies
 
 > [!info]- Referenties:
 > -  [Grassenfamilie - Wikipedia](https://nl.wikipedia.org/wiki/Grassenfamilie)
@@ -837,7 +914,7 @@ vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij ied
 	- 5 kroonbladen
 - Koekoeksbloem
 
-### Herbarium opdracht/howto
+### 8.2 Herbarium opdracht/howto
 
 > [!info] Referenties: [Herbarium - Wikipedia](https://en.wikipedia.org/wiki/Herbarium)
 
@@ -852,7 +929,7 @@ vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij ied
 
 - [ ] juni 2027 moet herbarium af
 
-## Wat zijn goede bronnen?
+## 9. Wat zijn goede bronnen?
 
 - [Wikipedia](https://www.wikipedia.org/) als referencer(niet als bron zelf)
 - [Home \| Ecopedia](https://www.ecopedia.be/) for ecobegrip
