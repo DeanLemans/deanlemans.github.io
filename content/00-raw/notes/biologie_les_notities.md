@@ -52,60 +52,41 @@ category: school
 > - [x] [mega note on scientific method](<./mega_note_on_scientific_method.md>) (should format / improve that so that i can create like my own template i can use for future research papers?)
 > - [x] KOOP HERBARIUM BOEK, STAAT IN TABS
 
-# Raw notes
-
-
 [some rules that generally apply for projects for teamates and such](<./some rules that generally apply for projects for teamates and such.md>)
 
-stambomen
-- eukarya
-- animalia
-- mannilia
-- primaten
-- mensachtigen
-- homo
-	- homo sapiens supiens
+## 1. Ecosystemen en ecosysteemdiensten
 
-evolutionair verwantschap
-- studie van verschil tussen 2 of meerdere stambomen
+> [!info] Referenties
+> - [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
+> - [Ecosystem service - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem_service)
 
-morfologie
-- studie van vorm van orginismen
+### 1.1 Basisbegrippen
 
-[onderhoud canvas school ding](<../../onderhoud canvas school ding.canvas>)
+> [!info] Referenties: [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
 
 ecologie
 - onderozken van alles gorne
 - hoe het leven samen leeft en hoe het elkaar beinvloed
 
-de aarde/gaia is ongeveer 4600000000 jaar oud(4.6 miljard jaar)
-
-evolutie theorie(darwin?)
-- noem voorbeelden: vis naar land, land naar zee (walrus)
-- veel bewijs dat dit waar is maar kans dat het onjuist is?
-
-succesie
-- climax ecosysteem
-- voorbeeld: kaal ->volgroeid bos
-
-beesten dat bossen tegenhouden
-- never
-- olifanten
-
-symbiotische relaties
-- paratisisme (koekoek)
-- comensalimes
-- mitualisme(anemoonvis, mycorrhiza)
-
-voorbeeld van verbossing? (bodem woord dieper per "stage", hoe "jonger" hoe minder abiotisch)
-1. (oioneerlaag)papaaver, klaver, gras, schimmels
-2. (struik)gras, paardebloem, nep aardbij
-3. (jongen bomen + struiken)druif, framboos
-4. (groote/oude bomen)durian, eik, appelboom
-
 | groen | planten |
 | ----- | ------- |
 | flora | boss    |
+
+**Biotisch en abiotisch**
+- [Biotisch](https://nl.wikipedia.org/wiki/Biotische_factor): alles wat levend is
+-  [Abiotisch](https://nl.wikipedia.org/wiki/Abiotische_factor): alles wat geen leven heeft, wat niet organisch is
+	- Dus niet de biotische dingen
+
+**Ecosysteem**
+- (moved to note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>))
+- Organismen en hun omgeving wisselen stoffen en energie uit
+- Een ecosysteem is de functionele eenheid binnen een gebied van natuur
+
+ [Eukaryoten](https://en.wikipedia.org/wiki/Eukaryote)
+- organismen met een celkern en organellen
+- meestal meercellig maar soms niet bijvoorbeeld
+	- gist
+	- amoeben
 
 ```mermaid
 flowchart LR
@@ -146,32 +127,6 @@ flowchart LR
 		end
 	end
 ```
-
-## 1. Ecosystemen en ecosysteemdiensten
-
-> [!info] Referenties
-> - [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
-> - [Ecosystem service - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem_service)
-
-### 1.1 Basisbegrippen
-
-> [!info] Referenties: [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
-
-**Biotisch en abiotisch**
-- [Biotisch](https://nl.wikipedia.org/wiki/Biotische_factor): alles wat levend is
--  [Abiotisch](https://nl.wikipedia.org/wiki/Abiotische_factor): alles wat geen leven heeft, wat niet organisch is
-	- Dus niet de biotische dingen
-
-**Ecosysteem**
-- (moved to note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>))
-- Organismen en hun omgeving wisselen stoffen en energie uit
-- Een ecosysteem is de functionele eenheid binnen een gebied van natuur
-
- [Eukaryoten](https://en.wikipedia.org/wiki/Eukaryote)
-- organismen met een celkern en organellen
-- meestal meercellig maar soms niet bijvoorbeeld
-	- gist
-	- amoeben
 
 ### 1.2 Producenten, consumenten en reducenten
 
@@ -241,6 +196,8 @@ Herbivoren zijn in 3 groepen te verdelen, op basis van wat ze eten:
 
 **Natuurbeheer:** natuur bijhouden; (oved to note [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>))
 
+[onderhoud canvas school ding](<../../onderhoud canvas school ding.canvas>)
+
 opdracht
 
 Noord-Hollandse duingebied
@@ -262,6 +219,8 @@ Zand filtert het water, + zorgt voor beter water, en bespaart geld
 > docenten: Daan
 
 ### 2.1 Era, period en poche
+
+de aarde/gaia is ongeveer 4600000000 jaar oud(4.6 miljard jaar)
 
 geologie tijdschaal;
 ![228](<../../static_files/file-20261120103618565.png>)
@@ -567,6 +526,25 @@ Een biodivers bos / gebied met veel soorten groeit sneller dan een monocultuur b
 
 > [!info] Referenties: [Evolution - Wikipedia](https://en.wikipedia.org/wiki/Evolution)
 
+evolutie theorie(darwin?)
+- noem voorbeelden: vis naar land, land naar zee (walrus)
+- veel bewijs dat dit waar is maar kans dat het onjuist is?
+
+stambomen
+- eukarya
+- animalia
+- mannilia
+- primaten
+- mensachtigen
+- homo
+	- homo sapiens supiens
+
+evolutionair verwantschap
+- studie van verschil tussen 2 of meerdere stambomen
+
+morfologie
+- studie van vorm van orginismen
+
 ### 5.1 Klimaat en aanpassing
 
 > [!info] Referenties: [Evolution - Wikipedia](https://en.wikipedia.org/wiki/Evolution)
@@ -632,6 +610,11 @@ Klimaatverandering zorgt dat soorten zich aanpassen aan het klimaat.
 - 2 of meer soorten doen selectiedruk op elkaar uit
 - Verandering bij de ene soort zorgt voor een verandering bij de andere soort
 - Moet concurrentie zijn, want door concurentie(bedoel ik: predatie, parasitisme en mutualisme) gaan sommige flora en fauna samenwerken
+
+symbiotische relaties
+- paratisisme (koekoek)
+- comensalimes
+- mitualisme(anemoonvis, mycorrhiza)
 
 [Divergente evolutie - Wikipedia](https://en.wikipedia.org/wiki/Divergent_evolution)
 - (moved to note [history doesnt decide shape, environment does](<./history_doesnt_decide_shape_environment_does.md>))
@@ -705,6 +688,20 @@ De planten houden het zand namelijk tegen, anders verplaatsen de duinen, en dat 
 loofbossen zijn door ons aangeplant, wij hebben geen oerbos. groot gedeelte van Nederlandse bossen bestaat uit loofbomen. bijna geen inheemse soorten in Nederland worden rood in de herfst
 
 **Vogels:** [Zwarte specht \| Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/zwarte-specht) zijn vaak te bevinden in oude bossen; bron voor vogels:[Samen voor vogels en natuur \| Vogelbescherming](https://www.vogelbescherming.nl/)
+
+succesie
+- climax ecosysteem
+- voorbeeld: kaal ->volgroeid bos
+
+voorbeeld van verbossing? (bodem woord dieper per "stage", hoe "jonger" hoe minder abiotisch)
+1. (oioneerlaag)papaaver, klaver, gras, schimmels
+2. (struik)gras, paardebloem, nep aardbij
+3. (jongen bomen + struiken)druif, framboos
+4. (groote/oude bomen)durian, eik, appelboom
+
+beesten dat bossen tegenhouden
+- never
+- olifanten
 
 ### 7.1 Natuurtypes
 
