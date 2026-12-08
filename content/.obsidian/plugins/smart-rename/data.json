@@ -10,5 +10,7 @@
   "shouldStoreInvalidTitle": true,
   "shouldSupportNonMarkdownFiles": true,
   "shouldUpdateFirstHeader": false,
-  "shouldUpdateTitleKey": false
+  "shouldUpdateOnlyMatchingTitle": true,
+  "shouldUpdateTitleKey": false,
+  "titleKey": "title"
 }

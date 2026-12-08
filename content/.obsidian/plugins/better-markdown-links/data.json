@@ -21,6 +21,7 @@
   "shouldResolveGitHubHeadingAnchors": true,
   "shouldResolveLinksStrictly": false,
   "shouldResolveLinksViaAliases": true,
+  "shouldResolveUniqueNamesWhenStrict": false,
   "shouldTreatFrontmatterMarkdownLinksAsLinksInBases": true,
   "shouldUseAngleBrackets": true,
   "shouldUseGitHubHeadingAnchors": false,

@@ -1,5 +1,5 @@
 {
-  "version": "4.3.0",
+  "version": "4.4.2",
   "templates": {
     "common": {
       "main": "title",
@@ -34,13 +34,15 @@
     "explorer": {
       "enabled": true,
       "sort": true,
+      "folderTitles": false,
+      "indexNoteName": "index.md",
       "templates": {
         "main": "title",
         "fallback": ""
       }
     },
     "tab": {
-      "enabled": false,
+      "enabled": true,
       "templates": {
         "main": "",
         "fallback": ""
@@ -90,21 +92,21 @@
       }
     },
     "canvas": {
-      "enabled": false,
+      "enabled": true,
       "templates": {
         "main": "",
         "fallback": ""
       }
     },
     "backlink": {
-      "enabled": false,
+      "enabled": true,
       "templates": {
         "main": "",
         "fallback": ""
       }
     },
     "windowFrame": {
-      "enabled": false,
+      "enabled": true,
       "templates": {
         "main": "",
         "fallback": ""

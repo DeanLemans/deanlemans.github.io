@@ -25,7 +25,7 @@
   "newFileFolderPath": "00-raw/notes",
   "strictLineBreaks": true,
   "userIgnoreFilters": [
-    "Plugin data/",
-    "@Plugin sync data (DO NOT REMOVE)/"
+    "@Plugin sync data (DO NOT REMOVE)/",
+    "Plugin data/obsidian-custom-attachment-location/"
   ]
 }
