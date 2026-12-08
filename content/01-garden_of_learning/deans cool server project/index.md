@@ -35,11 +35,11 @@ description: turning my shit leftover pc into a minecraft + small internet + hom
 
 ```mermaid
 flowchart LR
-	strangers["strangers: friends + visitors + strangers"] -->|"public ip, port forward"| relay["relay, openbsd"]
-	relay -->|yggdrasil| server["server, guix"]
-	server -->|"btrbk over yggdrasil"| relay
+	players["minecraft: friends + strangers"] -->|"public ip, router forwards 25565 + 19132"| server["server, guix"]
+	visitors["site visitors"] -->|"yggdrasil, tor, i2p, gnunet"| server
 	pc["main pc"] -->|"yggdrasil, tor as backup"| server
 	phone -->|"yggdrasil / onion"| server
+	server -.->|"later: btrbk over yggdrasil"| relay["relay, openbsd, not yet"]
 ```
 
 ### Server spec
@@ -159,9 +159,11 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-	snap["btrbk: local snapshots"] --> send["own script: btrfs send | age | ssh"]
-	send -->|yggdrasil| relay["relay, never sees plaintext"]
-	relay -.->|"server dies"| pc["main pc, same age key"]
+	snap["btrbk: local snapshots"] --> send["backup.sh: btrfs send | zstd | age"]
+	send --> local["/var/backups, last 3"]
+	local -->|"scp by hand"| pc["main pc, same age key"]
+	local -.->|"later: yggdrasil"| relay["relay, never sees plaintext"]
+	relay -.->|"server dies"| pc
 ```
 
 > [!question] still open
@@ -225,14 +227,21 @@ must be usable via
 
 ### Site on every FUCKING protocol
 
-whole site = obsidian md (this vault). pandoc + sh + awk -> semantic html (microformats + ARIA) -> sh + awk -> gemtext + gophermap + nex ETC. quartz stays on github pages, server gets semantic html (no js).
+whole site = obsidian md (this vault). sh + awk + lowdown -> semantic html (microformats + ARIA + json-ld) + gemtext -> awk -> gophermap, sh serves nex ETC from the gemtext. quartz stays on github pages, server gets semantic html (js only for the graph).
 
 ```mermaid
 flowchart LR
 	md["obsidian md"] --> quartz --> pages["github pages"]
-	md --> pandoc["pandoc + sh + awk"] --> html["semantic html, microformats + ARIA"]
-	html --> converter["sh + awk"]
-	converter --> gemtext & gophermap & nex & etc["ETC"]
+	md -->|"site-update: git pull"| awk["awk: frontmatter, links, embeds, bases"]
+	canvas["json canvas"] -->|"jq + awk"| html
+	awk --> lowdown
+	lowdown --> html["semantic html, microformats + ARIA + json-ld"]
+	lowdown --> gemtext --> gophermap["gophermap (awk)"]
+	mermaid["mermaid"] -->|"awk + graphviz"| html
+	html --> lychee["lychee: link check"] --> rsync["rsync to /srv/site"]
+	gemtext & gophermap --> rsync
+	rsync --> servers["quark, gmid, geomyidae, sh for finger + nex ETC"]
+	rsync --> gnunet
 ```
 
 - [ ] quark (suckless): http, no tls, `80`
