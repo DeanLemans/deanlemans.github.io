@@ -5,7 +5,7 @@ aliases:
   - biologie les notities
   - 01M2MGMVKJ5F1BF8AM149QD6FS
 created: 2026-09-16
-modified: 2026-12-09
+modified: 2026-12-10
 unlisted: false
 tags:
   - toegepaste_biologie
@@ -27,6 +27,9 @@ category: school
 > - [Ecosystems compensate for removed components but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)
 > - [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>)
 > - [Geen enkele soort kan domineren, waardoor er ruimte blijft voor veel soorten](<./geen_enkele_soort_kan_domineren_waardoor_er_ruimte_blijft_voor_veel_soorten.md>)
+> - [Menselijke aanpassing is te breed en diep voor de rest van de natuur](<./menselijke_aanpassing_is_te_breed_en_diep_voor_de_rest_van_de_natuur.md>)
+> - [Voedselarme gebieden hebben meestal een hogere biodiversiteit](<./voedselarme_gebieden_hebben_meestal_een_hogere_biodiversiteit.md>)
+> - [Zonder chaos geen nieuwe creatie](<./zonder_chaos_geen_nieuwe_creatie.md>)
 
 > [!NOTE] vraagen om te stellen
 > - welke tijdperiode zitten we?
@@ -82,7 +85,7 @@ what is green blue urban planning?
 - blue
 - probb more
 
-there is a corralation between human development(species wise) and the lessening of biodiversity
+(moved to note [Menselijke aanpassing is te breed en diep voor de rest van de natuur](<./menselijke_aanpassing_is_te_breed_en_diep_voor_de_rest_van_de_natuur.md>))
 
 > think global act local
 
@@ -363,7 +366,7 @@ wat is er belangrijker
 	- maar andersom kan ook, sommige soorten zijn ook tuurlijk weer het water ingetrokken(walvis enzo)
 
 alles wat natuurlijk is op aarde is een cyclus
-zonder chaos geen niuewe creatie
+(moved to note [Zonder chaos geen nieuwe creatie](<./zonder_chaos_geen_nieuwe_creatie.md>))
 actie en reactie
 
 opruimdiensten
@@ -527,8 +530,7 @@ Biodiversiteit is de variatie van populatie hoeveel flora en fauna. (moved to no
 
 Er zijn 1500 soorten planten in Engeland en het regenwoud zit met 900 verschillende planten. Regenwoud en droog grasland hebben de meeste biodiversiteit. Ze hebben allebei weinig voedingswaarde.
 
-- Voedselarme gebieden hebben meestal een hogere biodiversiteit
-- Hoe meer voedselarm, is meestal hoeveel meer diversiteit er is (niet alleen groene biodiversiteit)
+- (moved to note [Voedselarme gebieden hebben meestal een hogere biodiversiteit](<./voedselarme_gebieden_hebben_meestal_een_hogere_biodiversiteit.md>))
 - 60% van de biodiversiteit komt van/door/in de bodem
 - (moved to note [Geen enkele soort kan domineren, waardoor er ruimte blijft voor veel soorten](<./geen_enkele_soort_kan_domineren_waardoor_er_ruimte_blijft_voor_veel_soorten.md>))
 
@@ -670,7 +672,7 @@ symbiotische relaties
 > [!info] Referenties: [Duin - Wikipedia](https://nl.wikipedia.org/wiki/Duin)
 
 Zand wordt onder andere aangevoerd door de zee. Zonder planten, (meestal soorten gras) gaan de duinen lopen.
-De planten houden het zand namelijk tegen, anders verplaatsen de duinen, en dat willen wij als mens niet. ookal is dit een natuurlijk process, (het conflict tussen menselijke aanpassing en natuurlijke beweginging, waar het eigelijk op komt = mensen zijn natuurlijk natuur, maar doordat de mensenlijke aanpassing zo breed en diep is, kunnen de andere natuurlijke proccen?flora/fauna? zich niet goed aanpassen en verzwakken en kans dat ze uitsterver is grooter. dit probeeren sommige mense (meestal met intresse naar groene, maar kunnen ook mensen zijn met lang termijn/egoische intress) probeeren dat te veranderen, nederland is daar heel idealistsich in. dit komt terug op duinen, want het is natuurlijk dat ze zich verplaatsen, maar mensen willen dit niet door dit wat ik net heb uitgeled, maar de redens die gegeven worden zijn infrastructuur, land, vervoer, ETC)
+De planten houden het zand namelijk tegen, anders verplaatsen de duinen, en dat willen wij als mens niet. ookal is dit een natuurlijk process, (moved to note [Menselijke aanpassing is te breed en diep voor de rest van de natuur](<./menselijke_aanpassing_is_te_breed_en_diep_voor_de_rest_van_de_natuur.md>))
 
 **Pioniersoorten/planten van duinen**
 - Ammophila arenaria (helmgras)
@@ -721,7 +723,7 @@ De planten houden het zand namelijk tegen, anders verplaatsen de duinen, en dat 
 > - [Bos - Wikipedia](https://nl.wikipedia.org/wiki/Bos)
 > - [Vogelbescherming Nederland](https://www.vogelbescherming.nl/)
 
-loofbossen zijn door ons aangeplant, wij hebben geen oerbos. groot gedeelte van Nederlandse bossen bestaat uit loofbomen. bijna geen inheemse soorten in Nederland worden rood in de herfst
+loofbossen zijn door ons aangeplant, nederland heeft geen oerbos. groot gedeelte van Nederlandse bossen bestaat uit loofbomen. bijna geen inheemse soorten in Nederland worden rood in de herfst
 
 **Vogels:** [Zwarte specht \| Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/zwarte-specht) zijn vaak te bevinden in oude bossen; bron voor vogels:[Samen voor vogels en natuur \| Vogelbescherming](https://www.vogelbescherming.nl/)
 

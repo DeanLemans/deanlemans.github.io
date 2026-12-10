@@ -1,7 +1,7 @@
 ---
 title: Toegepaste biologie stage dingen
 created: 2026-11-26
-modified: 2026-12-03
+modified: 2026-12-10
 unlisted: false
 tags:
   - toegepaste_biologie
@@ -14,10 +14,16 @@ category: school
 
 bpv shi enzo
 
-[Stage: Onderzoeker leefomgeving bij IVN Noord Brabant in ...](https://stagemarkt.nl/stages/onderzoeker-leefomgeving_9e0ed691-cfd7-49f9-abcf-0be4f397b264-25581?crebocode=25581&plaatsPostcode=Uden&opleidingsniveau=4&straal=75&locatieType=Plaats)
-[Stage: Onderzoeker leefomgeving bij RAVON in Nijmegen](https://stagemarkt.nl/stages/onderzoeker-leefomgeving_3f9d662c-0fe5-4abf-9c51-c3a6db2c2a70-25581?crebocode=25581&plaatsPostcode=Uden&opleidingsniveau=4&straal=75&locatieType=Plaats)
-[Stage: Onderzoeker leefomgeving bij Aelmans Milieu Asten ...](https://stagemarkt.nl/stages/onderzoeker-leefomgeving_b5fe6729-5430-49cd-b9ec-bff62d120ff9-25581?crebocode=25581&plaatsPostcode=Uden&opleidingsniveau=4&straal=75&locatieType=Plaats)
-[Stage: Onderzoeker leefomgeving bij Alltech Coppens Aqua ...](https://stagemarkt.nl/stages/onderzoeker-leefomgeving_9165f677-609a-4198-9a52-9e86e8584d47-25581?crebocode=25581&plaatsPostcode=Uden&opleidingsniveau=4&straal=75&locatieType=Plaats)
+voorkeur
+- [Stage: Onderzoeker leefomgeving bij Hill's Pet Nutrition ...](https://stagemarkt.nl/stages/onderzoeker-leefomgeving_7b5d4ee2-04ba-4569-baa8-9eba7e5b6bb7-25581?crebocode=25581&plaatsPostcode=Uden&opleidingsniveau=4&straal=75&locatieType=Plaats)
+- [Stage: Onderzoeker leefomgeving bij De Ommuurde Tuin in R...](https://stagemarkt.nl/stages/onderzoeker-leefomgeving_bb779b4c-3660-4bc4-8ba1-2abaac22ec54-25581?crebocode=25581&plaatsPostcode=Uden&opleidingsniveau=4&straal=75&locatieType=Plaats)
+- [Stage: Onderzoeker leefomgeving bij Bodemflex in Vught](https://stagemarkt.nl/stages/onderzoeker-leefomgeving_981ffb7a-54d3-429a-a452-2fb4a174ddfa-25581?crebocode=25581&plaatsPostcode=Uden&opleidingsniveau=4&straal=75&locatieType=Plaats)
+
+kan ook
+- [Stage: Onderzoeker leefomgeving bij IVN Noord Brabant in ...](https://stagemarkt.nl/stages/onderzoeker-leefomgeving_9e0ed691-cfd7-49f9-abcf-0be4f397b264-25581?crebocode=25581&plaatsPostcode=Uden&opleidingsniveau=4&straal=75&locatieType=Plaats)
+- [Stage: Onderzoeker leefomgeving bij RAVON in Nijmegen](https://stagemarkt.nl/stages/onderzoeker-leefomgeving_3f9d662c-0fe5-4abf-9c51-c3a6db2c2a70-25581?crebocode=25581&plaatsPostcode=Uden&opleidingsniveau=4&straal=75&locatieType=Plaats)
+- [Stage: Onderzoeker leefomgeving bij Aelmans Milieu Asten ...](https://stagemarkt.nl/stages/onderzoeker-leefomgeving_b5fe6729-5430-49cd-b9ec-bff62d120ff9-25581?crebocode=25581&plaatsPostcode=Uden&opleidingsniveau=4&straal=75&locatieType=Plaats)
+- [Stage: Onderzoeker leefomgeving bij Alltech Coppens Aqua ...](https://stagemarkt.nl/stages/onderzoeker-leefomgeving_9165f677-609a-4198-9a52-9e86e8584d47-25581?crebocode=25581&plaatsPostcode=Uden&opleidingsniveau=4&straal=75&locatieType=Plaats)
 
 [CV/portofolio](<../../static_files/Dean-Lemans-Cv-pdfa4.pdf>) V1
 
@@ -87,16 +93,38 @@ Met vriendelijke groet,
 
 Beste heer/mevrouw [Achternaam],
 
-Mijn naam is Dean Lemans, 19 jaar oud, en studeer aan Yuverta mbo Tilburg. Voor de BOL-opleiding Toegepaste Biologie / Leefomgevingonderzoeker (mbo niveau 4, leerjaar 1) is een leerbedrijf nodig voor een stageperiode van 10 weken, met werkweken van 5 dagen per week.
+Mijn naam is Dean Lemans, ik ben 19 jaar oud, en studeer aan Yuverta mbo Tilburg. Voor de BOL opleiding Toegepaste Biologie / Leefomgevingonderzoeker (mbo niveau 4, leerjaar 1) is een leerbedrijf nodig voor een stageperiode van 10 weken, met werkweken van 5 dagen per week.
 
-Via Stagemarkt is te lezen dat [Bedrijfsnaam] groen onderzoek verricht. Dat spreekt aan, met name planten(groei), algemeen groen en voornamelijk onderzoek. [Bedrijfsnaam] is interessant omdat verschillende werkzaamheden aansluiten bij de interesses. Daardoor is ontwikkeling in deze richtingen mogelijk.
+Via Stagemarkt heb ik gelezen [Bedrijf] groen onderzoek verricht. Dat spreekt aan, met name planten(groei), algemeen groen, en voornamelijk onderzoek. [Bedrijf] is interessant omdat verschillende werkzaamheden aansluiten bij de interesses. daardoor kan ik mij in de richtingen ontwikkelen.
 
-Enkele jaren ervaring is opgedaan in algemeen groen. In het verleden is gestart met de opleiding Software Development (mbo 4), maar deze is niet afgerond. Tijdens SD is in weekenden en vakanties in tuinonderhoud gewerkt. Inmiddels wordt al twee jaar als tuinman gewerkt. Nu is de wens om zich verder te verdiepen en te studeren in (groen) onderzoek. Sterke punten zijn zelfstandigheid, leergierigheid, nauwkeurigheid, verantwoordelijkheidsgevoel en samenwerkingsgerichtheid.
+ik heb al een paar jaar ervaring in algemeen groen. In het verleden was ik gestart met de opleiding Software Development (mbo 4), maar deze is niet afgerond. Tijdens SD heb ik in weekenden en vakanties in tuinonderhoud gewerkt. Ik werk nu al twee jaar als tuinman. Nu wil ik mij verder verdiepen en te studeren in (groen) onderzoek. Sterke punten zijn zelfstandigheid, leergierigheid, nauwkeurigheid(en tuurlijk vragen blijven stellen).
 
-Graag zou een gesprek en/of meeloopdag worden aangevraagd om de wederzijdse aansluiting te ontdekken. Het cv is bijgevoegd.
+Graag zou ik een kennismakings gesprek willen vragen, zodat ik kan ontdekken of [bedrijf] bij mij past en ik bij jullie.
+
+mijn CV staat in de bijlage
 
 Met vriendelijke groet,
 
-Dean Lemans
+[Dean Lemans](https://deanlemans.github.io/)
 06-45477170
-[Link naar portfolio/LinkedIn]
+
+---
+
+**Onderwerp:** Sollicitatie stageplaats groen onderzoek – Dean Lemans
+
+Beste heer/mevrouw [Achternaam],
+
+Mijn naam is Dean Lemans, ik ben 19 jaar oud, en studeer aan Yuverta mbo Tilburg. Voor de BOL opleiding Toegepaste Biologie / Leefomgevingonderzoeker (mbo niveau 4, leerjaar 1) is een leerbedrijf nodig voor een stageperiode van 10 weken, met werkweken van 5 dagen per week.
+
+Via Stagemarkt heb ik gelezen [Bedrijf] groen onderzoek verricht. Dat spreekt aan, met name planten(groei), algemeen groen, en voornamelijk onderzoek. [Bedrijf] is interessant omdat verschillende werkzaamheden aansluiten bij de interesses. daardoor kan ik mij in de richtingen ontwikkelen.
+
+ik heb al een paar jaar ervaring in algemeen groen. In het verleden was ik gestart met de opleiding Software Development (mbo 4), maar deze is niet afgerond. Tijdens SD heb ik in weekenden en vakanties in tuinonderhoud gewerkt. Ik werk nu al twee jaar als tuinman. Nu wil ik mij verder verdiepen en te studeren in (groen) onderzoek. Sterke punten zijn zelfstandigheid, leergierigheid, nauwkeurigheid(en tuurlijk vragen blijven stellen).
+
+Graag zou ik een kennismakings gesprek willen vragen, zodat ik kan ontdekken of [bedrijf] bij mij past en ik bij jullie.
+
+mijn CV staat in de bijlage
+
+Met vriendelijke groet,
+
+[Dean Lemans](https://deanlemans.github.io/)
+06-45477170
