@@ -4,7 +4,7 @@ aliases:
   - Vanlife research
   - Deans Vanlife Research
 created: 2026-03-17
-modified: 2026-12-03
+modified: 2026-12-09
 unlisted: false
 tags:
   - vanlife
@@ -91,3 +91,6 @@ Instead of still officially living with my parents, should probb instead conside
 - Legal:
 	watch out for legal bullshit from the government, keep up to date with relevant laws.
 	get legal advice, cunsult lawyer or smth
+
+
+#

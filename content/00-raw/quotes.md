@@ -3,7 +3,7 @@ title: Quotes
 aliases:
   - quotes
 created: 2026-02-02
-modified: 2026-12-03
+modified: 2026-12-09
 unlisted: false
 tags:
   - dreamy
@@ -169,6 +169,12 @@ knife the way the busy man showed her, and then she pushes as hard as she can. T
 > Is imagination (eventually) limitless, if it is, then we should be able to right?
 
 > Silence is holy. It draws people together because only those who are comfortable with each other can sit without speaking. This is the great paradox."
+
+> "I struggle to survive in the mortal world, I came to life and I joined the world. I lived my own life, I lived according to my own feelings, even if the waves toss me up and down, sending me to the border of death, I will never grieve, lament, fear, or worry; I will savor these flavor thoroughly, I will still laugh crazily until the end.
+>
+> I am true to my nature.
+>
+> I am a true person!"
 
 > that unease you feel, that hate you feel to those?, that is your subconsisous screaming to you "i see myself in this! i hate this! so i need to resolve this!"
 

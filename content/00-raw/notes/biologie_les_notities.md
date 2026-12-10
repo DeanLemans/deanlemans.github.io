@@ -5,7 +5,7 @@ aliases:
   - biologie les notities
   - 01M2MGMVKJ5F1BF8AM149QD6FS
 created: 2026-09-16
-modified: 2026-12-08
+modified: 2026-12-09
 unlisted: false
 tags:
   - toegepaste_biologie
@@ -39,6 +39,8 @@ category: school
 > - hoe leer ik intuitsie? (mensen leren dat af in de huidige maatschapij)
 > - 4 reiken is niet meer?
 > - wat is verschil tussen stambomen, rijken enzo?
+> - architecten vs stedenbouwkundigen? is het verschil dat het 2de technischer is?
+> - groene daken vs groene gevels?(if comparing the best of both, with same conditions? perhaps practicality)
 
 > [!NOTE] todo
 > - betere manier om deze notities te noteren
@@ -54,13 +56,47 @@ category: school
 
 [some rules that generally apply for projects for teamates and such](<./some rules that generally apply for projects for teamates and such.md>)
 
+# Raw notes
+
+water conducteerd hitte slechter/kost meer energie kwa opwarmen vergeleken met lucht
+
+albedo is verhouding van hoeveelheid gereflecteerde straling tot hoeveelheid invalldnde straling(herschrijf in eigen worden)
+
+anthropogeen hitte = menselijke hitte
+
+ijs is niet veel bewegende molelulen, hitte is als moluculen meer bewegen(damp)
+
+photosynthese is belangrijk voor verkoeling(verdamping zorgt voor verkoeling?)
+
+half of current mankind lives in cities, urbanization is only increasing(why?)
+
+nightshade originally was poisenous, we cultivated into edible plants(tomotoes, pototo, and sum more shit)
+
+(quality of future / qualilty urban life depends on of shaping the infrastructure/town/cities?)
+
+what is green blue urban planning?
+- sustainable
+- balance?
+- green
+	- biodiversity
+- blue
+- probb more
+
+there is a corralation between human development(species wise) and the lessening of biodiversity
+
+> think global act local
+
+- take in the big picture before acting?
+
+comparison between a circular economy?(i heard some xmr rabbits talking abt it)
+
 ## 1. Ecosystemen en ecosysteemdiensten
 
 > [!info] Referenties
 > - [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
 > - [Ecosystem service - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem_service)
 
-### 1.1 Basisbegrippen
+### 1.1 Basis shit
 
 > [!info] Referenties: [Ecosystem - Wikipedia](https://en.wikipedia.org/wiki/Ecosystem)
 
@@ -812,7 +848,7 @@ een combinatie van abiotische en biotische kenmerken op een bepaald gebied
 > - [Kievit - Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/kievit)
 > - [Tureluur - Vogelbescherming](https://www.vogelbescherming.nl/ontdek-vogels/kennis-over-vogels/vogelgids/vogel/tureluur)
 
-vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij iedere soort een weetje;
+vind van de volgende ordes 2 kenmerkende soorten voor beemden, noteer bij iedere soort een weetje;
 
 **Grassen;**
 - [Veldbeemdgras \| Ecopedia](https://www.ecopedia.be/planten/veldbeemdgras)
@@ -960,3 +996,7 @@ vind van de volgende ordes twee kenmerkende soorten voor beemden, noteer bij ied
 - [Samen voor vogels en natuur \| Vogelbescherming](https://www.vogelbescherming.nl/) voor vogels
 - <https://waarneming.nl/> fill in why this source
 - [Welkom \| DINOloket](https://www.dinoloket.nl/) (voor bodemprofiel)
+
+# 12. Book sources some of these books come from
+
+- [Groenblauwe netwerken / Green-blue Grids (Revised Edition) – COPYRIGHT Bookshop](https://www.copyrightbookshop.be/en/shop/groenblauwe-netwerken-green-blue-grids-revised-edition/)
