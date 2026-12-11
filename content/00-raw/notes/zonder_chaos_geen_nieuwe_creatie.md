@@ -26,4 +26,4 @@ Tension with: click for origin ["Geen extremen"](<./biologie_les_notities.md>)
 ## Related
 
 - Source: [biologie_les_notities](<./biologie_les_notities.md>)
-- [Ecosystems compensate for removed components but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)
+- [Ecosystems compensate for removed components but not indefinitely](<./ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)

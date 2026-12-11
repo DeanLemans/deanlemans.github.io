@@ -5,7 +5,7 @@ aliases:
   - biologie les notities
   - 01M2MGMVKJ5F1BF8AM149QD6FS
 created: 2026-09-16
-modified: 2026-12-10
+modified: 2026-12-11
 unlisted: false
 tags:
   - toegepaste_biologie
@@ -22,9 +22,9 @@ category: school
 > - wat
 > - waarom
 
-> [!NOTE] extracted notes from this source note
+> [!NOTE] extracted notes from this bigass note
 > - [History doesnt decide shape environment does](<./history_doesnt_decide_shape_environment_does.md>)
-> - [Ecosystems compensate for removed components but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)
+> - [Ecosystems compensate for removed components but not indefinitely](<./ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)
 > - [Functions lose their functions when not in use](<./functions_lose_their_functions_when_not_in_use.md>)
 > - [Geen enkele soort kan domineren, waardoor er ruimte blijft voor veel soorten](<./geen_enkele_soort_kan_domineren_waardoor_er_ruimte_blijft_voor_veel_soorten.md>)
 > - [Menselijke aanpassing is te breed en diep voor de rest van de natuur](<./menselijke_aanpassing_is_te_breed_en_diep_voor_de_rest_van_de_natuur.md>)
@@ -50,10 +50,11 @@ category: school
 > 	- perhaps elke sectie een andere notitie maken en aan elkaar linken via `![note]` ?
 > 	- tekeningen in het document
 > 	- subsectie numbering geven voor duidelijkhuid
-> - [ ] successie
+> - [ ] successie itslearning kijken (ik ziek toen)
+> - [ ] split deze notite in betere secties(niet aparte notities) (opslitten in helicopterview? hoge abstractie dingen eerst)(bodem, water, lucht, flora, fauna) 1 grota canvas als sorteeren
 > - [ ] sleutelboek leren van planten(da boek ding da ik voor school heb gekocht)
-> - [ ] pioniersoorten
-> - [ ] climaxvegetatie
+> - [ ] pioniersoorten itslearning kijken (ik ziek toen)
+> - [ ] climaxvegetatie itslearning kijken (ik ziek toen)
 > - [x] [mega note on scientific method](<./mega_note_on_scientific_method.md>) (should format / improve that so that i can create like my own template i can use for future research papers?)
 > - [x] KOOP HERBARIUM BOEK, STAAT IN TABS
 
@@ -117,7 +118,7 @@ ecologie
 	- Dus niet de biotische dingen
 
 **Ecosysteem**
-- (moved to note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>))
+- (moved to note [Ecosystems compensate for removed components, but not indefinitely](<./ecosystems_compensate_for_removed_components_but_not_indefinitely.md>))
 - Organismen en hun omgeving wisselen stoffen en energie uit
 - Een ecosysteem is de functionele eenheid binnen een gebied van natuur
 
@@ -415,6 +416,95 @@ bodemmonster nemen
 
 ## 3. Water en oceanen
 
+#### Raw kinda water notes that may or may not fit here
+
+> [!NOTE] vragen
+> - wat is eDNA
+> - hoe moet ik onderschijd houden van chemisch en physich en biologisch meten?
+
+nederland waterland
+25%~ van nederland licht onderwater
+
+nederland is eigenlijk de filter van water, want er stroomt water van meerde landen doorheen
+
+kwaliteit van water in nederland is belangrijk, omdat wij water voor heel wat dingen gebruiken(natuur, plezier, landbouw, vracht)
+
+nederland duizenden kilomets aan sloten beken rivieren, kanalen
+
+**OPDRACHT** europese richtlijnen, kader richtlijn water
+bronnen: [Kaderrichtlijn Water \| Informatiepunt Leefomgeving](https://iplo.nl/thema/water/oppervlaktewater/kaderrichtlijn-water/) , [De Omgevingswet \| Informatiepunt Leefomgeving](https://iplo.nl/regelgeving/omgevingswet/)
+belangrijkste doelen daarvan, wat doen ze om de waterkwalliteit te verbeteren(wat dragen ze bij),
+
+**wat is KRW?**
+- 22 december 2000 in werking gezet.
+- moet 2027 grootendeels berijkt zijn
+- realiseren en behouden van schoon en gezond oppervlaktewater en grondwater
+
+**Hoe draagt de KRW bij aan verbeteren van waterkwaliteit in nederland**
+- richtlijnen geven aan de waterschappen?
+
+**welke rol spelen waterschappen bij de KRW**
+- als de KRW zijn richtlijnen, dan zijn de waterschappen de "dingen" die zich eraan moeten houden
+- ze zijn de lokaale waterbeheerders
+- er zijn 21 waterschappen
+	- zijn ingedeelt per (grond) water
+- nederland is het enigste(?) land met dit soort water beheerd systeem(we hebben ook nog waterdijken(duke))
+- staat los van de "normal" overheid, hoeven geen goedkeuring hebben van het rijk
+- zorgt voor (water) veiligheid
+
+hydromorfologie
+- vorment vin hland schap onstaat door water
+- aanpassiing van dit hebben veel invloed op het ecosysteem
+- in nederland te verdelen in 3 types
+	- r-type
+		- rivier, beken, getijdenvievieren vallen
+	- m-type
+		- mergen, sloten, kanalen
+	- k&o-type
+		- kust en overgangwateren
+
+chemische analyse(schijkunde)
+- organishc,e stoffe, toxische mineralen, en bacterien hebben de top 3 invloed op waterkwaliteit
+boven 1 nivou bovem bepaalde waarde risocos voor mens en natuur (everything in balance/moderate)
+
+natuurkunde is de toepassiing van schijkunde
+
+stikstofkringloop, leer dit voor de chemische stoffen te weten
+
+fysische anaylyse(natuurkunde)
+- hitte en straling hebben invloed op waterkwaliteit
+- in vergelijking, is dit meer wat de elementen beinvloeden inplaats van wat de elementen zijn
+- opdracht
+	- zwaartekracht
+		- waterkracht/bewegingengerie
+		- watervermogen
+	- (water)gelijdenheid
+	- (ec) electrische gelijdenheid (metiing van ionen, zware metaalen)
+	- dichtheid
+	- temperatuur
+		- hitte
+		- kou
+	- absorbeerbaarheid
+	- troebelheid
+
+**"normaal" kunde**
+- wiskunde (verklaarent voor)
+- natuurkunde (verklaarent voor)
+- chememisch (verklaarent voor)
+- biologisch/geo (verklaarent voor)
+- [ ] **socialle wetenschappen**( to be expanded)
+- philosophy
+- weetkunde?
+
+**biologisch onderzoek**
+- macro fauna/flora, "normaale" planten, vissen zijn paramets die je mee moet nemen voor onderzoek(?) (sommige soorten zijn er alleen maar op bepaalde gebieden)
+- flora + fauna beinvloed waterkwalitiet en is een goed indecatie ervoor
+- verscilt per water soort
+- steeds meer gebruik van eDNA(environmental DNA)
+	-  edna redelijk acuraat, maar niet zo goed in meten van populatie
+
+---
+
 > [!info] Referenties
 > - [Waterkringloop - Wikipedia](https://nl.wikipedia.org/wiki/Waterkringloop)
 > - [Ocean - Wikipedia](https://en.wikipedia.org/wiki/Ocean)
@@ -455,7 +545,7 @@ De overige 29% is land. We weten minder van onze oceaan dan van de maan. Zee is 
 - Economie: vissen vangen en verkopen
 
 **Voorbeelden**
-- Sardinetrek bij Zuid-Afrika: grootste predatorenconcentratie en de grootste migratie vergeleken van biomassa (VGM ter wereld)
+- Sardinetrek bij Zuid-Afrika: grootste predatorenconcentratie en de grootste migratie vergeleken van biomassa (VGM ter wereld)(macrofauna alleen)
 - Mosselen filteren liters water
 
 **Zones van water**
@@ -522,7 +612,7 @@ De overige 29% is land. We weten minder van onze oceaan dan van de maan. Zee is 
 
 > [!info] Referenties: [Biodiversity - Wikipedia](https://en.wikipedia.org/wiki/Biodiversity)
 
-Biodiversiteit is de variatie van populatie hoeveel flora en fauna. (moved to note [Ecosystems compensate for removed components, but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)) Nederland heeft een gematigd zeeklimaat.
+Biodiversiteit is de variatie van populatie hoeveel flora en fauna. (moved to note [Ecosystems compensate for removed components, but not indefinitely](<./ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)) Nederland heeft een gematigd zeeklimaat.
 
 ### 4.2 Factoren die biodiversiteit beïnvloeden
 

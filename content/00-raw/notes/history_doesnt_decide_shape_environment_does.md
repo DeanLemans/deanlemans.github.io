@@ -4,7 +4,7 @@ aliases:
   - history doesnt decide shape, environment does
   - History doesnt decide shape environment does
 created: 2026-09-16
-modified: 2026-12-03
+modified: 2026-12-10
 unlisted: false
 type: growing note
 tags: []
@@ -15,8 +15,14 @@ description: ancestry doesnt decide shape, environment does
 
 # history/ancestry Doesnt decide shape, environment does
 
-Voor nu bevat dit alleen biologische dingen.
-Sociale dingen moeten nog toegevoegd worden aan dit (hogere?) concept.
+> [!NOTE] TODO
+> Voor nu bevat dit alleen biologische dingen.
+> Sociale dingen moeten nog toegevoegd worden aan dit (hogere?) concept.
+
+**Divergent evolution and adaptive radiation**
+
+- Divergente evolutie: soorten ontwikkelen verschillende kenmerken. Dit gebeurt doordat ze zich aanpassen aan verschillende leefomstandigheden
+- Adaptieve radiatie: een soort splitst zich in meerdere soorten. Die specialiseren zich in hun eigen niche
 
 **Convergente evolutie**
 - Niet-verwante soorten ontwikkelen vergelijkbare kenmerken
@@ -41,15 +47,8 @@ Sociale dingen moeten nog toegevoegd worden aan dit (hogere?) concept.
 > ![260](<../../static_files/Pasted image 20260916102230.webp>)
 > ![262](<../../static_files/Pasted image 20260916102241.webp>)
 
-## Divergent evolution and adaptive radiation
-
-The mirror cases
-
-- Divergente evolutie: soorten ontwikkelen verschillende kenmerken. Dit gebeurt doordat ze zich aanpassen aan verschillende leefomstandigheden
-- Adaptieve radiatie: een soort splitst zich in meerdere soorten. Die specialiseren zich in hun eigen niche
-
 ## Related
 
 - Source: [biologie_les_notities](<./biologie_les_notities.md>)
-- [Ecosystems compensate for removed components but not indefinitely](<./Ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)
+- [Ecosystems compensate for removed components but not indefinitely](<./ecosystems_compensate_for_removed_components_but_not_indefinitely.md>)
 - [ecosysteem_project](<./ecosysteem_project.md>)

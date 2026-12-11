@@ -21,7 +21,7 @@ description: observations, notes, and research from my time in Bali
 > - [Plans should be frameworks, not hard rules](<./notes/plans_should_be_frameworks_not_hard_rules.md>)
 > - [People like the social aspect, not just efficiency](<./notes/people_like_the_social_aspect_not_just_efficiency.md>)
 > - [Transparent communication protects your reputation](<./notes/transparent_communication_protects_your_reputation.md>)
-> - [Always research the competitors of the software you currently use](<./notes/always_research_the_competitors_of_the_software_you_currently_use.md>)
+> - [Always research the competitors of the software you currently use](<./notes/always_research_the_competition.md>)
 
 ### Stuff
 
