@@ -1,5 +1,6 @@
 {
   "aliasPropertiesPropertyName": "aliasProperties",
+  "blockMetadataSummaryPropertyNames": [],
   "codeBlockLinkLanguages": [],
   "datePropertyNames": [
     "date",
@@ -23,9 +24,15 @@
   "pluginDataFolder": "@Plugin sync data (DO NOT REMOVE)",
   "shouldAutomaticallyRefreshBacklinkPanels": false,
   "shouldOfferTitlesInLinkSuggestions": true,
+  "shouldShowHeadingTimes": false,
   "shouldShowProgressBarOnLoad": true,
   "titleNamePatterns": [],
   "titlePropertyNames": [
     "title"
-  ]
+  ],
+  "__obsidianLib": {
+    "changelogNotice": {
+      "lastSeenVersion": "2.12.0"
+    }
+  }
 }

@@ -6,11 +6,22 @@
   "shouldAskRenameIntent": true,
   "shouldPreservePreviousDisplayTextInFrontmatterLinks": false,
   "shouldPreservePreviousDisplayTextInNoteLinks": false,
+  "shouldReplaceRenameFile": true,
   "shouldSaveLastRenameIntent": false,
   "shouldStoreInvalidTitle": true,
   "shouldSupportNonMarkdownFiles": true,
   "shouldUpdateFirstHeader": false,
   "shouldUpdateOnlyMatchingTitle": true,
   "shouldUpdateTitleKey": false,
-  "titleKey": "title"
+  "titleKey": "title",
+  "__obsidianLib": {
+    "changelogNotice": {
+      "lastSeenVersion": "2.9.0"
+    },
+    "coreCommandReplacement": {
+      "rename-file": {
+        "isAnswered": true
+      }
+    }
+  }
 }

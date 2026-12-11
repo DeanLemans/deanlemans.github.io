@@ -12,11 +12,11 @@
   "better-markdown-links",
   "obsidian-tasks-plugin",
   "k-plex",
-  "consistent-attachments-and-links",
   "note_uid_generator",
   "obsidian-custom-attachment-location",
   "advanced-metadata-cache",
   "slides-extended",
   "advanced-rename-and-delete-handler",
-  "obsidian-front-matter-title-plugin"
+  "obsidian-front-matter-title-plugin",
+  "vault-caretaker"
 ]

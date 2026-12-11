@@ -4,5 +4,10 @@
   "pollingIntervalInMilliseconds": 2000,
   "pollingMode": "auto",
   "proposedShouldHandleRenames": null,
-  "shouldDetectOfflineRenames": true
+  "shouldDetectOfflineRenames": true,
+  "__obsidianLib": {
+    "changelogNotice": {
+      "lastSeenVersion": "4.2.0"
+    }
+  }
 }

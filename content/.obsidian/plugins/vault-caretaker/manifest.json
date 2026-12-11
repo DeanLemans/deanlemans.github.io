@@ -1,0 +1,11 @@
+{
+  "author": "mnaoumov",
+  "authorUrl": "https://github.com/mnaoumov/",
+  "description": "Catches a broken link or broken properties (frontmatter) the moment they break, fixes what is unambiguous, and lists every vault problem in one view with quick fixes.",
+  "fundingUrl": "https://www.buymeacoffee.com/mnaoumov",
+  "id": "vault-caretaker",
+  "isDesktopOnly": false,
+  "minAppVersion": "1.15.1",
+  "name": "Vault Caretaker",
+  "version": "2.1.0"
+}

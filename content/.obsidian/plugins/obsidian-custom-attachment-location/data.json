@@ -64,5 +64,10 @@
   "specialCharacters": "#^[]|*\\<>:?/\"",
   "specialCharactersReplacement": "-",
   "timeoutInSeconds": 5,
-  "version": "17.5.0"
+  "version": "17.5.1",
+  "__obsidianLib": {
+    "changelogNotice": {
+      "lastSeenVersion": "17.5.1"
+    }
+  }
 }

@@ -2,6 +2,7 @@
 title: What is the difference between religion vs cult?
 aliases:
   - What is the difference between religion vs cult?
+  - what_is_the_difference_between_religion_vs_cult?.md
 created: 2026-09-28
 modified: 2026-12-03
 unlisted: true

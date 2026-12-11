@@ -71,6 +71,9 @@
       },
       "obsidian-front-matter-title-plugin": {
         "startupType": "instant"
+      },
+      "vault-caretaker": {
+        "startupType": "instant"
       }
     }
   },

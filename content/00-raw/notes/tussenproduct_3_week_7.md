@@ -35,7 +35,7 @@ category: school
 	- [1.3 Sociale waarden (welzijn)](<#1.3 Sociale waarden (welzijn)>)
 	- [1.4 Economische waarden (welvaart)](<#1.4 Economische waarden (welvaart)>)
 	- [1.5 De relaties tussen de waarden](<#1.5 De relaties tussen de waarden>)
-- [2. Methode](<#2. Methode>)
+- [2. Methode](<#2. Method>)
 	- [2.1 Onderzoekssituatie](<#2.1 Onderzoekssituatie>)
 	- [2.2 Actie](<#2.2 Actie>)
 	- [2.3 Mijn bijdrage aan de 3 kernwaarden](<#2.3 Mijn bijdrage aan de 3 kernwaarden>)

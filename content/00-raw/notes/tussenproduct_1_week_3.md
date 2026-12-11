@@ -32,15 +32,15 @@ category: school
 
 # Inhoudsopgave
 
-1. [Inleiding](<#1-inleiding>)
-   - [Mijn leefomgeving](<#mijn-leefomgeving>)
-2. [Method](<#2-method>)
+1. [Inleiding](<#1. Inleiding>)
+   - [Mijn leefomgeving](<#Mijn leefomgeving>)
+2. [Method](<#2. Method>)
 3. [Resultaten](<#3-resultaten>)
-   - [Mijn eigen afval](<#mijn-eigen-afval>)
+   - [Mijn eigen afval](<#Mijn eigen afval>)
    - [Verbeterpunten](<#verbeterpunten>)
-   - [Wat ik heb gedaan](<#wat-ik-heb-gedaan>)
-4. [Slot/Einde](<#4-sloteinde>)
-5. [Bronnen](<#5-bronnen>)
+   - [Wat ik heb gedaan](<#Wat ik heb gedaan>)
+4. [Slot/Einde](<#4. Slot/Einde>)
+5. [Bronnen](<#5. Bronnen>)
 
 ---
 

@@ -27,5 +27,7 @@
   "userIgnoreFilters": [
     "@Plugin sync data (DO NOT REMOVE)/",
     "Plugin data/obsidian-custom-attachment-location/"
-  ]
+  ],
+  "settingsPopoutWindow": false,
+  "showLineNumber": true
 }

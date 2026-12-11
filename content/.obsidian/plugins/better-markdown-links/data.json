@@ -26,5 +26,11 @@
   "shouldUseAngleBrackets": true,
   "shouldUseGitHubHeadingAnchors": false,
   "shouldUseLeadingDotForRelativePaths": true,
-  "shouldUseLeadingSlashForAbsolutePaths": true
+  "shouldUseLeadingSlashForAbsolutePaths": true,
+  "titleProperty": "title",
+  "__obsidianLib": {
+    "changelogNotice": {
+      "lastSeenVersion": "6.10.0"
+    }
+  }
 }

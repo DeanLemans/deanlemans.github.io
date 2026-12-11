@@ -27,7 +27,7 @@ child of [Mind moc](<./mind_moc.md>)
 - [Destiny](<../notes/destiny.md>)
 - [Ubermensch overcoming of self](<../notes/ubermensch_overcoming_of_self.md>)
 - [Belief is a tool that must be used, lest externals decides its use for you](<../notes/belief_is_a_tool_that_must_be_used_lest_externals_decides_its_use_for_you.md>)
-- [What is the difference between religion vs cult?](<../notes/what_is_the_difference_between_religion_vs_cult?.md>)
+- [What is the difference between religion vs cult?](<../notes/what_is_the_difference_between_religion_vs_cult-.md>)
 
 ## How i think
 

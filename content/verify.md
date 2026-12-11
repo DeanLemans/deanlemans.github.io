@@ -29,4 +29,4 @@ description: "ways to verify its me"
 ## References
 
 [elsewhere - IndieWeb](https://indieweb.org/elsewhere)
-[Verify – Molly White](www.mollywhite.net/verify/)
+[Verify – Molly White](<./verify.md>)

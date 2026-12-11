@@ -23,5 +23,10 @@
   "shouldWarnAboutPathsInSettings": false,
   "treatAsAttachmentExtensions": [
     ".excalidraw.md"
-  ]
+  ],
+  "__obsidianLib": {
+    "changelogNotice": {
+      "lastSeenVersion": "3.7.0"
+    }
+  }
 }

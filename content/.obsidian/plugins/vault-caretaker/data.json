@@ -1,0 +1,60 @@
+{
+  "checkFixModes": {
+    "broken-fragment": "FixOnConfirm",
+    "frontmatter-parse-error": "FixOnConfirm",
+    "frontmatter-parse-warning": "FixOnConfirm",
+    "unclosed-code-fence": "FixOnConfirm",
+    "unquoted-frontmatter-link": "FixOnConfirm",
+    "unterminated-quote": "FixOnConfirm"
+  },
+  "checkMode": "Continuous",
+  "checkRunModes": {},
+  "checkSeverities": {
+    "duplicate-reference-definition": "Suggestion"
+  },
+  "externalAttachmentLinkMode": "Report",
+  "externalUrlCacheHours": 24,
+  "externalUrlIgnorePatterns": [],
+  "externalUrlSeverities": {
+    "gone": "Error",
+    "moved": "Warning",
+    "needs-login": "Warning",
+    "not-checked": "Off",
+    "site-error": "Warning",
+    "unreachable": "Warning"
+  },
+  "externalUrlTimeoutInSeconds": 10,
+  "folderNoteFileNames": [
+    "!.md",
+    "index.md"
+  ],
+  "forbiddenCharacterReplacement": "-",
+  "forbiddenCharacterReplacements": [],
+  "ignoredPaths": [],
+  "isAutoRepairEnabled": true,
+  "isConsistentAttachmentsAndLinksImportAnswered": true,
+  "isExternalUrlCheckEnabled": true,
+  "maxVaultRootPathLength": 0,
+  "pathCompatibilityExcludePaths": [],
+  "pathCompatibilityPlatforms": [
+    "Windows",
+    "Android",
+    "Linux",
+    "MacOs",
+    "Ios"
+  ],
+  "rememberedWindowsVaultRootPathLength": 0,
+  "reportPath": "consistency-report.md",
+  "severityOverrides": [],
+  "sharedAttachmentPaths": [],
+  "shouldAddOriginalNameAsAlias": true,
+  "shouldCheckEveryPlatform": true,
+  "shouldCommitBulkOperations": false,
+  "shouldCreateNoteToPreserveOriginalName": false,
+  "shouldNormalizeUnicodeNames": true,
+  "shouldUseGitHistory": true,
+  "sidecarNoteNamePattern": "{{fileName}}.md",
+  "treatAsAttachmentExtensions": [
+    ".excalidraw.md"
+  ]
+}
